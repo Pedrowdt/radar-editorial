@@ -1,0 +1,3214 @@
+# Radar Editorial
+Coleta UTC: 2026-12-05T21:13:42.458666+00:00
+Canais sem erro: 11/11
+
+## Aliança Tática e Estratégica em Marx e Engels: Como Comunistas Fazem Alianças sem Perder Princípios
+João Carvalho | 2026-12-05T15:30:13+00:00
+https://www.youtube.com/watch?v=ljhgtRbL8aA
+Olá jovens!
+
+Na live do ajuste fiscal, João Carvalho explica a diferença entre aliança tática e aliança estratégica na tradição marxista e como Marx e Engels trataram o tema: acordo restrito contra um inimigo comum, independência organizativa do partido, o caso clássico do campesinato e a guerra dos camponeses. Também mostra de onde vem esse vocabulário (Stalin, Internacional Comunista) e por que ele não é terminologia fixa de Marx, Engels ou Lênin.
+
+Capítulos:
+0:00 Tática e estratégia na tradição marxista
+1:30 De onde vem a distinção: Stalin e os fundamentos do leninismo
+3:00 Aliança tática x aliança estratégica: categorias analíticas
+4:30 Independência organizativa do partido em Marx e Engels
+6:00 Apoiar a burguesia vacilante sem se render a ela
+7:30 Intelectual, rebelde ou isentão? Como se posicionar
+9:00 O caso clássico do campesinato e a guerra dos camponeses
+10:30 Ajuste fiscal: por que não dá para concordar com tudo
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Arrogante e atrevida: a etimologia de duas palavras (O Óleo de Lorenzo) | João Carvalho
+João Carvalho | 2026-12-05T15:01:17+00:00
+https://www.youtube.com/watch?v=-GOsbHJO5t8
+Arrogante e atrevida: a etimologia de duas palavras (O Óleo de Lorenzo) | João Carvalho
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Desenhei Pro Gado o Plano do Inseto do Lula
+Filipe Boni | 2026-12-05T15:00:07+00:00
+https://www.youtube.com/watch?v=sXRWPdBxD1U
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+No dia 1º de dezembro, o Nikolas Ferreira postou um vídeo dizendo que o plano de governo do Lula inclui insetos como alternativa à carne. O vídeo passou de 17 milhões de reproduções, a Revista Oeste fez sete vídeos em dois dias e a história chegou no grupo da família.
+
+Eu abri o plano. É um PDF de 160 páginas do Plano Clima, e a palavra “insetos” aparece duas vezes. Está numa ação para a agricultura familiar, estimada em 20 a 50 milhões de reais, com status de “proposição”. No mesmo documento tem uma meta de 44% a mais de carne por cabeça de gado.
+
+## Day Trade é Ilusão? O Que Ensinar aos Alunos de Economia, Um Trabuco na Fazenda - JK Cast #281
+José Kobori | 2026-12-05T11:00:09+00:00
+https://www.youtube.com/watch?v=DedGHmXerJ8
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+No episódio 281 do JK Cast, José Kobori responde dúvidas dos ouvintes sobre Day Trade é Ilusão? O Que Ensinar aos Alunos de Economia, Um Trabuco na Fazenda.
+
+------------------------------------------------------------------------------------------------------
+🔎 Encontre rápido o assunto que procura:
+
+00:00 - Introdução
+00:54 - Day Trade é Ilusão?
+09:14 - O Que Ensinar aos Alunos de Economia
+23:42 - Um Trabuco na Fazenda
+36:04 - Conclusão
+
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## A lição do Chile: um ano nas ruas, a conciliação com o Boric e por que a luta de classes não acaba
+João Carvalho | 2026-12-05T00:00:53+00:00
+https://www.youtube.com/watch?v=LYADyGsONFk
+A lição do Chile: um ano nas ruas, a conciliação com o Boric e por que a luta de classes não acaba
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Austeridade e Corte de Gastos: Jones Manoel x Helder Maldonado (Trabuco, Ajuste Fiscal)
+João Carvalho | 2026-12-04T23:00:09+00:00
+https://www.youtube.com/watch?v=s1rq2D8UZt8
+Olá jovens! Neste react do react do react, analiso ao vivo o vídeo em que Jones Manoel critica o texto de Helder Maldonado (Galãs Feios) sobre a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda. Austeridade, arcabouço fiscal, corte de gastos, multiplicador fiscal, juros, universidades públicas, metrô do Recife e a velha pergunta: existe alternativa ao ajuste fiscal ou "não há alternativa" é só ideologia? Concordo e discordo dos dois, com os argumentos na mesa.
+
+Aviso: o conteúdo é uma live comentando uma polêmica de dezembro de 2026. Números citados (gasto em educação, vagas de emprego, Selic, multiplicadores da FGV, currículo do Trabuco) foram falados ao vivo; confira nas fontes antes de repetir.
+
+Capítulos:
+00:00 Abertura: a treta Jones x Helder
+02:56 Por que o vídeo do Jones foi o escolhido
+03:23 Faça o Desconfiômetro: curso com Alberto Dell'Isola
+05:34 Jones começa: "Helder Maldonado encontra Margaret Thatcher"
+08:02 A história de Pompéu e o episódio Calejão x Eduardo Moreira (ICL)
+22:02 Começa o vídeo do Helder: Trabuco na Fazenda
+26:03 Ajuste fiscal tem endereço: quem paga e quem lucra
+27:26 Espantalho e "reductio": o debate sobre revolução
+31:59 Austeridade é escolha política
+34:20 "Estelionato eleitoral" e Flávio Bolsonaro
+39:21 Trabuco x Joaquim Levi
+43:28 Multiplicador fiscal brasileiro (estudo da FGV)
+47:57 Metrô do Recife, Ubermoto e o custo da austeridade
+58:10 Reinhart e Rogoff: o erro de planilha
+59:17 Hitler, origem humilde e a hipérbole do Jones
+1:02:36 Glauber, Jones e a força midiática
+1:06:30 "Realismo fiscal": quem está fora da realidade?
+1:11:12 40 anos de ajuste fiscal e juros altos
+1:19:08 Carteira assinada e "professor de Deus"
+1:27:01 Purismo da esquerda e o discurso do Boulos
+1:31:23 Desemprego, desaceleração e risco de recessão
+1:41:43 Capitulação, não traição
+1:44:06 Os três indicadores para testar a tese
+1:48:01 Quem paga o ajuste? Humberto Matos e a popularidade de Lula
+1:54:26 Street Fighter: avançar ou entregar?
+
+FAÇA O DESCONFIOMETRO - Curso de João Carvalho e Alberto Dell'Isola que te ensina a pensar como um cientista - R$297,00 em preço de pré venda só até 10/12 - https://horaboapodcast.com.br/desconfiometro
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## POR QUE BUKELE ESTÁ INVADINDO O HAITI
+Ian Neves | 2026-12-04T22:35:30+00:00
+https://www.youtube.com/watch?v=R-l9VqNSDPQ
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+🎄Doe para o Natal Sem Fome do MLB 🎄
+Pix: natalsemfomemlb@gmail.com
+Instagram do MLB: https://www.instagram.com/mlbnacional/
+
+Fontes:
+https://agenciabrasil.ebc.com.br/internacional/noticia/2025-04/franca-reconhece-injustica-contra-haiti-por-divida-da-independencia
+https://www.cnnbrasil.com.br/internacional/bukele-envia-milhares-de-soldados-ao-haiti-apos-ataque-de-gangues/
+https://g1.globo.com/mundo/noticia/2026/11/13/modelo-de-el-salvador-bukele-inicia-acao-militar-no-haiti-com-bombas-cachorro-robo-armado-e-2000-soldados.ghtml
+https://news.un.org/pt/story/2026/09/1854473
+https://haitiantimes.com/2026/10/30/do-what-you-have-to-do-trump-backs-bukeles-troop-deployment-to-haiti/
+https://ihu.unisinos.br/categorias/673369-trump-diz-que-quer-acabar-com-cuba-antes-de-deixar-o-cargo-e-nao-descarta-o-uso-da-forca-militar-eu-certamente-consideraria-essa-possibilidade
+https://oglobo.globo.com/mundo/noticia/2026/11/22/operacao-militar-de-el-salvador-no-haiti-ignora-mandato-da-onu-e-exporta-modelo-bukele-sob-temor-de-excessos.ghtml
+https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/bukele-de-el-salvador-projeta-poder-no-caribe-com-operacao-no-haiti
+https://www.thenewhumanitarian.org/analysis/2026/11/11/haiti-depth-what-bukeles-intervention-means-security-crisis
+https://diplomatique.org.br/bukele-desafia-as-gangues-seriam-elas-mais-um-bando/
+https://acleddata.com/expert-comment/el-salvadors-military-deployment-haiti-boosting-anti-gang-efforts
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/20/haiti-acerta-com-el-salvador-construcao-de-3-prisoes.ghtm
+https://www.cfr.org/backgrounders/haitis-troubled-path-development
+https://diplomatique.org.br/intervencoes-dos-estados-unidos-no-haiti-a-continuidade-da-violencia-sob-o-pretexto-de-paz/
+https://haitiantimes.com/pt/2021/07/11/uma-breve-hist%C3%B3ria-das-mortes-presidenciais-no-haiti/
+https://operamundi.uol.com.br/pensar-a-historia/haiti-sob-as-botas-do-imperialismo-111-anos-da-invasao-norte-americana/
+https://read.dukeupress.edu/hahr/article/49/1/1/157062/The-American-Withdrawal-from-Haiti-1929-1934
+https://blackpast.org/global-african-history/duvalier-francois-papa-doc-1907-1971/
+https://acervo.oglobo.globo.com/fatos-historicos/papa-doc-inicia-reinado-de-terror-no-haiti-em-1957-o-filho-baby-aprofunda-horror-9433110
+https://islandluminous.fiu.edu/part10-slide08.html
+https://datosmacro.expansion.com/demografia/esperanza-vida/haiti?anio=1970
+https://oglobo.globo.com/saude/ciencia/virus-da-aids-passou-pelo-haiti-antes-de-ganhar-mundo-4143978
+https://pmc.ncbi.nlm.nih.gov/articles/PMC35198/
+https://haitiantimes.com/pt/2014/10/13/os-duvaliers-o-fim-de-uma-era/
+https://www.britannica.com/summary/Jean-Bertrand-Aristide
+https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2024/04/03/para-intelectual-haitiano-crise-e-de-criminalidade-politica-para-facilitar-intervencao-dos-eua/
+https://www.bbc.com/portuguese/noticias/2010/01/100112_terremoto_haiti_np
+https://www.bbc.com/portuguese/noticias/2010/02/100210_haiti_total_mortos_rw
+https://www-dec.org.uk/article/2010-haiti-earthquake-facts-and-figures?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=sge
+https://www.nytimes.com/2021/07/08/world/haiti-foreign-aid.html
+https://www.brasildefato.com.br/2024/10/15/ha-sete-anos-brasil-encerrava-ocupacao-militar-no-haiti-com-saldo-de-30-mil-mortos/
+https://iclnoticias.com.br/general-heleno-sugeriu-mortes-haiti/
+https://brasil.elpais.com/internacional/2021-12-13/presidente-do-haiti-foi-assassinado-por-tentar-enviar-aos-eua-lista-de-pessoas-ligadas-ao-narcotrafico.html
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/20/pastor-e-condenado-por-conspiracao-para-matar-presidente-do-haiti.ghtm
+https://www.bbc.com/portuguese/internacional-57772948
+https://news.un.org/pt/story/2025/10/1851143
+
+## Já desistiu de voltar 😂
+Samuel Borelli | 2026-12-04T21:30:04+00:00
+https://www.youtube.com/watch?v=WQskpTQZM0w
+
+
+## O trem-bala maglev entre Xangai e Hangzhou | João Carvalho e Guhan
+João Carvalho | 2026-12-04T21:00:50+00:00
+https://www.youtube.com/watch?v=n0X0tpg31E8
+O trem-bala maglev entre Xangai e Hangzhou | João Carvalho e Guhan
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## O que está impedindo o Brasil de se tornar uma potência industrial?
+José Kobori | 2026-12-04T21:00:22+00:00
+https://www.youtube.com/watch?v=hIE1lD1KvLc
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+O Brasil precisa investir mais, não cortar gastos? Nesse trecho da entrevista ao canal @FlowPodcast, José Kobori explica por que o investimento público é fundamental para estimular a indústria, ampliar a capacidade produtiva e impulsionar o desenvolvimento econômico. 
+
+Entrevista completa: https://www.youtube.com/live/HygT4TV8ZnQ?si=rZQZrmB-6RZjfyuG
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Buffett pediu pra pagar mais imposto, o Senado dos EUA barrou por 9 votos #Shorts
+Filipe Boni | 2026-12-04T21:00:04+00:00
+https://www.youtube.com/watch?v=hdFpxqhrezQ
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=HucweBfMmCA
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## O mercado precisa se acalmar. Mas a que custo?
+José Kobori | 2026-12-04T15:50:59+00:00
+https://www.youtube.com/watch?v=2d2Lz4r7w2w
+O mercado precisa se acalmar. Mas a que custo?
+
+Assista à entrevista completa no canal @inteligencialtda no YouTube.
+
+## A pior personagem de O Problema dos Três Corpos (com spoilers)
+João Carvalho | 2026-12-04T15:30:05+00:00
+https://www.youtube.com/watch?v=BxpOULEHkBU
+Olá jovens!
+
+O João responde ao chat sobre literatura: o que achou de O Problema dos Três Corpos (com spoilers, depois de um aviso), o quarto livro da franquia, The Redemption of Time, de Baoshu, que ele ainda não leu; por que ama Turgueniev e Memórias de um Caçador e acha que ele estaria do lado vermelho se tivesse nascido mais tarde; e a posição de Tolstói, que ele define como anarquista cristão, com a não violência que inspirou Gandhi e Luther King, a indicação do livro de Camilo Torres sobre cristianismo e revolução e a resposta à pergunta se dá para ser cristão e comunista.
+
+Capítulos:
+0:00 O Problema dos Três Corpos: o começo anticomunista (spoilers)
+0:45 A pior personagem para decidir o destino da humanidade
+2:15 The Redemption of Time, o quarto livro da franquia
+3:45 Turgueniev e Memórias de um Caçador
+5:47 Tolstói e o anarquismo: a pergunta da Dona Mari
+6:45 Dá para ser cristão e comunista? Camilo Torres
+8:15 Tolstói: anarquista cristão e a não violência
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## A esquerda que se traveste de direita é trocada pelo original (e país não é casal anotando boleto)
+João Carvalho | 2026-12-04T15:01:38+00:00
+https://www.youtube.com/watch?v=8BONBxJ0zxM
+A esquerda que se traveste de direita é trocada pelo original (e país não é casal anotando boleto)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Fui Apartar a Briga do Jones com o Helder e Sobrou Pro Lula
+Filipe Boni | 2026-12-04T15:00:02+00:00
+https://www.youtube.com/watch?v=BbKMLW1Qeb8
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+O Jones Manoel e o Helder Maldonado, do Galãs Feios, estão brigando faz uma semana por causa do Trabuco no Ministério da Fazenda. Vídeo de resposta, react de react, live de três horas.
+
+No fundo, os dois discutem uma pergunta só: o povo tem força pra segurar um governo, ou o governo precisa agradar o mercado pra não cair?
+
+Vídeos mencionados:
+
+Jones Manoel, “Helder Maldonado encontra Margaret Thatcher”:
+https://www.youtube.com/watch?v=0EcRY5k8VNE
+
+Jones Manoel, “Esse vídeo é sobre Luiz Trabuco?”:
+https://www.youtube.com/watch?v=Hfp3eogA3fI
+
+Galãs Feios, “Helder Maldonado responde Jones Manoel”:
+https://www.youtube.com/watch?v=8LjA-IBsosQ
+
+Jones Manoel no UOL:
+https://www.youtube.com/watch?v=NvsZ5utjcCQ
+
+Humberto Matos sobre a treta:
+https://www.youtube.com/watch?v=iYDNNQwvANY
+
+João Carvalho, live sobre a treta:
+https://www.youtube.com/watch?v=scv_dfojrEM
+
+João Carvalho, “Dívida pública e Austeridade”:
+https://www.youtube.com/watch?v=QEz1S7s_21A
+
+Frederico Krepe, “Um banqueiro na Fazenda”:
+https://www.youtube.com/watch?v=oMKe3JJYSd4
+
+Frederico Krepe, “O janonismo e os limites da comunicação política”:
+https://www.youtube.com/watch?v=mk1VD2Mc_xM
+
+Frederico Krepe, “Jones Manoel é o novo Ciro Gomes?”:
+https://www.youtube.com/watch?v=RHE2qo1XZEE
+
+Raul Sena (Investidor Sardinha) sobre o dólar e a bolsa:
+https://www.youtube.com/watch?v=EV6bFR4DMEo
+
+## Governo recua no ataque à Saúde e Educação; esquerda ganha tempo na luta contra o arcabouço |4.12
+João Carvalho | 2026-12-04T14:48:34+00:00
+https://www.youtube.com/watch?v=g6uGaBJ4AE4
+Destaques do Manhã Brasil desta sexta-feira (4 de dezembro):
+O governo Lula recuou da intenção de incluir um ataque direto aos pisos da Saúde e Educação na segunda parte do pacote de ajuste fiscal. O projeto em discussão entre o presidente e a área econômica previa que o crescimento das despesas com essas duas áreas ficassem limitadas ao teto de 2,5% ou ao novo teto de 2% ao ano, assim como acontece com a regra do salário mínimo. 
+Segundo apuração da reportagem do Estadão, depois de dar aval à discussão, Lula foi convencido de que a medida seria vista como estelionato eleitoral.
+Outras duas medidas em estudo atacam a Previdência Social e o BPC, mas até a noite desta quinta não se sabia se seriam de fato adotadas.
+No caso da Previdência, o estudo da área economia prevê o estabelecimento de um teto que vincule futuros reajustes à contenção do crescimento da dívida pública. Ou seja, se os gastos com o pagamento dos juros e serviço da dívida para os rentistas aumentarem, os aposentados pagariam a conta. A mesma regra valeria para o BPC.
+Espera-se para esta sexta ou para os próximos dias a divulgação do pacote parte 2. 
+Convidados do Manhã desta sexta: Frederico Krepe e mais Caio Dezorzi, dirigente da Internacional Comunista Revolucionária - Brasil e mais Mariana Bezerra  e Fernanda Lagrotta, do Movimento Reaproveita Brasil, que exige de Lula o reaproveitamento das trabalhadoras e trabalhadores demitidos em massa depois da privatização da Eletrobrás
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## A "NEP de 100 anos" e o estágio primário do socialismo do Deng
+João Carvalho | 2026-12-04T00:01:36+00:00
+https://www.youtube.com/watch?v=qfdH5egG2b0
+A "NEP de 100 anos" e o estágio primário do socialismo do Deng
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Sobra 1,3% do salário pra viver: o aluguel que derrubou a esquerda na Espanha #Shorts
+Filipe Boni | 2026-12-03T23:00:35+00:00
+https://www.youtube.com/watch?v=oogrXNAZ4Os
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=mJMDstU80GA
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Crise sem fim na direita
+Samuel Borelli | 2026-12-03T22:43:18+00:00
+https://www.youtube.com/watch?v=99suM1a_n4U
+
+
+## "A culpa não é sua, Osório": culpa é mágoa de freira
+João Carvalho | 2026-12-03T21:01:21+00:00
+https://www.youtube.com/watch?v=Qo2PXkQYpPc
+"A culpa não é sua, Osório": culpa é mágoa de freira
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## As regras que impedem o Brasil de se desenvolver
+José Kobori | 2026-12-03T21:00:18+00:00
+https://www.youtube.com/watch?v=lvrgBeel8Ic
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Como as regras do mercado limitam o desenvolvimento do Brasil? Nesse trecho da entrevista ao canal @FlowPodcast analisa como as regras econômicas e financeiras favorecem determinados interesses, restringem a atuação do Estado e dificultam o desenvolvimento nacional.
+
+Entrevista completa: https://www.youtube.com/live/HygT4TV8ZnQ?si=rZQZrmB-6RZjfyuG
+
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O Natal paulista de 2026 tá complicado
+Soberana | 2026-12-03T19:55:31+00:00
+https://www.youtube.com/watch?v=cnyLfubF9UU
+Feliz Natal ao povo paulista que regozija tremendamente da vida do homem do saco do capitalismo selvagem.
+
+O Estado vem dando uma colherada enorme no seu bolso.
+
+## O Brasil tem um problema de juros, não de déficit fiscal?
+José Kobori | 2026-12-03T18:00:31+00:00
+https://www.youtube.com/watch?v=NAXkPkrs2ek
+O Brasil tem um problema de juros, não de déficit fiscal?
+
+Assista à entrevista completa no canal @flowpdc.
+
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Escolha a sua: https://josekobori.com.br/youtube-rev
+
+## Engels escreveu verbetes de enciclopédia e Marx pedia dinheiro: não precisa ler tudo
+João Carvalho | 2026-12-03T15:01:55+00:00
+https://www.youtube.com/watch?v=_dUYnOUn8hs
+Engels escreveu verbetes de enciclopédia e Marx pedia dinheiro: não precisa ler tudo
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Warren Buffett Morreu Pagando 0,1% de Imposto
+Filipe Boni | 2026-12-03T15:00:29+00:00
+https://www.youtube.com/watch?v=HucweBfMmCA
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Em 2006, Warren Buffett disse ao New York Times que existe luta de classes, que a classe dele, a dos ricos, estava fazendo a guerra e estava ganhando. Ele morreu no dia 1º de dezembro, aos 96 anos, com 157,5 bilhões de dólares, e as homenagens disseram que a fortuna veio da paciência.
+
+Eu fui conferir a frase dele contra a vida dele. Li as cartas que ele escreveu aos acionistas, a entrevista que ele deu pra comissão que investigou a crise de 2008 e a declaração de imposto que vazou em 2021.
+
+Ele abriu o primeiro fundo com o dinheiro da tia, do sogro e da irmã. Investiu o dinheiro dos clientes do seguro, escolheu empresa que consegue aumentar o preço sem perder cliente, contou com o socorro do governo em 2008 e, entre 2014 e 2018, pagou 0,1% de imposto sobre o quanto ficou mais rico.
+
+Enquanto isso, nos Estados Unidos, o presidente de empresa passou de ganhar 21 vezes o salário do funcionário para 325 vezes. E no Brasil, quem ganha mais de 600 mil reais por ano pagava em média 2,5% de imposto de renda. Um professor paga 9,6%.
+
+## CONHECENDO A CRACOLÂNCIA DOS ESTADOS UNIDOS | Via Infinda
+Gustavo Gaiofato | 2026-12-03T14:00:11+00:00
+https://www.youtube.com/watch?v=WLZVxIAE8ms
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+## Nenhum país virou potência fazendo superávit primário!
+José Kobori | 2026-12-03T12:00:31+00:00
+https://www.youtube.com/watch?v=HFVwjuwWSwo
+Nenhum país virou potência fazendo superávit primário!
+
+Assista à entrevista completa no canal @flowpdc !
+
+#déficitfiscal #economia #ajustefiscal
+
+## 🔻 Inscrições abertas | Black Friday A Revolução da Consciência!
+José Kobori | 2026-12-03T11:00:09+00:00
+https://www.youtube.com/watch?v=E70DqKXRvfQ
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. 
+
+🎁 BÔNUS ESPECIAL: todas as trilhas incluem a aula exclusiva O Novo Ciclo Brasil 2027, com uma análise das perspectivas econômicas e dos impactos da reforma tributária.
+
+Escolha a sua: https://josekobori.com.br/youtube-rev
+
+## Nasce uma biblioteca ao vivo: a "Transteca" pra casa de acolhimento trans
+João Carvalho | 2026-12-03T00:01:00+00:00
+https://www.youtube.com/watch?v=A7SEhIewB0U
+Nasce uma biblioteca ao vivo: a "Transteca" pra casa de acolhimento trans
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Dívida pública e Austeridade: por que países ricos não seguem a nossa cartilha?
+João Carvalho | 2026-12-02T23:00:21+00:00
+https://www.youtube.com/watch?v=QEz1S7s_21A
+Olá jovens!
+
+Austeridade fiscal é uma lei da natureza ou uma escolha política, com quem ganha e quem paga? No primeiro discurso como futuro ministro da Fazenda, em 1º/12/2026, Luiz Carlos Trabuco prometeu cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública (g1). Neste vídeo eu abro os números: os juros de R$ 1,007 trilhão em 2025 diante de um déficit primário de R$ 55 bilhões (Banco Central), como funciona o arcabouço fiscal, o tamanho do Estado nos países ricos, os pisos de saúde e educação, a desigualdade e o que os estudos dizem sobre ajuste, crescimento e multiplicador fiscal. Depois, três lentes: Marx e a dívida pública, a moeda soberana (TMM) e a crítica anticolonial. No fim, as objeções mais fortes à minha tese e três indicadores pra testar em 2027 e 2028 se eu estava errado.
+
+O que tem data e fonte é fato; "capitulação" é interpretação minha, nunca da imprensa. Os juros citados são nominais: parte deles só repõe a inflação da dívida.
+
+Capítulos:
+0:00 Trabuco e a pergunta: austeridade é escolha?
+1:11 O que Trabuco prometeu e como funciona o arcabouço fiscal
+2:36 Quem é Luiz Carlos Trabuco
+4:35 A reação do mercado: bolsa e dólar
+5:34 Juros x déficit primário: a conta da dívida pública
+7:33 O Estado grande é a regra nos países ricos
+9:21 Saúde, educação e os pisos constitucionais
+12:32 Por que isso pesa mais num país desigual
+13:46 Austeridade gera crescimento? O que diz a literatura
+15:49 O multiplicador fiscal
+17:16 Marx e a dívida pública
+19:00 A moeda soberana e a TMM
+20:52 A lente anticolonial: quem fixa as regras
+21:49 As objeções mais fortes à minha tese
+24:19 Três indicadores pra testar a tese
+25:03 Conclusão: quem escolhe a austeridade?
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## O livro vira baralho: o jogo onde o sistema vence tudo, menos o povo organizado #Shorts
+Filipe Boni | 2026-12-02T22:00:25+00:00
+https://www.youtube.com/watch?v=7WyeHNoq-Fw
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=eG0F50ZjsVM
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Aniversário no sábado e medo de rejeição: "faz esse cálculo"
+João Carvalho | 2026-12-02T21:00:54+00:00
+https://www.youtube.com/watch?v=NngKfsmhW54
+Aniversário no sábado e medo de rejeição: "faz esse cálculo"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Grupo de Boulos vai para o PT: clima de alívio no PSOL | “Banqueiro filósofo” era fake news |2.12
+João Carvalho | 2026-12-02T15:05:45+00:00
+https://www.youtube.com/watch?v=Os6CK9hMqC4
+Destaques do Manhã Brasil desta quarta-feira (2 de dezembro):
+1. Guilherme Boulos e seu grupo finalmente rasgaram a fantasia e saíram do PSOL. Para surpresa de ninguém, estão embarcando no PT. Saem do partido, na bancada federal: Erika Hilton, Natália Boulos, Luciene Cavalcante e Rick Azevedo. O clima no partido é de alegria e alívio com a saída da Revolução Solidária, o grupo de Boulos. Desde a tentativa de golpe contra o PSOL com a proposta de federação com o PT, o que significaria na prática o fim do partido, o grupo perdeu credibilidade e representatividade. Muitos ativistas e militantes deixaram a Revolução Solidária e a correlação de forças mudou. O fortalecimento do MES e a criação do MRB fizeram o partido girar mais à esquerda. A esquerda do PSOL passará a ser majoritária na bancada federal, composta por Jones Manoel, Sâmia Bomfim, Glauber Braga, Guilherme Cortez, Sônia Guajajara, Talíria Petrone, Pastor Henrique Vieira, Duda Salabert, Fernanda Melchionna e Fábio Felix. Dos 10 deputados federais, seis são da esquerda do partido, sendo 3 do MRB (Jones, Glauber e Duda) e 3 do MES (Sâmia, Fernanda e Fábio Felix). 
+Uma reunião do Diretório Nacional no sábado oficializa a saída do grupo lulista e irá redesenhar a cúpula do partido. 
+
+2. E no final a história do “banqueiro (ou bancário) filósofo formado na USP” era mentira. Trabuco não é bancário nem formado em Filosofia e muito menos pela USP. A fake news foi sustentada por 20 anos e foi desmontada pela agência de notícias Reuters. Trabuco é, obviamente,, banqueiro, formado em história e por uma faculdade particular de fundo de quintal que sequer existe mais, a Faculdade de Moema. O banqueiro-ministro admitiu a fraude quando foi confrontado pela Reuters. Não é pouca coisa.  Os liberais e os progressistas usaram a fake news do “banqueiro (bancário) filósofo transformar Trabuco num personagem palatável, um filósofo humanista em tudo fora dos padrões selvagens e truculentos do capital financeiro. Sensível, intelectual, um banqueiro  (ou bancário), capaz de humanidade. Tudo mentira. Que estreia na vida pública! 
+
+No Manhã Brasil desta quarta, Glauber Braga e a chef comunista Thayla Godoy
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Lula e Janones Foram Salvar a Esquerda na Espanha. Deu Extrema Direita
+Filipe Boni | 2026-12-02T15:00:12+00:00
+https://www.youtube.com/watch?v=mJMDstU80GA
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Lula e Janones foram à Espanha ajudar a esquerda. Poucos dias depois, a direita venceu as eleições e a extrema direita saiu fortalecida. Mas será que a estratégia brasileira realmente fracassou?
+
+Eu resolvi conferir. E a resposta é muito mais interessante do que parece...
+
+## JONES MANOEL E HELDER MALDONADO (DA GALÃS FEIOS) DISCUTEM POR VÍDEO NO YOUTUBE
+Humberto Matos | 2026-12-02T15:00:11+00:00
+https://www.youtube.com/watch?v=iYDNNQwvANY
+Segue a autofagia na esquerda.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## COMO O IFOOD QUER CONTROLAR A ECONOMIA
+Gustavo Gaiofato | 2026-12-02T14:00:06+00:00
+https://www.youtube.com/watch?v=9k5t0Z5fuMI
+Vídeo original: https://www.youtube.com/watch?v=njJAgiqmO74&pp=0gcJCSwMAYcqIYzv
+
+Assine a área de membros e tenha acesso a muito mais conteúdo a partir de 7,99 por mês
+
+Aprenda História, política, economia e filosofia com as formações do ContraCurso
+
+Assista uma aula grátis:  https://youtu.be/44e42yr4wco
+
+Assinatura mensal: https://tinyurl.com/contracurso
+Assinatura anual com 30% de desconto: https://tinyurl.com/contracurso30
+
+Acesse o discord do canal e mande sua sugestão de react
+https://discord.gg/E7TuKqb5aM Gostou do vídeo? Deixe o like, compartilhe e comente.
+
+Torne-se membro GRÁTIS por um mês clicando em SEJA MEMBRO (funcionando pra alguns usuários).
+_______________________________________________________________
+Acesse meu site e confira artigos, aulas, cursos e muito mais
+www.gustavogaiofato.com.br
+______________________________________________________________
+Acesse o Discord para enviar sugestão de react: https://discord.gg/xh5GqzdkW
+
+Acesse o Discord do Clube de Leitura e participe de todas as atividades: https://discord.gg/DBsHjKURq
+_______________________________________________________________
+Compre coisinhas com as marcas parceiras do canal (me ajuda com a comissão)
+
+Editora Boitempo – Cupom GAIOFATO20
+NeoAvant (iluminação e automação residencial)
+Link com 12% off: https://neoavant.com.br/gustavogaiofato
+
+## "Morre Warren Buffett: O que Ele nos Ensinou"
+José Kobori | 2026-12-02T11:00:08+00:00
+https://www.youtube.com/watch?v=fLMxxvs7-Ww
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Morre Warren Buffett: O que ele nos ensinou? No vídeo de hoje, José Kobori relembra os principais ensinamentos do maior investidor da história e analisa seu legado para o mundo dos investimentos. Mais do que construir uma fortuna, Buffett deixou lições sobre valor, paciência, humildade e a relação entre dinheiro e sociedade.
+
+Vídeos sobre Warren Buffett: 
+
+- Segundo Warren Buffett todos os BITCOIN's do mundo não valem US$ 25 dólares!: https://youtu.be/nW3Fue1ceBM
+- Como Warren Buffett Investe: https://youtu.be/HXR7-zRM6l8
+- 91 anos de Warren Buffett e alguns de seus ensinamentos!: https://youtu.be/b3CXDA9iqE8
+- WARREN BUFFETT e os Ganhos do Proprietário: https://youtu.be/qyw-6UMCRVc
+- Warren Buffett está vendendo suas ações: https://youtu.be/KgACRbPpsKY
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Quem te vendeu rebeldia contra o sistema te entregou pro mais antigo dele #Shorts
+Filipe Boni | 2026-12-02T00:30:20+00:00
+https://www.youtube.com/watch?v=piSGxBA_voY
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=Em_mhYx7Lc8
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Bancos bateram recorde com o Brasil afundando: o ano de 2015 não fecha #Shorts
+Filipe Boni | 2026-12-01T23:00:23+00:00
+https://www.youtube.com/watch?v=1KkC6h5pTVI
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=Sv_ZhtSnH2I
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Agora ele quer voltar
+Samuel Borelli | 2026-12-01T21:44:51+00:00
+https://www.youtube.com/watch?v=EeQNs42Lqek
+
+
+## Como o capitalismo financeiro assumiu o controle do mundo?
+José Kobori | 2026-12-01T21:00:24+00:00
+https://www.youtube.com/watch?v=wKLQOPG3lEE
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Como chegamos a um mundo dominado pelo capital financeiro? Nesse trecho da entrevista ao canal @FlowPodcast, José Kobori explica como essa estrutura se consolidou, como os Estados Unidos estabeleceram as regras da economia mundial e por que o Brasil ainda enfrenta dificuldades para romper com essa lógica.
+
+Entrevista completa: https://www.youtube.com/live/HygT4TV8ZnQ?si=rZQZrmB-6RZjfyuG
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Lula vai enfrentar o mercado?
+José Kobori | 2026-12-01T19:55:33+00:00
+https://www.youtube.com/watch?v=hqcVl8JPzro
+Lula vai enfrentar o mercado?
+
+Assista à entrevista completa no canal @flowpdc!
+
+#lula #mercadofinanceiro #ajustefiscal 
+
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Escolha a sua: https://josekobori.com.br/youtube-rev
+
+## Pra Que Serve Valdemar Costa Neto?
+Filipe Boni | 2026-12-01T15:00:37+00:00
+https://www.youtube.com/watch?v=Em_mhYx7Lc8
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Valdemar Costa Neto quer negociar com Lula um indulto para Bolsonaro. Só tem um detalhe: ele mesmo já foi beneficiado por um indulto presidencial depois de ser condenado no mensalão.
+
+Mas essa história é muito maior do que um áudio vazado ou uma reunião no Palácio do Planalto.
+
+Eu fui investigar a trajetória de Valdemar Costa Neto, presidente do PL, e encontrei uma das histórias mais interessantes para entender como o poder realmente funciona em Brasília.
+
+Como um homem que não ocupa nenhum mandato consegue exercer tanta influência sobre deputados, campanhas eleitorais e negociações com o governo?
+
+## GTA 6 ESTÁ ENSINANDO MENINOS A SEREM HOMENS
+Humberto Matos | 2026-12-01T15:00:11+00:00
+https://www.youtube.com/watch?v=oC4r1q03lEc
+Já que relacionamentos reais estão difíceis para a meninada, o jogo está ensinando eles a namorarem.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## COMO A DESINFLUÊNCIA ESTÁ CRESCENDO NO MUNDO
+Gustavo Gaiofato | 2026-12-01T14:00:28+00:00
+https://www.youtube.com/watch?v=p6gVo-C3o_c
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+O fim da era dos influencers chegou? Analisamos a saturação do mercado e os desafios financeiros enfrentados por quem produz conteúdo.
+
+Este vídeo discute a possível bolha dos influenciadores digitais, abordando o cenário atual de desvalorização e a fadiga do público com o modelo tradicional de exposição. Com a ascensão dos chamados destruidores de conteúdo, a reportagem questiona se a profissão de criador ainda é sustentável a longo prazo.
+
+Exploramos como a saturação de conteúdo tem forçado muitos profissionais a repensarem suas carreiras diante da dificuldade de monetização. A análise oferece uma reflexão sobre a crise da economia da atenção e o que a nova geração espera de figuras públicas na internet.
+
+Gostou da reflexão sobre o futuro das redes? Deixe seu comentário sobre o tema e inscreva-se para acompanhar novas discussões sociais.
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras - https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?ref_=wl_share
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+0:00 O fim da era dos influenciadores digitais
+0:59 O fenômeno global da desinfluência
+2:26 A evolução da publicidade e a desconfiança
+4:37 Redes sociais: vitrines ou shoppings?
+13:57 O futuro do mercado de influência no Brasil
+
+## Quais são os riscos para o Brasil em 2027?
+José Kobori | 2026-12-01T11:00:06+00:00
+https://www.youtube.com/watch?v=nQzAo8H1-vY
+Quais são os riscos para o Brasil em 2027?
+
+#economia #taxadejuros #selic #lula
+
+## ANÚNCIO MISTERIOSO QUE IRÁ PARAR O BRASIL
+Filipe Boni | 2026-11-30T22:46:00+00:00
+https://www.youtube.com/watch?v=eG0F50ZjsVM
+Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+## O mito do livre mercado: como as grandes empresas concentram poder
+José Kobori | 2026-11-30T21:00:28+00:00
+https://www.youtube.com/watch?v=ND24PErz7O0
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Sem indústria, o Brasil não vai se desenvolver? Nesse trecho da entrevista ao canal @irmaosdiaspodcast, José Kobori e @EliasMKJabbour discutem o papel da indústria, do investimento público e do Estado no desenvolvimento econômico. Uma reflexão sobre produtividade, geração de empregos e os desafios da reindustrialização brasileira.
+
+Entrevista completa: https://www.youtube.com/watch?v=Yj5R0cDm47M
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Quem ganha menos paga mais imposto: a regra dos dividendos desde 96 #Shorts
+Filipe Boni | 2026-11-30T21:00:25+00:00
+https://www.youtube.com/watch?v=CAjyv24z5R8
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=9lJ10NA8fu0
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## NIKOLAS FERREIRA É TAXADO AO VIVO POR DEPUTADO COMUNISTA
+Gustavo Gaiofato | 2026-11-30T15:55:10+00:00
+https://www.youtube.com/watch?v=WML12HYcr5E
+Corte usado no react: https://www.youtube.com/watch?v=Yj5R0cDm47M
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Acesse o Discord do canal e participe da comunidade: https://discord.gg/prCwPn5Ez
+
+## Revirei 23 Anos de Lucro dos Bancos e Jones Tem Razão (Caso Trabuco)
+Filipe Boni | 2026-11-30T15:30:11+00:00
+https://www.youtube.com/watch?v=Sv_ZhtSnH2I
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Lula chamou Luiz Carlos Trabuco, do Bradesco, para comandar o Ministério da Fazenda. A notícia virou uma guerra entre esquerda e direita. Só que, em vez de ficar discutindo se o banqueiro é bom ou ruim, eu resolvi fazer uma coisa diferente: abrir os balanços do Banco Central e conferir quem realmente ganhou dinheiro nos últimos 23 anos.
+
+E, meu amigo, olha a conta...
+
+## O QUE VAI ACONTECER COM A ECONOMIA BRASILEIRA A PARTIR DE 2027? FARIA LIMA ESTÁ EUFÓRICA COM TRABUCO
+Humberto Matos | 2026-11-30T15:00:10+00:00
+https://www.youtube.com/watch?v=4sHaueoM3lc
+Governo toma decisão definitiva sobre política econômica.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## O verdadeiro conflito por trás do orçamento público
+José Kobori | 2026-11-30T11:00:00+00:00
+https://www.youtube.com/watch?v=bp7PWRDoCao
+O dinheiro na mão dos pobres faz a economia girar. E na mão dos ricos?
+
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Escolha a sua: https://josekobori.com.br/youtube-rev
+
+## A INDICAÇÃO DE TRABUCO E O GRANDE DEBATE NACIONAL
+Humberto Matos | 2026-11-30T01:19:33+00:00
+https://www.youtube.com/watch?v=8Bi6iXg9V8A
+O que significa a indicação polêmica de Lula e qual a grande disputa política da próxima década.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## O terrorismo econômico voltou
+José Kobori | 2026-11-29T21:00:21+00:00
+https://www.youtube.com/watch?v=lLoCT6t68Po
+🔻Inscrições abertas Black Friday "A Revolução da Consciência" - Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Vão embora do Brasil? O mesmo discurso de 2022 está de volta. Nesse corte do JK Cast, José Kobori analisa a onda de anúncios de saída do país após as eleições e questiona o terrorismo econômico que tenta associar o resultado eleitoral ao fim do Brasil.
+
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Os problemas do Homeschooling
+Soberana | 2026-11-29T15:00:39+00:00
+https://www.youtube.com/watch?v=s51-grDAaP0
+O QUE SE ESCONDE NA DEFESA DO HOMESCHOOLING?
+
+💣Já faz tempo que a escola pública e o Estatuto da Criança e Adolescente vem sendo atacados sistematicamente pela extrema-direita. Depois de "Escola Sem Partido", a mentira do "kit gay" e a desvalorização constante dos professores, agora a nova onda é a defesa do homeschooling.
+
+➡️ cezpem.com.br/apoie
+
+Roteiro: @psi.lenacentrismo 
+Edição: @daniloaguiarmusic 
+Motion: @nicolasvivan
+Trilha: @aranduestudio.wav
+
+## Por Que Rico Paga Menos Imposto Que Pobre?
+Filipe Boni | 2026-11-29T15:00:30+00:00
+https://www.youtube.com/watch?v=9lJ10NA8fu0
+Adquira “O Brasil Está Fodido | O Brasil Tem Conserto”:
+https://www.catarse.com.br/brasil-esta-fodido
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Você paga imposto no salário, na conta de luz, no arroz, no feijão e até no sabonete. Mas sabia que, proporcionalmente, os brasileiros mais pobres podem pagar mais impostos do que os mais ricos?
+
+Segundo dados do Ipea, baseados na pesquisa do IBGE de 2017–2018, os 10% mais pobres comprometiam 26,4% da renda com impostos. Já os 10% mais ricos, 19,2%.
+
+Como isso é possível?
+
+Neste vídeo, fui investigar o sistema tributário brasileiro para entender por que o imposto pesa tanto sobre quem ganha menos. Analisei relatórios da Receita Federal, estudos sobre desigualdade, a tributação de lucros e dividendos e as mudanças na legislação que começaram a valer em 2026
+
+## O problema não é errar. É errar sempre para o mesmo lado!
+José Kobori | 2026-11-29T15:00:05+00:00
+https://www.youtube.com/watch?v=e0zu9nku_9I
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+## ECONOMISTA LIBERAL EXPLICA A POLÍTICA DE JUROS NO BRASIL
+Gustavo Gaiofato | 2026-11-29T13:36:47+00:00
+https://www.youtube.com/watch?v=A7USXQn7A74
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Olívia Sensata analisa por que a taxa de juros permanece elevada no Brasil e como esse cenário impacta a economia atual.
+
+Nesta entrevista, discutimos as causas da manutenção dos juros altos, mesmo diante das críticas de Haddad, e como o comportamento do dólar influencia diretamente a estabilidade financeira do país. A conversa explora a relação entre as decisões políticas e a percepção dos agentes econômicos sobre o futuro nacional.
+
+Além de examinar o fluxo de investimentos estrangeiros, analisamos como o posicionamento de figuras políticas molda as expectativas do mercado. Entender essa dinâmica é fundamental para quem busca clareza sobre os desafios estruturais que impedem a queda das taxas no curto prazo e como as escolhas do governo afetam o custo de vida.
+
+Concorda com a análise sobre a política econômica atual ou acredita que existem outros caminhos? Deixe seu comentário sobre o tema e inscreva-se para acompanhar novas análises sobre o cenário brasileiro.
+
+## Pablo Marçal perdeu 90% da audiência em 2 anos mesmo crescendo em inscritos #Shorts
+Filipe Boni | 2026-11-29T00:00:04+00:00
+https://www.youtube.com/watch?v=83GliMZuKa0
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=VeRBadsc2eE
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Essa decoração de natal custou 20 MILHÕES
+Samuel Borelli | 2026-11-28T22:16:10+00:00
+https://www.youtube.com/watch?v=YWazXmjPnwc
+
+
+## Educação além do capital #2
+Soberana | 2026-11-28T15:00:10+00:00
+https://www.youtube.com/watch?v=A5wSdZ_d2l4
+Defender a educação pública é indispensável, mas transformá-la na resposta para todos os problemas sociais significa atribuir à escola uma tarefa que ela não pode cumprir sozinha.
+
+Como argumenta István Mészáros, a educação faz parte de uma sociedade organizada por determinadas relações de trabalho. Enquanto essas relações permanecerem as mesmas, a educação também encontrará limites para promover uma transformação profunda.
+
+É justamente por isso que a formação crítica precisa existir também para além da educação formal!
+
+➡️ cezpem.com.br/apoie
+
+Roteiro: @lenacentrismo.psi
+Edição: @sovietm0on_
+Trilha: @aranduestudio.wav 
+Motion: @nicolasvivan
+
+## BBC EXPLICA A CRISE POR TRÁS DO AJUSTE FISCAL
+Gustavo Gaiofato | 2026-11-28T11:54:39+00:00
+https://www.youtube.com/watch?v=xi67uyZow60
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+O ajuste fiscal aprovado pelo governo Lula gera intensos debates sobre os rumos da economia e o impacto nas contas públicas.
+
+Este vídeo analisa os detalhes da reforma aprovada no Congresso, examinando as mudanças estruturais que afetam diretamente áreas como saúde, educação e o funcionamento das emendas parlamentares. O objetivo é esclarecer os pontos de discórdia entre economistas e entender por que as medidas têm provocado tanto desagrado popular.
+
+Além de discutir as projeções econômicas imediatas, o conteúdo traz uma comparação com modelos internacionais para contextualizar as escolhas políticas do governo. A análise explora como esse ajuste fiscal molda a realidade brasileira e quais são as perspectivas reais para os serviços públicos diante dessas novas regras orçamentárias.
+
+Você concorda com as mudanças aprovadas no ajuste fiscal ou acredita que existem alternativas melhores? Deixe sua opinião nos comentários e inscreva-se para acompanhar novas análises sobre a política econômica brasileira.
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras - https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?ref_=wl_share
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+0:00 O dilema do ajuste fiscal
+1:54 A armadilha dos cortes de gastos
+4:40 Liberais vs. Desenvolvimentistas
+8:18 O histórico das políticas econômicas
+11:20 Por que os juros são tão altos?
+23:11 O gasto público como indutor de crescimento
+
+## Novo ministro da Economia
+Samuel Borelli | 2026-11-27T21:30:37+00:00
+https://www.youtube.com/watch?v=UXj7hnE5Sgg
+
+
+## Educação além do capital #1
+Soberana | 2026-11-27T15:00:08+00:00
+https://www.youtube.com/watch?v=1icQYdS9kvY
+A educação nunca existiu separada da sociedade.
+
+Neste Dia do Trabalhador de Telemarketing, nossa homenagem não é apenas aos trabalhadores, mas também à reflexão sobre as condições que moldam o trabalho na sociedade em que vivemos.
+
+Valorizar quem trabalha também significa questionar por que determinadas profissões são marcadas por metas abusivas, alta rotatividade e precarização, e qual é o papel da educação na reprodução ou na transformação dessa realidade.
+
+➡️ cezpem.com.br/apoie
+
+Roteiro: @psi.lenacentrismo 
+Edição: @sovietm0on_ 
+Motion: @nicolasvivan 
+Trilha: @aranduestudio.wav
+
+## KOBORI EXPLICA PORQUE TAXAR EMPRESAS
+Gustavo Gaiofato | 2026-11-26T21:00:25+00:00
+https://www.youtube.com/watch?v=cvuTzSZbOiQ
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+## Educação da pessoa Autista
+Soberana | 2026-11-26T15:00:13+00:00
+https://www.youtube.com/watch?v=-6M-oAN5b3M
+Discutir inclusão é também discutir que escola está sendo construída, para quem ela funciona e quais mudanças são necessárias para que a pessoa autista não esteja apenas presente, mas tenha seu direito à educação efetivamente garantido. 
+
+➡️ cezpem.com.br/apoie
+
+Roteiro: @mrsvanessasantana / @psi.lenacen
+Edição: @sovietm0on_ 
+Animação: @nicolasvivan 
+Trilha: @daniloaguiarmusic
+
+## ELIAS JABBOUR analisa as PRIVATIZAÇÕES no BRASIL
+Gustavo Gaiofato | 2026-11-25T21:00:25+00:00
+https://www.youtube.com/watch?v=zqXVIiNYvbY
+Filmicca: Passe Anual via Pix
+Por R$ 99,90 você assina 1 ano de streaming da Filmicca, com app para smart TV, celular e tablet. A promoção vale até 30/11, e no ano seguinte dá para renovar pelo mesmo valor, também no Pix.
+👉 https://www.filmicca.com.br
+
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Elias Jabbour analisa a situação política do Brasil e os impactos das privatizações na economia nacional.
+
+Nesta discussão sobre o cenário atual, o economista Elias Jabbour apresenta uma reflexão crítica sobre as consequências das políticas de privatização para o desenvolvimento do país. O conteúdo explora como a venda de ativos estatais molda a realidade social e econômica, oferecendo uma visão fundamentada para quem busca entender os bastidores das decisões governamentais.
+
+O debate aborda os riscos da desindustrialização e o papel do Estado na soberania econômica. Através de uma análise política rigorosa, o convidado detalha os efeitos dessas medidas no longo prazo, proporcionando uma compreensão clara sobre o futuro do Brasil diante das atuais transformações estruturais.
+
+Gostou da análise sobre os rumos do país? Deixe seu comentário sobre o tema e inscreva-se para acompanhar novas discussões sociais.
+
+## Aula inaugural Cursinho Popular
+Soberana | 2026-11-25T15:00:17+00:00
+https://www.youtube.com/watch?v=tpxim7tM1F0
+O Cursinho Popular do CeZPEM é 100% gratuito e depende do seu apoio pra funcionar. Acesse cezpem.com.br/apoie e vem construir uma educação verdadeiramente revolucionária com a gente!
+
+✊ Acesse cezpem.com.br/apoie e nos ajude a manter o projeto funcionando.
+
+➡️ cezpem.com.br/apoie
+
+## O AVANÇO DA EXTREMA-DIREITA NA ÁFRICA DO SUL
+Ian Neves | 2026-11-25T13:21:55+00:00
+https://www.youtube.com/watch?v=PZ5QLLT3bjk
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+https://www.cnnbrasil.com.br/internacional/africa-do-sul-milicias-ameacam-imigrantes-e-expoem-falhas-do-governo/
+https://diplomatique.org.br/a-africa-do-sul-tomada-pela-afrofobia/
+https://theconversation.com/south-africans-are-learning-that-theyre-not-that-exceptional-after-all-75884
+https://www.legislation.gov.uk/ukpga/Geo4/4/34/enacted
+https://www.britannica.com/topic/Native-Urban-Areas-Act
+https://www.britannica.com/topic/African-National-Congress
+https://www.anc1912.org.za/policy-documents-1949-38th-national-conference-programme-of-action-statement-of-policy-adopted/
+https://mst.org.br/2026/01/08/o-congresso-nacional-africano-cna-da-luta-contra-o-apartheid-a-implementacao-do-neoliberalismo/
+https://sahistory.org.za/article/angolan-civil-war-1975-2002-brief-history
+https://blackpast.org/global-african-history/the-mozambican-civil-war-1977-1992/
+https://www.esquerda.net/artigo/eua-em-africa-impedir-emancipacao-manter-o-dominio-1957-2026/99030
+https://www.tandfonline.com/doi/pdf/10.1080/03768358608439267
+https://www1.folha.uol.com.br/fsp/turismo/fx081205.htm
+https://www.britannica.com/topic/SWAPO-Party-of-Namibia
+https://www1.folha.uol.com.br/fsp/1994/5/10/mundo/2.html
+https://www.youtube.com/watch?v=0VbNrxHLYWg
+https://www.youtube.com/shorts/VmkuICYbMt0
+https://oglobo.globo.com/mundo/estrutura-montada-no-apartheid-mantem-africa-do-sul-como-sociedade-mais-desigual-do-mundo-25143023
+https://www1.folha.uol.com.br/fsp/mundo/ft24099801.htm
+https://web.archive.org/web/20120331101705/http://www.nmmu.ac.za/documents/theses/AAFabbriciani.pdf
+https://www.bbc.com/portuguese/noticias/2013/12/131209_mandela_economia_rp
+https://news.un.org/pt/story/2008/12/1216581
+https://repositorio.ipea.gov.br/server/api/core/bitstreams/fc8dbd87-a2b7-4ac2-8d24-1051d4b12353/content
+https://www.terra.com.br/noticias/mundo/africa-do-sul-anuncia-intervencao-militar-contra-rebeldes-ruandeses-na-rdc,fa0b2f0a533ea410VgnCLD200000b1bf46d0RCRD.html
+https://www.voaportugues.com/a/insurg%C3%AAncia-em-cabo-delgado-interven%C3%A7%C3%A3o-militar-da-sadc-%C3%A9-salutar-mas-%C3%A9-preciso-apaziguar-cora%C3%A7%C3%B5es-infelizes-dizem-analistas/5567877.html
+https://www.bbc.com/portuguese/reporterbbc/story/2008/01/080125_africasulenergiafn
+https://noticias.uol.com.br/internacional/ultimas-noticias/2010/05/24/paises-da-africa-subsaariana-ainda-sentem-reflexos-da-crise-financeira-de-2008.htm
+https://www.brasildefato.com.br/colunista/fome-e-pandemia-pelo-mundo/2020/10/20/covid-19-e-a-fome-o-caso-da-africa-do-sul/
+https://www.cnnbrasil.com.br/internacional/africa-do-sul-enfrenta-cortes-de-energia-por-falhas-em-unidades-de-geracao/
+https://pt.tradingeconomics.com/south-africa/unemployment-rate
+https://noticias.uol.com.br/ultimas-noticias/efe/2019/05/03/corrupcao-e-desigualdade-o-grande-obstaculo-da-africa-do-sul-democratica.htm
+https://g1.globo.com/mundo/noticia/2021/07/07/ex-presidente-jacob-zuma-e-preso-na-africa-do-sul.ghtml
+https://www.rfi.fr/br/%C3%A1frica/20240601-sem-maioria-partido-de-mandela-ser%C3%A1-obrigado-a-negociar-para-se-manter-no-poder-na-%C3%A1frica-do-sul
+https://mg.co.za/politics/2026-06-04-mk-party-backs-march-and-march/
+https://www.dw.com/pt-002/%C3%A1frica-do-sul-como-%C3%A9-que-o-governo-est%C3%A1-a-responder-%C3%A0-xenofobia/a-77748471
+
+## Desigualdade social: a vida de quem constrói o Brasil por dentro
+Gustavo Gaiofato | 2026-11-25T11:29:26+00:00
+https://www.youtube.com/watch?v=TdvEErF834I
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Marcelo Baccarini analisa a realidade do trabalhador brasileiro, focando na história de um pedreiro com 30 anos de profissão.
+
+O vídeo traz uma reflexão sobre a desigualdade social, acompanhando o cotidiano de um profissional que levanta casas para outros, mas que ainda não possui a sua própria moradia. A análise expõe as dificuldades financeiras enfrentadas por quem constrói o país, exemplificando através da remuneração insuficiente recebida por serviços de construção civil.
+
+Ao discutir a desvalorização da mão de obra, o conteúdo questiona por que o trabalho de um pedreiro experiente é frequentemente subestimado em nossa economia. É um olhar crítico sobre as condições de trabalho e a falta de acesso à moradia digna para a classe trabalhadora.
+
+Gostou da análise? Deixe seu comentário sobre o tema e inscreva-se para acompanhar novas discussões sociais.
+
+0:00 A rotina de quem constrói sonhos alheios
+0:45 A falácia da má administração financeira
+4:40 Capitalismo dependente e a desvalorização
+8:26 A vida em poucos metros quadrados
+11:55 Ferramentas, tempo e o ciclo da escassez
+17:12 O pedreiro como empresário de si mesmo
+
+## 5 Mentiras sobre educação pública
+Soberana | 2026-11-24T23:13:11+00:00
+https://www.youtube.com/watch?v=4Bj4OyxBaZo
+5 MENTIRAS sobre a educação pública no Brasil ❌ 
+
+❌ O problema da educação no Brasil é a doutrinação de esquerda?
+❌ O Brasil gasta muito com educação?
+❌ Privatiza que melhora?
+❌ Professor ganha muito e trabalha pouco?
+❌  A universidade pública está decadente?
+
+No fim das contas… todos esses “sensos comuns” tiram o foco do problema real e jogam a culpa em quem tá mais vulnerável.
+
+➡️ cezpem.com.br/apoie
+
+Roteiro: @dudabolche 
+Edição: @sovietm0on_ 
+Motion: @nicolasvivan 
+Trilha: @daniloaguiarmusic
+
+## Lula, China e os interesses por trás do ajuste fiscal
+Laura Sabino | 2026-11-24T22:58:45+00:00
+https://www.youtube.com/watch?v=OK4BTrQWTn4
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+Como a economia chinesa conseguiu enfrentar os Estados Unidos fazendo justamente o contrário do que defendem os economistas neoliberais? E o que isso revela sobre o novo ajuste fiscal do governo Lula?
+Neste vídeo, explico como funciona a dívida pública brasileira, o que são déficit e superávit primário, quem se beneficia dos juros elevados e como a autonomia do Banco Central, o tripé macroeconômico e o arcabouço fiscal limitam a política econômica brasileira.
+
+Também analiso o PLP 299, a proposta de ajuste fiscal do governo Lula, suas contradições, as diferenças em relação ao tesouraço defendido por Flávio Bolsonaro e o avanço da austeridade fiscal na América Latina.
+
+## Por que estão largando emprego pra jogar GTA VI?
+Gustavo Gaiofato | 2026-11-24T10:50:55+00:00
+https://www.youtube.com/watch?v=lq6IfuRRnAc
+
+
+## Jair pode fugir
+Samuel Borelli | 2026-11-23T21:35:44+00:00
+https://www.youtube.com/watch?v=YI9-54WGGI4
+
+
+## ENG LÉO É AGREDIDO DEPOIS DE SER TRANSFÓBICO
+Gustavo Gaiofato | 2026-11-23T16:51:52+00:00
+https://www.youtube.com/watch?v=mmzahj7X6CM
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+## ALA GOVERNISTA QUER CRIAR RECESSÃO: O QUE EXPLICA A CRISE NA ESQUERDA
+Humberto Matos | 2026-11-23T15:00:10+00:00
+https://www.youtube.com/watch?v=KnuzyPLtvO8
+Kobori e Lindberg explicam a tática derrotista de ala governista majoritária.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## A pobreza dos idosos na Europa
+Gustavo Gaiofato | 2026-11-23T11:36:13+00:00
+https://www.youtube.com/watch?v=jX4aBGkfXTo
+
+
+## BAIXARIA NA ESQUERDA REVELA ENTRANHAS DA POLÍTICA
+Humberto Matos | 2026-11-23T00:59:54+00:00
+https://www.youtube.com/watch?v=9ZK1wat4mI0
+O que rola no submundo da política?
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Dia da Consciência Negra
+Soberana | 2026-11-21T16:03:22+00:00
+https://www.youtube.com/watch?v=xQkE8OciSU0
+ENSINO DA CULTURA AFROBRASILEIRA É LEI!
+
+Ainda assim, até hoje essa parte fundamental da história brasileira não é abordada como deveria ser nas escolas do nosso país, deixando muitas figuras importantes no esquecimento.
+
+🔥  Antonieta de Barros é uma delas. Educadora, jornalista e política, fez história não somente como a primeira mulher negra a ser eleita deputada estadual em Santa Catarina, mas também pelo seu trabalho crítico no jornalismo, pela luta da inclusão de mulheres e negros na sociedade e pela democratização da educação, especialmente a alfabetização.
+
+➡️ cezpem.com.br/apoie
+
+Pesquisa e Roteiro: @rafael_bgita 
+Edição: @sovietm0on_ 
+Trilha: @daniloaguiarmusic 
+Motion: @nicolasvivan
+
+## Regulamentação das IAs
+Soberana | 2026-11-21T15:54:22+00:00
+https://www.youtube.com/watch?v=Q0nrjNNJp6c
+REGULAMENTAR A IA É URGENTE 🤖
+
+📝 O uso da IA por parte dos estudantes tem feito com que eles terceirizem seu raciocínio, atrapalhando seu desenvolvimento de interpretação e pensamento crítico.
+
+💰 Além disso a IA não possui compromisso ético. Isso permite que veícule desinformação e transforme em produtos lucrativos as informações e desabafos compartilhados com ela. E o pior: pode até levar à morte, como foi o caso de um rapaz que se aconselhava através de uma IA,
+
+➡️ cezpem.com.br/apoie
+
+Pesquisa, roteiro e edição: @juliasolpin
+Revisão: @pedagolitica 
+Trilha sonora: @daniloaguiarmusic
+
+## Ciência x Capitalismo
+Soberana | 2026-11-21T15:49:09+00:00
+https://www.youtube.com/watch?v=aNA1Yo-Wv50
+Ciência x Capitalismo
+
+🧪 No Dia Nacional da Ciência e do Pesquisador, trazemos a infeliz realidade dos trabalhadores da ciência no Brasil.
+
+Com uma carga de trabalho brutal e exigência altíssima de produtividade, nossos pesquisadores em contrapartida recebem nenhum direito trabalhista ou reconhecimento, e salários muito baixos.
+
+➡️ cezpem.com.br/apoie
+
+Pesquisa: @sovietm0on_
+Roteiro: @rafael_bgita
+Edição: @sovietm0on_
+Motion: @nicolasvivan
+Trilha sonora: @daniloaguiarmusic
+
+## ATENÇÃO! Educação do Paraná em perigo!
+Soberana | 2026-11-21T15:33:29+00:00
+https://www.youtube.com/watch?v=QUDaJCSn3JE
+Professores do Paraná, ATENÇÃO! ⚠️📢
+
+⚠️ Renato Feder, Ratinho Jr. e Roni Miranda estão tocando um laboratório neoliberal na educação do estado do Paraná.
+
+É urgente a organização da categoria dos educadores para combater e derrubar cada ação desses agentes da burguesia. 
+
+🛠️ Organize-se no CeZPEM e atue politicamente para isto! 👩🏻‍💻📓✍🏻
+
+➡️ cezpem.com.br/apoie
+
+## Zoia Prestes sobre o materialismo
+Soberana | 2026-11-21T15:24:18+00:00
+https://www.youtube.com/watch?v=uBloJUfMPxc
+É possível e necessário que a gente entenda o desenvolvimento humano como uma construção do materialismo histórico dialético, onde o meio social interefere diretamente no sujeito. Fala da Zoia Prestes em ocasião da formação interna do CeZPEM sobre Lev Vigotski e a  Psicologia Histórico-Cultural.
+
+Organize-se no CeZPEM.
+
+➡️ cezpem.com.br/apoie
+
+## O papel da Soberana na frente de massa do CEZPEM
+Soberana | 2026-11-21T15:20:22+00:00
+https://www.youtube.com/watch?v=l86O21Ol1Yc
+O papel da Soberana, como uma organização de vanguarda, é o de assegurar que nossas frentes de massa tenham as ferramentas necessárias para organizar a classe trabalhadora em suas dieferentes categorias, demandas e necessidades. 
+
+A disputa política deve se dar de forma organizada, e a vanguarda é fundamental pra isso. 
+
+Se organizem nas nossas frentes de massa!
+
+➡️ cezpem.com.br/apoie
+
+## COMO É A VIDA DOS BRASILEIROS QUE NÃO TEM CHEFE
+Gustavo Gaiofato | 2026-11-21T11:47:23+00:00
+https://www.youtube.com/watch?v=WhH-ey7G8eo
+Vídeo original: https://www.youtube.com/watch?v=nUSvw9dueTs
+
+Lista do Clube 2027 na Amazon: https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?ref_=wl_share 
+
+Meu site com cursos, aulas e artigos www.gustavogaiofato.com.br
+
+Participe do Discord: https://discord.gg/xh5GqzdkW
+
+Editora Boitempo – Cupom GAIOFATO20
+
+NeoAvant (iluminação e automação residencial)
+Link com 12% off: https://neoavant.com.br/gustavogaiofato
+
+## A POBREZA ENTRE OS IDOSOS DA EUROPA
+Gustavo Gaiofato | 2026-11-20T12:27:43+00:00
+https://www.youtube.com/watch?v=2U6Qu5KdVOE
+Vídeo original: https://www.youtube.com/watch?v=V-92Tz64GWQ&pp=ygUJZHcgYnJhc2ls0gcJCRAIAYcqIYzv
+
+Gostou do vídeo? Deixe o like, compartilhe e comente.
+
+Quer apoiar meu trabalho e acessar mais conteúdo?
+Assine a área de membros a partir de 7,99 por mês!
+_______________________________________________________________
+Acesse meu site e confira artigos, aulas, cursos e muito mais
+www.gustavogaiofato.com.br
+______________________________________________________________
+Acesse o Discord para enviar sugestão de react: https://discord.gg/xh5GqzdkW
+
+Conecte sua conta do YouTube ao Discord e acesse a área EXCLUSIVA para membros apoiadores: https://discord.gg/bNGRFq4C6 
+
+Acesse o Discord do Clube de Leitura e participe de todas as atividades: https://discord.gg/DBsHjKURq 
+_______________________________________________________________
+Compre com as marcas parceiras do canal e garanta descontos exclusivos
+
+Editora Boitempo – Cupom GAIOFATO20
+
+NeoAvant (iluminação e automação residencial)
+Link com 12% off: https://neoavant.com.br/gustavogaiofato
+
+## Acabou o almoço de domingo das famílias
+Samuel Borelli | 2026-11-19T21:20:46+00:00
+https://www.youtube.com/watch?v=LZMqV1NMvoc
+
+
+## MAICON KUSTER MOSTRA PESSOAS LARGANDO O EMPREGO PRA JOGAR GTA
+Gustavo Gaiofato | 2026-11-19T13:47:42+00:00
+https://www.youtube.com/watch?v=M0NekkM2LnU
+Vídeo original: https://www.youtube.com/watch?v=smIV31tfCU0
+
+Gostou do vídeo? Deixe o like, compartilhe e comente.
+
+Quer apoiar meu trabalho e acessar mais conteúdo?
+Assine a área de membros a partir de 7,99 por mês!
+_______________________________________________________________
+Acesse meu site e confira artigos, aulas, cursos e muito mais
+www.gustavogaiofato.com.br
+______________________________________________________________
+Acesse o Discord para enviar sugestão de react: https://discord.gg/xh5GqzdkW
+
+Conecte sua conta do YouTube ao Discord e acesse a área EXCLUSIVA para membros apoiadores: https://discord.gg/bNGRFq4C6 
+
+Acesse o Discord do Clube de Leitura e participe de todas as atividades: https://discord.gg/DBsHjKURq 
+_______________________________________________________________
+Compre com as marcas parceiras do canal e garanta descontos exclusivos
+
+Editora Boitempo – Cupom GAIOFATO20
+
+NeoAvant (iluminação e automação residencial)
+Link com 12% off: https://neoavant.com.br/gustavogaiofato
+
+## O BITCOIN ACABOU E NINGUÉM FALOU NADA, COM JOSÉ KOBORI
+Humberto Matos | 2026-11-18T15:00:06+00:00
+https://www.youtube.com/watch?v=PodGUtx0HZk
+Kobori e Sestaro debatem sobre moeda e bitcoin.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Flávio deixou vazar a localização 📍
+Samuel Borelli | 2026-11-17T21:33:49+00:00
+https://www.youtube.com/watch?v=km13JGQ12M0
+
+
+## A DERROTA DE NETANYAHU NAS ELEIÇÕES DE ISRAEL
+Ian Neves | 2026-11-17T20:10:29+00:00
+https://www.youtube.com/watch?v=_pzVVj-GVoI
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+🎄Doe para o Natal Sem Fome do MLB 🎄
+Pix: natalsemfomemlb@gmail.com
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/10/guerra-em-gaza-deixa-74643-mortos-e-175962-feridos-desde-2023.ghtm
+https://www.aljazeera.com/news/2026/7/17/israel-headed-for-october-election-as-parliament-dissolved?
+https://oglobo.globo.com/mundo/noticia/2026/10/26/eleicoes-em-israel-guia-pratico-mostra-como-funciona-sistema-que-definira-o-futuro-de-netanyahu.ghtml
+https://g1.globo.com/mundo/noticia/2026/11/11/a-batalha-do-novo-parlamento-de-israel-que-pode-decidir-o-futuro-politico-de-netanyahu.ghtml
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/10/27/recorde-de-comparecimento-leva-participacao-eleitoral-em-israel-a-743.ghtm
+https://www.bbc.com/portuguese/articles/cm5yn0lyzpq3o
+https://www.timesofisrael.com/with-all-votes-counted-netanyahus-bloc-at-53-seats-eisenkots-48-arab-parties-19/
+https://www.timesofisrael.com/liveblog_entry/poll-61-of-israelis-dont-want-netanyahu-to-run-for-reelection-support-term-limits-for-future-pms/
+https://rr.pt/especial/mundo/2026/10/07/israel-um-pais-traumatizado-netanyahu-com-popularidade-em-queda-pode-ser-segunda-forca-no-knesset/488016/
+https://worldisraelnews.com/nearly-three-quarters-of-israel-jews-reject-full-gaza-withdrawal/
+https://jppi.org.il/en/%D7%9E%D7%93%D7%93-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA-%D7%9C%D7%90%D7%95%D7%92%D7%95%D7%A1%D7%98-2026/
+https://www.jpost.com/israel-news/article-905340
+https://operamundi.uol.com.br/guerra-eua-israel-x-ira/maioria-dos-israelenses-acreditam-que-ira-venceu-guerra-aponta-pesquisa/
+https://pt.euronews.com/2025/06/18/porque-e-que-a-cupula-de-ferro-nao-conseguiu-intercetar-os-misseis-iranianos
+https://oglobo.globo.com/economia/noticia/2026/04/02/envolvido-na-guerra-no-oriente-medio-israel-tem-a-13a-gasolina-mais-cara-do-mundo-ira-tem-o-segundo-preco-mais-barato.ghtml
+https://www.dw.com/pt-br/o-que-%C3%A9-a-reforma-do-judici%C3%A1rio-aprovada-por-israel/a-66332287
+https://www.bbc.com/portuguese/internacional-50481985
+https://g1.globo.com/mundo/noticia/2023/07/22/milhares-protestam-em-israel-contra-reforma-judicial.ghtml
+https://www.bbc.com/portuguese/articles/c0dyxg20ndeo
+https://agenciabrasil.ebc.com.br/internacional/noticia/2025-11/netanyahu-pede-perdao-em-julgamento-de-corrupcao-que-ja-dura-anos
+https://expresso.pt/medio-oriente/2025-12-01-presidente-israelita-promete-considerar-apenas-interesses-do-estado-e-da-sociedade-no-perdao-a-netanyahu-c2722cbf
+https://cbn.globo.com/mundo/noticia/2026/03/05/donald-trump-pressiona-isaac-herzog-por-perdao-imediato-a-benjamin-netanyahu.ghtml
+https://agenciabrasil.ebc.com.br/internacional/noticia/2024-10/estado-palestino-faria-israel-repartir-meio-trilhao-em-petroleo-e-gas
+https://g1.globo.com/mundo/noticia/2026/11/08/presidente-de-israel-oficializa-escolha-de-rival-de-netanyahu-para-tentar-formar-novo-governo.ghtml
+https://www.cnnbrasil.com.br/internacional/eisenkot-rival-de-netanyahu-enfrenta-desafio-para-formar-governo-entenda/
+https://www1.folha.uol.com.br/mundo/2026/11/principais-partidos-arabes-anunciam-apoio-a-gadi-eisenkot-para-formar-governo-em-israel.shtml
+https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-toma-posse-sem-um-novo-governo-definido/
+https://www.bbc.com/portuguese/articles/cxe8r9gmj699o
+https://cnnportugal.iol.pt/donald-trump/benjamin-netanyahu/trump-pressiona-netanyahu-para-desbloquear-plano-de-paz-em-gaza-numa-altura-em-que-primeiro-ministro-israelita-arrisca-perder-o-poder/20261108/6af0c951d34e9ce6f1b439ef
+https://www.cnnbrasil.com.br/internacional/trump-diz-que-grande-aversao-a-israel-cooperou-para-derrota-nas-midterms/
+https://www.cnnbrasil.com.br/internacional/trump-declara-apoio-total-e-irrestrito-a-netanyahu-nas-eleicoes-de-israel/
+
+## BASE RACHOU: PT VAI DISCUTIR PLANO MORETTI ANTES DE LEVAR PARA A CÂMARA - ONDE ESTÁ A AUSTERIDADE?
+Humberto Matos | 2026-11-17T15:00:08+00:00
+https://www.youtube.com/watch?v=f7A2w5qV6dQ
+A mobilização popular nas ruas e nas redes está constrangendo o Governo.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## TESOURAÇO DO LULA?
+Humberto Matos | 2026-11-16T01:19:58+00:00
+https://www.youtube.com/watch?v=HJVqRVu6n9E
+Esquenta o debate na esquerda, sobre o ajuste fiscal.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## O FIASCO DO PARAGUAI
+Ian Neves | 2026-11-13T16:16:08+00:00
+https://www.youtube.com/watch?v=uuxubEXBn2s
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+https://www.cnnbrasil.com.br/internacional/santiago-pena-e-detido-pela-policia-do-paraguai-apos-impeachment/
+https://www.bbc.com/portuguese/articles/cvg5225nyxxo
+https://pbs.twimg.com/media/HWPfsFbXYAAJ7CB?format=webp&name=large
+https://www.facebook.com/reel/1429833879337442
+https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/06/por-que-brasileiros-querem-morar-no-paraguai.ghtml
+https://www.elsalvador.com/noticias/internacional/ascenso-caida-ueno-bank/1302820/2026/
+https://www.grupovazquez.com/nuestra-historia/
+https://www.ueno.com.py/beneficios/
+https://www.forbes.com.py/macroeconomia/ueno-bank-incluye-mas-1-millon-paraguayos-paraguayas-nunca-antes-tuvieron-acceso-sistema-bancario-n88338
+https://infonegocios.com.py/nota-principal/mas-cuentas-bancarias-pero-mas-ahorro-el-desafio-de-transformar-la-inclusion-financiera-en-una-cultura
+https://www.elheraldopy.com/economia/paraguay-163-millones-de-trabajadores-siguen-informales/
+https://www.forbes.com.py/money/ueno-bank-alcanza-mejor-semestre-su-historia-consolida-su-impacto-inclusion-financiera-paraguay-n94257
+https://elparametro.com/la-ruta-del-dinero-como-ueno-llego-a-concentrar-usd-850-millones-de-fondos-publicos
+https://oviedopress.com/ueno-bank-triplica-su-participacion-en-fondos-del-ips-en-solo-seis-meses/
+https://elparametro.com/el-negocio-redondo-de-ueno-bank-fondos-publicos-que-vuelven-al-mercado-como-creditos-privados
+https://www.abc.com.py/politica/2026/10/13/depositos-publicos-coinciden-con-prestamos-de-ueno-a-vinculadas/
+https://veja.abril.com.br/economia/entenda-o-que-levou-a-quebra-do-ueno-bank-no-paraguai/
+https://www.bbc.com/portuguese/articles/cjy56zrrnn25o
+https://oglobo.globo.com/economia/noticia/2026/11/04/quebra-do-banco-ueno-paralisa-comercio-no-paraguai.ghtml
+https://www.bbc.com/portuguese/articles/c6eq33z529jwo
+https://www.poder360.com.br/poder-internacional/protestos-contra-presidente-do-paraguai-tem-7-detidos/
+https://x.com/Poder360/status/2118680786060616006/video/1
+https://www.instagram.com/reel/Dfcdrl1hGKH/
+https://timesbrasil.com.br/mundo/quem-e-santiago-pena-presidente-do-paraguai-que-deixou-o-cargo-apos-crise-do-ueno-bank/
+https://www.instagram.com/reel/DfhftsNnOnd/
+https://www.poder360.com.br/poder-internacional/congresso-do-paraguai-e-convocado-para-tratar-de-renuncia-de-pena/
+https://g1.globo.com/jornal-nacional/noticia/2026/11/06/presidente-destituido-do-paraguai-santiago-pena-e-preso-em-assuncao.ghtml
+https://www.infomoney.com.br/minhas-financas/reforma-tributaria-justifica-mudanca-de-endereco-fiscal-para-o-paraguai-entenda/
+https://deolhonosruralistas.com.br/deolhonoparaguai/2017/11/06/proprietarios-brasileiros-tem-14-das-terras-paraguaias/
+
+## Finalmente! 1 década depois
+Samuel Borelli | 2026-11-12T22:27:30+00:00
+https://www.youtube.com/watch?v=9uGPwLPiS00
+
+
+## INTRODUÇÃO AO MATERIALISMO HISTÓRICO E DIALÉTICO: CURSO DE FORMAÇÃO DO PCdoB
+Humberto Matos | 2026-11-12T15:00:07+00:00
+https://www.youtube.com/watch?v=oNWTO_pN0XA
+Breve introdução ao marxismo.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## COMEÇA A ORGANIZAÇÃO COMUNISTA: PALESTRA EM PELOTAS
+Humberto Matos | 2026-11-11T15:00:08+00:00
+https://www.youtube.com/watch?v=d7sLKMr8oW0
+Palestra de organização em Pelotas/RS
+
+## Surreal! Novo boicote bolsonarista
+Samuel Borelli | 2026-11-10T22:00:12+00:00
+https://www.youtube.com/watch?v=tCGyvhtOvw0
+
+
+## OS ESQUEMAS DA FAMÍLIA TRUMP
+Ian Neves | 2026-11-10T20:05:34+00:00
+https://www.youtube.com/watch?v=ISCJhuhjy5U
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+so links sem titulos, numeraçao e enter entre eles.
+https://www.reuters.com/legal/government/delaware-court-upholds-voting-by-companies-small-towns-election-2026-05-26/
+https://www.vanityfair.com/story/jared-kushner-hacked-phone-secret-negotiations
+https://g1.globo.com/mundo/noticia/trump-anuncia-retirada-dos-eua-de-acordo-nuclear-com-o-ira.ghtml
+https://g1.globo.com/mundo/noticia/2025/05/13/trump-chega-a-arabia-saudita-para-fechar-acordos-comerciais-e-tratar-de-conflitos-no-oriente-medio.ghtml
+https://g1.globo.com/mundo/noticia/2025/02/06/ideia-de-construir-riviera-em-gaza-remonta-ao-genro-de-trump-jared-kushner.ghtml
+https://g1.globo.com/mundo/noticia/2026/01/15/trump-governo-transicao-gaza.ghtml
+https://www.bbc.com/portuguese/articles/c62rdwl7k15o
+https://www.bbc.com/portuguese/articles/cp8jg0gj1p5o
+https://boardofpeace.org/members/jared-kushner
+https://veja.abril.com.br/mundo/membros-do-hamas-se-reunem-com-genro-de-trump-para-negociacoes-de-paz/
+https://www.motherjones.com/politics/2026/06/jared-kushner-iran-peace-deal-negotiations-mou-memorandum-understanding-sanctions-oil-strait-hormuz-surrender-failure-defeat-conflict-interest/
+https://www.cnnbrasil.com.br/internacional/witkoff-e-kushner-levam-plano-de-paz-dos-eua-a-kiev-apos-reuniao-com-putin/
+https://valor.globo.com/mundo/noticia/2026/02/23/reconstrucao-da-ucrania-custara-quase-us-600-bilhoes-calcula-banco-mundial.ghtml
+https://g1.globo.com/jornal-nacional/noticia/2026/07/01/empresas-de-trump-tem-receita-bilionaria-em-2025-e-reacendem-debate-sobre-conflito-com-decisoes-de-governo.ghtml
+https://www.forbes.com/sites/mollybohannon/2025/01/13/donald-trump-jr-joins-prediction-market-kalshi/?utm_source=chatgpt.com
+https://timesbrasil.com.br/mundo/fundo-ligado-a-donald-trump-ultrapassa-us-1-bilhao-em-ativos-apos-retorno-a-presidencia/
+https://br.investing.com/news/stock-market-news/1789-capital-lidera-rodada-de-us-1-bilhao-na-polymarket-avaliada-em-us-21-bilhoes-2053560
+https://oglobo.globo.com/mundo/noticia/2026/04/23/militar-dos-eua-e-preso-apos-lucrar-mais-de-us-400-mil-em-previsoes-futuras-sobre-a-captura-de-maduro.ghtml
+https://veja.abril.com.br/economia/flavio-reduz-vantagem-sobre-lula-mas-ainda-lidera-com-folga-no-polymarket/#google_vignette
+https://www.bloomberglinea.com.br/mercados/cmn-proibe-mercados-de-previsao-sobre-eleicoes-e-esportes-no-brasil/
+https://www.bbc.com/portuguese/articles/cy522nryvryo
+https://www.cnnbrasil.com.br/politica/a-pedido-do-governo-meta-derruba-perfil-de-site-de-apostas-sobre-eleicoes/
+https://relatorioreservado.com.br/noticia/210734
+https://www.instagram.com/p/DerxTjCEeDh/
+https://www.instagram.com/p/DeZV7SoIDFY/
+https://x.com/BolsonaroSP/status/2052119989801398300/video/1
+https://g1.globo.com/mundo/noticia/2026/11/04/eleicoes-nos-eua-democratas-conquistam-maioria-da-camara-e-no-senado-impoem-derrota-a-trump-e-assumem-controle-do-congresso.ghtml
+
+## Surtou + defendeu o Vorcaro
+Samuel Borelli | 2026-11-09T21:08:00+00:00
+https://www.youtube.com/watch?v=_XPixAtmN0U
+
+
+## A BATALHA DOS JUROS: BANCO CENTRAL MANTÉM TAXA BÁSICA EM 13,75%
+Humberto Matos | 2026-11-09T01:01:48+00:00
+https://www.youtube.com/watch?v=FhlMqPvjBYA
+Governo Lula segue em disputa. 
+
+Minutagem
+
+0:00 - Início;
+2:31 - Possível Secretário de Zucco fala em parcelamento de salários no RS;
+5:43 - UENO Bank ficava com 15% dos tributos do Paraguai;
+11:38 - Trump sofre grande derrota nas eleições de meio de mandato nos EUA;
+14:50 - Washington Post entrevista Flávio Bolsonaro;
+21:10 - Banco Central mantém taxa básica de juros nos Brasil;
+50:55 - Perguntas.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Acabou o amor! Brigas na direita
+Samuel Borelli | 2026-11-06T21:57:48+00:00
+https://www.youtube.com/watch?v=eM61-LKYt5s
+
+
+## Prepare-se melhor para a prova do Enem! #enem #prova #aula #aulagratuita #redacao #redacaoenem
+Soberana | 2026-11-06T15:31:29+00:00
+https://www.youtube.com/watch?v=gwmHNF2lUIc
+Acesse cezpem.com.br/cartilha para receber nossa Carrilha de Boas Práticas e entender como executar o manejo da ansiedade e se preparar melhor para a prova do ENEM! Você também pode clicar no link da bio.
+
+## POLÍTICAS DE DIREITA LEVAM PARAGUAI A FALÊNCIA: PERDERAM TUDO, METADE DO PAÍS TEM CONTAS BLOQUEADAS!
+Humberto Matos | 2026-11-06T15:00:06+00:00
+https://www.youtube.com/watch?v=ygMslwvwx4s
+Trumpismo, liberalismo e falência no Paraguai.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Bolsonaristas se f* no Paraguai 😂
+Samuel Borelli | 2026-11-05T22:41:01+00:00
+https://www.youtube.com/watch?v=4mG5D1V36Ig
+
+
+## GÊNIO OU LOUCO: QUAL É A PROPOSTA DE ANDRÉ LARA RESENDE?
+Humberto Matos | 2026-11-04T15:00:07+00:00
+https://www.youtube.com/watch?v=lRyxMtEusf8
+Pouca gente entendeu a proposta do ALR, venha conferir.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## A volta das Bets
+Samuel Borelli | 2026-11-03T22:36:51+00:00
+https://www.youtube.com/watch?v=6-PNejlP2Rg
+
+
+## POR QUE A EUROPA ESTÁ SE REVOLTANDO?
+Ian Neves | 2026-11-03T21:15:05+00:00
+https://www.youtube.com/watch?v=ZegDOWf7VJg
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+https://www.bbc.com/portuguese/articles/cgq0198py2po
+https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Unemployment_statistics
+https://www.bbc.com/portuguese/articles/cwy8l5zm10vzo
+https://www.dw.com/pt-br/fran%C3%A7a-tem-novo-dia-de-atos-massivos-e-confrontos-em-v%C3%A1rias-cidades/a-79752344
+https://www.cfr.org/articles/whats-behind-the-protests-and-riots-in-france-and-what-comes-next
+https://www.cnnbrasil.com.br/internacional/onda-de-calor-brutal-matou-mais-de-50-mil-pessoas-na-europa-indica-analise/
+https://g1.globo.com/mundo/noticia/2026/10/20/como-protesto-estudantil-evoluiu-na-franca-levou-500-mil-as-ruas-e-mergulhou-paris-no-caos.ghtml
+https://omundodiplomatico.com.br/2026/10/26/em-meio-a-protestos-e-crise-social-marine-le-pen-lanca-campanha-para-governar-a-franca/
+https://www.estadao.com.br/internacional/protestos-contra-aumento-do-custo-de-vida-na-franca-tem-detencao-recorde-e-depredacao-de-comercios-npr/
+https://www.cbc.ca/news/world/france-cost-of-living-protests-police-9.7394594
+https://lcp.fr/actualites/projet-de-loi-casseurs-payeurs-le-texte-transmis-a-l-assemblee-apres-son-adoption-au
+https://www.bfmtv.com/politique/direct-le-senat-approuve-le-projet-de-loi-casseurs-payeurs-apres-les-debordements-du-17-octobre-le-gouvernement-reste-sous-pression-avant-la-prochaine-mobilisation-du-31-octobre_LN-202610280162.html
+https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17092026-ap
+https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/custos-de-producao-na-ue-com-maior-subida-desde-a-guerra-na-ucrania-antecipam-mais-inflacao
+https://portuguese.news.cn/20250504/da9996c02b9c41ea8c15d583068caf22/c.html
+https://operamundi.uol.com.br/europa/estudantes-tomam-as-ruas-da-italia-contra-governo-de-meloni-dinheiro-para-escolas-nao-para-a-guerra/
+https://www.ilpost.it/2026/10/15/puglia-proteste-autotrasportatori-blocchi-stradali
+https://ansabrasil.com.br/brasil/noticias/ultimo_momento/2026/10/22/italia-aprova-decreto-para-encerrar-greve-de-caminhoneiros_311dfd36-97e3-4b5b-a715-bb30852f4b69.html
+https://g1.globo.com/mundo/noticia/2026/10/03/por-que-a-espanha-que-construia-casas-demais-vive-hoje-uma-grave-crise-de-moradia.ghtml
+https://elpais.com/espana/madrid/2026-07-29/la-comunidad-de-madrid-compra-un-atico-de-lujo-en-chamberi-para-que-lo-use-ayuso-como-oficina-temporal.html
+https://elpais.com/espana/madrid/2026-10-23/el-gobierno-de-ayuso-no-encuentra-comprador-para-el-atico-de-chamberi-por-segunda-vez.html
+https://www.jornalopcao.com.br/mundo/bad-bunny-vira-municao-de-ayuso-em-critica-a-feministas-no-parlamento-de-madri-795660/
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/05/14/ayuso-diz-que-mexico-nao-existia-antes-dos-espanhois-e-sheinbaum-rebate.ghtm
+https://www.elespanol.com/reportajes/20260925/olga-maricarmen-catalana-no-ayudaron-suicido-desahuciada-irse-paro-hijos-anos-cotizados/1003744395674_0.html
+https://english.elpais.com/spain/2026-10-08/timeline-of-the-maricarmen-case-from-four-eviction-attempts-to-a-housing-movement-that-shook-spain.html
+https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/09/27/milhares-protestam-em-madri-contra-crise-habitacional.htm
+https://www.afp.com/en/well-keep-growing-madrid-housing-protest-camp-marks-one-month
+https://observador.pt/2026/09/27/caso-maricarmen-sanchez-anuncia-reforma-da-habitacao-na-terca-feira-governo-esta-a-trabalhar-em-contrarrelogio/
+https://g1.globo.com/mundo/noticia/2026/10/02/congresso-da-espanha-rejeita-decreto-do-governo-sobre-habitacao.ghtml
+https://dispatcheseurope.com/how-one-eviction-pushed-spain-toward-the-polls-and-why-europe-should-be-watching/
+https://www.otempo.com.br/politica/2026/10/27/andre-janones-e-convidado-para-ajudar-pedro-sanchez-nas-eleicoes-gerais-da-espanha
+https://oglobo.globo.com/mundo/noticia/2026/10/07/morre-maricarmen-mulher-que-virou-simbolo-da-crise-habitacional-na-espanha-apos-ser-despejada.ghtml
+https://www.cnnbrasil.com.br/internacional/marine-le-pen-lanca-candidatura-a-presidencia-da-franca-em-meio-a-protestos/
+https://www.cnnbrasil.com.br/internacional/trump-relaciona-imigracao-por-protestos-violentos-na-franca/
+
+Fonte dos vídeos :
+https://www.youtube.com/watch?v=6Pxb3MhQGUw
+https://www.youtube.com/watch?v=0aEBaIm6Aoc
+https://www.youtube.com/watch?v=MHww1UIoWL4
+https://www.youtube.com/watch?v=kJJrnzaLi3o
+https://www.youtube.com/watch?v=3En8-nYrMr4
+https://www.youtube.com/watch?v=VchclRLrds4
+https://www.youtube.com/watch?v=2zPV_VperKY
+https://www.youtube.com/watch?v=uTwC_1hb-Yw
+https://www.youtube.com/watch?v=biM51bSXpgY
+
+## QUAL O MOTIVO DA QUEDA DA BOLSA TODA VEZ QUE LULA GANHA?
+Humberto Matos | 2026-11-03T15:00:10+00:00
+https://www.youtube.com/watch?v=EAVngFxq4_8
+Kobori explica alta do dólar e queda da bolsa pós eleição.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Governo americano recua
+Samuel Borelli | 2026-10-31T22:43:23+00:00
+https://www.youtube.com/watch?v=Y5MgC5GjUtg
+
+
+## COMO A ESQUERDA CONSEGUIU UMA VIRADA HISTÓRICA
+Ian Neves | 2026-10-29T23:04:24+00:00
+https://www.youtube.com/watch?v=gmLDXkz4WJI
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+
+## A INFLUÊNCIA DAS BIG TECHS NAS ELEIÇÕES BRASILEIRAS
+Ian Neves | 2026-10-23T21:44:58+00:00
+https://www.youtube.com/watch?v=gtorK1diBZE
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://tecnoblog.net/noticias/ias-descumprem-regra-do-tse-com-ranking-de-candidatos-as-eleicoes-2026/
+https://g1.globo.com/tecnologia/noticia/2026/10/14/ia-da-meta-no-whatsapp-reluta-em-criar-imagem-de-campanha-de-lula-mas-aceita-pedidos-para-flavio.ghtml
+https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/16/meta-fala-em-lacuna-de-sistema-de-ia-que-favoreceu-montagens-para-flavio-e-diz-que-problema-foi-corrigido.ghtml
+https://fpabramo.org.br/estudo-internacional-aponta-falhas-da-meta-que-favorecem-flavio-bolsonaro-nas-eleicoes/
+https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/meta-alega-problemas-tecnicos-para-menor-alcance-de-lula-nas-redes
+https://www1.folha.uol.com.br/poder/2026/09/influenciadores-trumpistas-divulgam-propaganda-paga-a-favor-de-flavio-bolsonaro-e-de-empresa-de-apostas.shtml
+https://exame.com/inteligencia-artificial/80-dos-brasileiros-usam-ia-para-pesquisa-diz-estudo-desconfianca-tambem-cresce/
+https://www.bbc.com/portuguese/articles/ce974m350pdo
+https://veja.abril.com.br/economia/publisher-do-new-york-times-acusa-empresas-de-ia-de-roubo-descarado-de-propriedade-intelectual/
+https://olhardigital.com.br/2026/01/22/inteligencia-artificial/mais-de-800-artistas-assinam-carta-contra-empresas-de-ia/
+https://forbes.com.br/forbes-tech/2026/10/ia-chega-a-80-das-empresas-brasileiras-mas-so-7-usa-no-centro-do-negocio/
+https://www.cnnbrasil.com.br/ciencia/como-a-inteligencia-artificial-poderia-matar-todo-mundo-exatamente-trata-se-realmente-de-todos-no-planeta-morrerem/
+https://www.seudinheiro.com/2026/empresas/ex-pesquisadores-anthropic-openai-alertam-ia-nicolelis-minimiza-risco/
+https://www.cnnbrasil.com.br/economia/money/mercado/analista-alerta-bolha-da-ia-pode-ser-a-maior-e-mais-perigosa-da-historia/
+https://www.bbc.com/news/technology-22839609
+https://www.theguardian.com/world/2013/jun/07/google-facebook-prism-surveillance-program
+https://www.meioemensagem.com.br/proxxima/arquivo/patrocinado/proxxima/como-funcionam-os-algoritmos-das-redes-sociais
+https://f5.folha.uol.com.br/colunistas/bate-papo-na-web/2020/10/redes-sociais-sao-desenhadas-para-nos-viciar.shtml
+https://www.infomoney.com.br/consumo/publicidade-digital-no-brasil-cresce-127-e-soma-r-427-bi-em-2025/
+https://www.bbc.com/portuguese/internacional-43461751
+https://www.niskanencenter.org/peter-thiels-plan-become-ceo-america/
+https://www.cbsnews.com/news/jd-vance-trump-vp-peter-thiel-billionaire/
+https://g1.globo.com/tecnologia/noticia/2025/01/20/musk-zuckerberg-e-bezos-ceos-de-big-techs-comparecem-a-posse-de-trump-nos-eua.ghtml
+https://jornal.usp.br/campus-ribeirao-preto/brasil-possui-a-segunda-maior-reserva-de-terras-raras-do-mundo/
+
+## APROVADO O FIM DA ESCALA 6X1!
+Ian Neves | 2026-10-21T20:30:03+00:00
+https://www.youtube.com/watch?v=DZ4UkuYBgiw
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1
+https://www12.senado.leg.br/noticias/especiais/arquivo-s/de-volta-a-pauta-legislativa-jornada-de-trabalho-causou-embates-na-constituinte
+https://www25.senado.leg.br/web/atividade/materias/-/materia/124067
+https://www25.senado.leg.br/web/atividade/materias/-/materia/174386
+https://www12.senado.leg.br/noticias/materias/2019/05/02/aprovada-em-2017-reforma-trabalhista-alterou-regras-para-flexibilizar-o-mercado-de-trabalho
+https://www.cartacapital.com.br/do-micro-ao-macro/pj-x-clt-conheca-os-maiores-erros-que-as-empresas-cometem-ao-contratar-e-como-evita-los/
+https://agenciabrasil.ebc.com.br/economia/noticia/2020-11/ibge-informalidade-atinge-416-dos-trabalhadores-no-pais-em-2019
+https://g1.globo.com/sp/sao-paulo/noticia/2024/11/15/fim-da-escala-6x1-manifestantes-fazem-ato-na-avenida-paulista.ghtml
+https://www.nexus.fsb.com.br/estudos-divulgados/73-dos-brasileiros-sao-a-favor-do-fim-da-escala-6x1-sem-reducao-salarial-aponta-nexus/
+https://www.youtube.com/shorts/GU_4Byy1trM
+https://youtu.be/f7fmYFKUyUw?si=VwIi7VUs8X-1VLZg&t=88
+https://www.congressoemfoco.com.br/noticia/106716/oposicao-busca-avancar-com-proposta-alternativa-a-pec-da-escala-6x1
+https://www.youtube.com/shorts/w98q8mkg0Fo
+https://apublica.org/2026/05/emendas-propoem-fim-da-escala-6x1-so-em-2036/
+https://www1.folha.uol.com.br/mercado/2024/11/funcionarios-da-pepsico-brasil-fazem-greve-por-fim-da-escala-6x1.shtml
+https://www.camara.leg.br/noticias/1277141-camara-aprova-em-dois-turnos-fim-da-escala-6x1-com-jornada-maxima-de-40-horas-semanais
+https://www.moneytimes.com.br/quem-perde-e-quem-ganha-com-o-fim-da-escala-6x1-mercado-ja-calcula-os-impactos-ceci/
+https://www.youtube.com/shorts/zmyIMZ4vZc8
+https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/carrefour-brasil-registra-lucro-de-r-395-milhoes-no-2-semestre/
+https://pesquisa.ie.unicamp.br/cesit/midia/fim-da-escala-6x1-pode-gerar-45-milhoes-de-empregos-e-elevar-produtividade-aponta-marilane-teixeira/
+https://valor.globo.com/patrocinado/pressworks/noticia/2026/06/25/brasil-lidera-ranking-mundial-de-rotatividade-e-cultura-de-controle-excessivo-aparece-como-um-dos-principais-fatores-1.ghtml
+https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/aumento-dos-juros-pode-prejudicar-pequenos-negocios-e-enfraquecer-crescimento/
+https://agenciasebrae.com.br/economia-e-politica/gestao-crescimento-das-vendas-e-atracao-de-clientes-sao-as-principais-dificuldades-das-micro-e-pequenas-empresas-do-pai/
+https://www.broadcast.com.br/ultimas-noticias/alcolumbre-reclama-de-pressao-sobre-escala-6x1-e-diz-que-proposta-nao-pode-servir-para-eleicao/
+https://g1.globo.com/politica/noticia/2026/04/29/senado-rejeita-indicacao-de-jorge-messias-para-o-stf.ghtml
+https://www12.senado.leg.br/institucional/presidencia/noticia/davi-alcolumbre/davi-anuncia-votacao-da-pec-do-fim-da-escala-6x1-nesta-quarta-feira
+https://www12.senado.leg.br/noticias/materias/2026/10/15/senado-aprova-aumento-do-teto-para-mei-e-perdao-de-dividas
+https://noticias.uol.com.br/eleicoes/2026/10/16/resolvi-seguir-a-vontade-da-maioria-dos-trabalhadores-diz-flavio-sobre-6x1.ghtm
+https://www.youtube.com/shorts/BAFw2tcFDZ4
+https://www.broadcast.com.br/news/a-empresarios-flavio-bolsonaro-sinaliza-revisao-da-6x1-se-eleito/
+https://noticias.uol.com.br/politica/ultimas-noticias/2026/10/14/6x1-pl-tentara-pec-das-horas-trabalhadas-em-2027-diz-lider-no-congresso.htm
+https://conjur.com.br/2026-out-16/pejotizacao-o-julgamento-no-stf-e-o-preco-para-a-sociedade/
+
+## 🚨 UNIVERSIDADES PÚBLICAS ATACADAS PELA EXTREMA DIREITA
+Soberana | 2026-10-21T20:03:39+00:00
+https://www.youtube.com/watch?v=my7oBAClNKc
+Pra quem acompanha o CeZPEM nas redes, não é novidade que a extrema direita faz questão de atacar as universidades toda vez que tem oportunidade.
+
+Mas dessa vez está sendo diferente. Há uma escalada insana na violência e indícios de uma coordenação nacional de apoiadores do candidato Flávio Bolsonaro por trás de todos os ataques.
+
+Tudo começou quando os estudantes de Direito da UFF decidiram fazer uma caminhada antifascista, em apoio ao Lula para o segundo turno. Daí em diante, estudantes das universidades federais de todo o país se inspiraram e também fizeram seus atos em defesa da educação e da democracia.
+
+Foi a partir disso que os ataques começaram. Grupos de apoiadores de Bolsonaro começaram a se organizar nas redes sociais para ameaçar os estudantes e planejar atentados. As violências envolveram desde invasão de sala de aula, injúria racial, uso de armas de fogo e até pichações com símbolos de ódio.
+
+No mesmo período, a Universidade Federal de Pernambuco sofreu com um incêndio de grandes proporções no prédio da Diretoria de Inovação e Empreendedorismo. com perdas de equipamentos que estimam o valor de 100 milhões, além da perda inestimável de informações e dados de pesquisas de iniciações científicas, teses e dissertações. Horas antes, alunos receberam ameaças de um ataque à bomba na instituição com citação ao segundo turno com Flávio Bolsonaro.
+
+✊ Nós do CeZPEM defendemos e apoiamos a atuação do movimento estudantil em defesa da universidade pública que produz ciência no Brasil. A indignação não deve parar aqui, e nem depois das eleições. Apenas a organização política permite a classe trabalhadora lutar pelos seus direitos e romper com o capitalismo. Organize-se e vote 13!
+
+## A INTERVENÇÃO DOS EUA NAS ELEIÇÕES DE HONDURAS
+Ian Neves | 2026-10-16T21:28:14+00:00
+https://www.youtube.com/watch?v=qYPJi8kYXnA
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://diplomatique.org.br/indiferenca-internacional-apos-as-eleicoes-em-honduras/
+https://www.bbc.com/portuguese/noticias/2009/06/090628_honduras_atualiza_rw
+https://www.em.com.br/app/noticia/internacional/2015/06/01/interna_internacional,653830/protesto-em-honduras-reune-milhares-apos-escandalo-de-corrupcao.shtml
+https://brasil.elpais.com/brasil/2015/04/24/internacional/1429839601_867027.html
+https://brasil.elpais.com/brasil/2017/11/27/internacional/1511744336_494098.html
+https://noticias.uol.com.br/ultimas-noticias/afp/2021/12/20/xiomara-castro-e-declarada-oficialmente-presidente-eleita-de-honduras.htm
+https://pt.tradingeconomics.com/honduras/unemployment-rate
+https://www.trabajo.gob.hn/indices-de-pobreza-en-honduras-bajaron-en-9-5-entre-2022-y-2023/
+https://www.laprensa.hn/premium/desempeno-sectores-gobierno-xiomara-castro-2022-2026-EG28952574
+https://www.ihu.unisinos.br/categorias/643658-honduras-um-ativista-contra-a-mineracao-e-assassinado
+https://www.cnnbrasil.com.br/internacional/ex-presidente-de-honduras-e-condenado-a-45-anos-de-prisao-por-trafico-de-drogas/
+https://www.cnnbrasil.com.br/internacional/eleicoes-em-honduras-veja-quem-sao-os-principais-candidatos-a-presidencia/
+https://www.cnnbrasil.com.br/internacional/trump-declara-apoio-a-candidato-em-honduras-e-luta-contra-narcocomunistas/
+https://apnews.com/article/honduras-asfura-trump-china-taiwan-shrimp-farmers-78b00ac7a11b86174a32754de9de75bc
+https://www.brasildefato.com.br/2025/11/27/trump-intensifica-sua-intromissao-nas-eleicoes-hondurenhas-e-pede-apoio-a-candidato-conservador/#google_vignette
+https://apublica.org/2026/08/hondurasgate-polymarket-e-frutinovelas-a-desinformacao-nas-eleicoes-latino-americanas/
+https://www.brasildefato.com.br/2025/11/11/fracasso-de-simulado-eleitoral-em-honduras-aumenta-tensao-politica-a-20-dias-das-eleicoes/
+https://www-aljazeera-com.translate.goog/news/2025/12/2/honduras-election-why-has-trump-threatened-to-cut-off-aid?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc
+https://pt.euronews.com/2025/12/05/o-que-esta-a-acontecer-nas-eleicoes-nas-honduras-contagem-de-votos-interrompida-e-acusacoe
+https://operamundi.uol.com.br/america-latina/novos-audios-vazados-indicam-esquema-de-fraude-eleitoral-em-honduras/
+https://elcomercio.pe/mundo/centroamerica/honduras-presidenta-xiomara-castro-denuncia-conspiracion-para-golpe-electoral-cossette-lopez-tomas-zambrano-ultimas-noticia/
+https://elcomercio.pe/mundo/centroamerica/elecciones-honduras-2025-militares-garantizaran-traspaso-de-poder-dice-mando-oficial-ante-denuncias-de-fraude-xiomara-castro-nasry-asfura-salvador-nasralla-ultimas-noticia/
+https://www.bbc.com/portuguese/articles/cp39qq0q9edo
+https://www.brasildefato.com.br/2026/05/06/audios-revelam-coordenacao-de-eua-e-israel-com-a-extrema-direita-em-honduras/
+https://bandnewstv.uol.com.br/geral/meta-alega-problemas-tecnicos-para-menor-alcance-de-postagens-lula-nas-redes
+
+## COMO O CASO MASTER FAVORECEU FLÁVIO BOLSONARO
+Ian Neves | 2026-10-13T23:09:05+00:00
+https://www.youtube.com/watch?v=qDfX-q7AnHI
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+## ELEIÇÕES 2026: O QUE EXPLICA O VOTO NA EXTREMA-DIREITA?
+Ian Neves | 2026-10-08T11:00:28+00:00
+https://www.youtube.com/watch?v=cCBopufrPjY
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/flavio-bolsonaro-e-lula-vao-disputar-o-2o-turno-para-a-presidencia-da-republica
+https://www.infomoney.com.br/politica/pl-sai-vencedor-das-urnas-e-tera-maior-bancada-do-senado-em-2027/
+https://g1.globo.com/politica/eleicoes/2026/apuracao/presidente.ghtml
+https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/08/16/primeiro-discurso-de-campanha-flavio-bolsonaro.ghtml
+https://g1.globo.com/economia/noticia/2026/07/15/quaest-fim-da-escala-6x1.ghtml
+https://datafolha.folha.uol.com.br/opiniaopublica/2017/12/1946110-70-sao-contra-privatizacoes-no-brasil.shtml
+https://g1.globo.com/politica/noticia/2019/01/05/maioria-da-populacao-e-contra-reducao-de-leis-trabalhistas-e-privatizacoes-em-serie-de-estatais-diz-datafolha.ghtml
+https://economia.uol.com.br/noticias/estadao-conteudo/2019/03/05/sindicatos-perdem-90-da-contribuicao-sindical-no-1-ano-da-reforma-trabalhista.htm
+https://www.brasildefato.com.br/2026/01/19/seis-bilionarios-controlam-as-redes-sociais-tres-concentram-90-da-inteligencia-artificial-global/
+https://www.cartacapital.com.br/sociedade/cinco-familias-controlam-50-dos-principais-veiculos-de-midia-do-pais-indica-relatorio/
+https://valor.globo.com/brasil/noticia/2026/08/28/quase-metade-dos-domicilios-brasileiros-tem-no-maximo-10-mil-habitantes-diz-ibge.ghtml
+https://www1.folha.uol.com.br/mercado/2019/11/prefeitura-e-maior-empregador-em-56-das-cidades-pequenas.shtml
+https://sintrajufe.org.br/contratacoes-temporarias-e-cargos-comissionados-em-prefeituras-disparam-precarizacao-e-clientelismo-adverte-jornal/
+https://www.brasildefato.com.br/2026/04/27/brasil-teve-14-massacres-e-374-assassinatos-no-campo-nos-ultimos-dez-anos-mais-violentos-da-historia-recente/
+https://www.bbc.com/portuguese/articles/c9x2zm3gpv74o
+https://conjur.com.br/2022-dez-14/rosa-weber-vota-inconstitucionalidade-orcamento-secreto/
+https://cbn.globo.com/politica/noticia/2025/12/22/dino-barra-manobra-do-congresso-que-libera-emendas-do-orcamento-secreto.ghtml
+https://noticias.stf.jus.br/postsnoticias/stf-determina-que-pf-apure-possiveis-crimes-na-execucao-de-emendas-pix/
+https://oglobo.globo.com/politica/noticia/2022/06/partido-de-bolsonaro-pl-e-a-sigla-campea-em-emendas-no-orcamento-secreto-em-2022.ghtml
+https://www12.senado.leg.br/noticias/materias/2022/10/03/pl-faz-a-maior-bancada-do-senado-psd-e-o-segundo-maior-partido
+https://piaui.uol.com.br/web/derrota-particular-stf-eleicao-senado/
+
+## Fim do socialismo? Cubanos explicam a crise em Cuba
+Laura Sabino | 2026-09-03T20:44:37+00:00
+https://www.youtube.com/watch?v=eptdGf0n44I
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+Conversei com 10 cubanos para entender a realidade de Cuba para além das versões que aparecem nas emissoras de TV e de rádios. Falamos sobre a economia cubana, salários, preços, comida, trabalho, turismo, desigualdade, emigração, o bloqueio econômico dos Estados Unidos, a Revolução Cubana, o socialismo e o futuro do país.
+Neste vídeo, você vai conhecer diferentes opiniões de quem vive essa realidade todos os dias.
+
+Documentos oficiais dos EUA 
+
+- Memorandum Mallory 
+Documento interno do governo dos EUA que defendia usar o estrangulamento econômico de Cuba para provocar fome, desespero e descontentamento popular e, assim, derrubar o governo de Fidel Castro.
+-Foreign Relations of the United States (FRUS)
+A coleção oficial do Departamento de Estado americano. Há documentos sobre Cuba, incluindo os debates internos que levaram à política de isolamento e sanções.
+-The Bay of Pigs Declassified — Peter Kornbluh
+Muito útil para entender a invasão da Baía dos Porcos, a CIA e as operações contra o governo cubano.
+-Bay of Pigs Declassified: The Secret CIA Report on the Invasion of Cuba — Peter Kornbluh
+Especialmente interessante porque trabalha diretamente com documentação desclassificada.
+-The Cuban Missile Crisis, 1962 — National Security Archive / Peter Kornbluh
+Para entender a crise dos mísseis e a escalada da confrontação entre Cuba, EUA e URSS.
+-Inside the Cold War: From Cuba to Vietnam — documentos desclassificados dos EUA
+-The Bay of Pigs Declassified — Peter Kornbluh
+-The Secret History of the Cuban Missile Crisis — Peter Kornbluh
+-Operation Mongoose — documentos desclassificados do governo dos EUA
+
+Fontes e referências:
+
+Folha de S.Paulo — “Bloqueio dos EUA agrava crise em hospitais cubanos...”
+ONU News — “Assembleia Geral da ONU aprova resolução contra embargo a Cuba”
+Folha de S.Paulo — “Cuba restabelece energia elétrica após segundo apagão geral...”
+G1 — “O que tem não mata minha fome”: as grávidas cubanas...
+UOL / AFP — “Cerco energético dos EUA a Cuba coloca educação em risco, alerta UNESCO”
+CNN Brasil — “Cuba está em seus momentos de vida”, diz Trump
+Declarações de Donald Trump sobre Cuba e a política dos Estados Unidos em relação ao país.
+O Globo — “Rádio com sede em Miami tenta driblar regime castrista”
+Agência Brasil —"Trump ameaça eliminar civilização de 3 mil anos”
+O Globo — “Em pé de guerra com os EUA no comércio, China cria barreiras...”
+Reportagem sobre as disputas comerciais entre China e Estados Unidos e as medidas adotadas pelo governo chinês.
+Agência Brasil — “Trump diz que EUA vão administrar Venezuela até transição segura”
+G1 / Fato ou Fake — “É #FAKE que vídeo com multidão em praça mostre protesto em Cuba”
+CNN Brasil — “Trump diz que acredita que terá a honra de anexar Cuba”
+CNN Brasil — “Trump diz que anúncio sobre embargo a Cuba será feito em breve”
+Reportagem sobre declarações de Trump a respeito das medidas de embargo e da política norte-americana contra Cuba.
+Brasil de Fato — “187 países se pronunciam contra o bloqueio dos EUA a Cuba na Assembleia Geral da ONU”
+CNN Brasil — “Análise: pressão dos EUA leva países a romperem com missões médicas cubanas”
+Brasil 247 — “Documentos secretos expõem plano dos EUA para uso de armas biológicas em Cuba”
+Aventuras na História — “Quando Cuba venceu os Estados Unidos: a história da Baía dos Porcos”
+Aventuras na História — “O casal de idosos que tirou a própria v por não conseguir pagar tratamento nos EUA”
+O Tempo — “Americanos viajam a Cuba em busca de alternativas médicas”
+Veja — “Governo Trump alivia restrições de exportação de petróleo a Cuba por razões humanitárias”
+BP Money — “Cuba-EUA: ampliam sanções e atingem setor de turismo, mineração e governo”
+
+LIVROS
+Livro: Últimos Soldados da Guerra Fria — Fernando Morais
+Livro: O Império e a Ilha 
+Livro: Cuba: Uma Nova História — Richard Gott
+Livro: Cuba: Entre a Reforma e a Revolução — Marifeli Pérez-Stable
+Livro: A Crise dos Mísseis de Cuba .
+
+Agradecimento especial:
+
+Gabriel Tuller
+Nate (Soberana)
+Davi Chaves 
+Marcos Valladares
+Yordanis Crespo
+Fátima Pchnk 
+Everton (centro de solidariedade a Cuba SP)
+Bar Resistência 
+Marina 
+Delfin Felipe
+Rigoberto 
+Ederlis Ramon 
+Alina Rita 
+Amaury
+
+## A INVASÃO DE MARROQUINOS NA ESPANHA
+Ian Neves | 2026-08-29T20:41:48+00:00
+https://www.youtube.com/watch?v=Yda3Wiy2zLk
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://www.bbc.com/portuguese/articles/clye3rzer8mo
+https://diplomatique.org.br/wp-content/uploads/2026/08/Ceuta2capa.jpg
+https://brasil.elpais.com/brasil/2014/02/06/internacional/1391721234_624715.html
+https://oglobo.globo.com/mundo/mais-de-4-mil-migrantes-morreram-ou-desapareceram-caminho-da-espanha-em-2021-estima-ong-25339716
+https://www.dw.com/pt-br/o-que-motivou-a-avalanche-de-migrantes-no-enclave-de-ceuta/a-57601411
+https://operamundi.uol.com.br/pensar-a-historia/a-luta-pela-independencia-do-saara-ocidental/
+https://www.bbc.com/portuguese/articles/c39edxdldxyo
+https://pt.euronews.com/my-europe/2026/08/01/espanha-lei-define-gestao-da-chegada-de-migrantes-irregulares-a-ceuta
+https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/08/03/caos-em-ceuta-fortalece-discurso-anti-imigracao-e-fornece-municao-a-partidos-de-direita-e-extrema-direita-na-europa-e-nos-eua.ghtml
+https://g1.globo.com/mundo/noticia/2026/08/04/embate-espanha-italia-reuniao-ue-sobre-crise-em-ceuta.ghtml
+https://www.cnnbrasil.com.br/internacional/trump-diz-que-crise-em-ceuta-e-o-que-comunistas-querem-para-os-eua/
+https://www.cnnbrasil.com.br/internacional/trump-ataca-espanha-e-diz-que-nao-quer-mais-fazer-negocios-com-o-pais/
+https://pt.euronews.com/2026/08/02/estados-unidos-trump-renova-reconhecimento-da-soberania-de-marrocos-sobre-o-saara-ocidenta
+https://noticias.uol.com.br/ultimas-noticias/reuters/2026/08/03/ue-precisa-fazer-mais-para-reforcar-fronteiras-diz-von-der-leyen-ao-primeiro-ministro-da-espanha-em-carta.htm
+https://www.terra.com.br/noticias/papel-do-marrocos-na-crise-migratoria-de-ceuta-divide-especialistas,60af15f5fda9d21fd0c3e7998a977459fndpnn6y.html
+https://noticias.uol.com.br/ultimas-noticias/afp/2026/07/20/primeiro-ministro-espanhol-consolida-reaproximacao-com-argelia.htm
+https://noticias.uol.com.br/ultimas-noticias/reuters/2026/04/09/espanha-aumenta-criticas-a-israel-e-aos-eua-desafiando-ameacas-de-trump.htm
+https://www.cartacapital.com.br/mundo/governo-da-espanha-anuncia-medidas-para-deter-o-genocidio-promovido-por-israel-em-gaza/
+https://www.cnnbrasil.com.br/internacional/marrocos-e-4-pais-arabe-a-normalizar-relacoes-com-israel-por-mediacao-de-trump/
+https://operamundi.uol.com.br/opera-entrevista/marrocos-normalizou-relacoes-com-israel-para-conseguir-apoio-militar-contra-independencia-de-saara-ocidental/
+https://g1.globo.com/mundo/noticia/2026/08/03/exodo-a-ceuta-desloca-100-mil-e-abre-busca-por-desaparecidos-em-marrocos.ghtml
+https://noticias.uol.com.br/internacional/ultimas-noticias/2026/08/01/cerca-de-69500-migrantes-estao-retornando-ao-marrocos-vindos-de-ceuta.ghtm
+https://g1.globo.com/mundo/noticia/2026/08/18/mulheres-imigrantes-relatam-assedio-sexual-em-ceuta-na-espanha.ghtml
+https://www.bbc.com/portuguese/articles/c3ek2y02y0po
+https://g1.globo.com/mundo/noticia/2026/08/23/casos-de-abuso-sexual-de-menores-explodem-entre-migrantes-em-ceuta.ghtml
+
+## A MENTIRA QUE NIKOLAS VAI REPETIR ATÉ OUTUBRO
+Ian Neves | 2026-08-25T20:00:33+00:00
+https://www.youtube.com/watch?v=72WywAimw9g
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Links:
+https://www.cartacapital.com.br/cartaexpressa/ministerio-da-saude-faz-confusao-na-entrega-de-vacinas-a-estados/
+https://noticias.uol.com.br/politica/ultimas-noticias/2021/05/19/missao-cumprida-diz-pazuello-a-cpi-sobre-saida-do-ministerio-da-saude.htm
+https://www12.senado.leg.br/noticias/materias/2021/08/06/cpi-ouve-deputado-ricardo-barros-sobre-irregularidades-na-compra-da-covaxin
+https://www.aosfatos.org/noticias/osmar-terra-mente-cpi-ao-falar-de-imunidade-de-rebanho-e-decisoes-do-stf/
+https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-anthony-fauci-vacina-pandemia-covid-falso/
+https://www.cnnbrasil.com.br/internacional/quem-e-anthony-fauci-medico-acusado-de-desacato-pelo-congresso-dos-eua/
+https://www.youtube.com/watch?v=gOU_5GB3A6g
+https://youtu.be/HqzripPqtkE?si=MTveH9i_1-OfEq_p&t=229
+https://g1.globo.com/mundo/noticia/2020/09/03/medico-defensor-da-hidroxicloroquina-e-denunciado-na-franca.ghtml
+https://www.cnnbrasil.com.br/politica/exercito-multiplica-producao-de-cloroquina-por-12-vezes-em-2020/
+https://youtu.be/fMXL6u2QHIs?si=LhXnkhTaiHZQ6238&t=5
+https://youtu.be/qKJLSLfzuRc?si=fMWPdZwN8DUEE6Cn&t=41
+https://youtu.be/M2cIUFqNQuA?si=BkePP6XkHwaIjqis&t=2180
+https://www.youtube.com/watch?v=e6HW18-tMoE
+https://www.newsweek.com/fauci-to-testify-about-covid-pandemic-what-his-diaries-reveal-12248239
+https://www.theguardian.com/us-news/2026/jul/27/anthony-fauci-trump-covid-journal
+https://www.youtube.com/watch?v=V99kI9SPQ74
+https://defensoria.rj.def.br/noticia/detalhes/11627-Propaganda-enganosa-Justica-veta-anuncio-de-ivermectina-para-covid
+https://www.ufsm.br/midias/arco/ineficaz-uso-ivermectina-tratamento-covid-19-complicacoes
+https://www.youtube.com/watch?v=-G4iQCeWRyE
+https://youtu.be/lBCXkVOEH-8?si=QrXQMrGWsppxbbAv&t=15
+https://g1.globo.com/sp/sao-paulo/noticia/2020/12/08/em-reuniao-com-governadores-pazuello-diz-que-se-houver-demanda-e-preco-nos-vamos-comprar-vacina-do-butantan.ghtml
+https://youtu.be/HqzripPqtkE?si=8-9K87jrR4P12yXc&t=308
+https://www.estadao.com.br/estadao-verifica/boatos-avc-aborto-vacinas-covid/
+https://www.dm.com.br/saude/governo-bolsonaro-quer-reduzir-investimentos-em-vacinas/
+https://www.cartacapital.com.br/politica/governo-bolsonaro-utilizou-apenas-9-da-verba-liberada-para-vacinas-contra-a-covid-19/
+https://veja.abril.com.br/saude/mudancas-climaticas-elevam-riscos-de-novos-surtos-por-virus-e-mosquitos-diz-estudo/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7470595/
+https://apublica.org/2025/12/fintech-de-andre-valadao-sai-do-ar-e-entra-na-mira-da-cpi-do-inss/
+
+## ENTREVISTA COM SAMARA MARTINS
+Ian Neves | 2026-08-19T21:14:16+00:00
+https://www.youtube.com/watch?v=uktpxMwVU64
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Siga a Samara Martins:
+https://www.instagram.com/samaramartinsup
+https://queroapoiar.com.br/samara
+
+Siga a Unidade Popular:
+https://www.instagram.com/unidadepopular/
+https://unidadepopular.org.br/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+## Porque comunistas NÃO devem reivindicar Getúlio Vargas
+Laura Sabino | 2026-03-30T17:10:56+00:00
+https://www.youtube.com/watch?v=byKVTeBcN6c
+APOIEM O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+Já aviso:  o video de hoje não é confortável, mas é necessário.
+Getúlio Vargas costuma ser colocado como símbolo de conquistas trabalhistas e, por isso, muitas vezes é abraçado por setores da esquerda. Mas será que essa associação faz sentido? Ou estamos ignorando partes fundamentais da história?
+Neste vídeo,  mergulho nas contradições do varguismo, em sua  e nas consequências políticas que ainda ecoam hoje. A ideia não é negar avanços, mas questionar se eles vieram pelo caminho que a esquerda realmente deveria defender.
+Se a gente quer coerência histórica e política, talvez seja hora de rever certos “heróis”.
+Assista e tire suas próprias conclusões.
+
+FONTES E BIBLIOGRAFIA:
+
+ 
+ARONNE DE ABREU, Luciano; VANNUCCHI, Marco Aurélio (orgs.). A Era Vargas (1930‑1945). Porto Alegre: EDIPUCRS, 2021.
+SILVA, Hélio. Vargas: Uma biografia política. Porto Alegre: L&PM Pocket, 1980.
+BATISTELLA, Alessandro. A ERA VARGAS E O MOVIMENTO OPERÁRIO E SINDICAL BRASILEIRO (1930-1945). Unoesc & Ciência - ACHS Joaçaba, v. 6, n. 1, p. 21-34, jan./jun. 2015.
+DREIFUSS, René. 1964: A conquista do Estado – Ação Política, Poder e golpe de classe. 3 ed. Editora Vozes: Petrópolis, 1981.
+FAUSTO, Boris. Getúlio Vargas. São Paulo: Editora Publifolha, 2020.
+FERREIRA, Marieta de Moraes. A crise dos anos 1920 e a revolução de 1930. In FERREIRA, Jorge; DELGADO, Lucilia de Almeida Neves. Brasil Republicano I. O Tempo do liberalismo oligárquico. 10 ed. Civilização brasileira: Rio de Janeiro, 2018. 
+LEAL, Victor Nunes. Coronelismo: Enxada e voto: O município e o regime representativo no Brasil. 7 ed. Companhia das Letras: São Paulo, 2012. 
+MORAIS, Fernando. Olga. Companhia das Letras: São Paulo, 1984.
+KOVAL, Boris. História do proletariado brasileiro (1857´-1967). Editora Alfa-Omêga: São Paulo, 1982.
+PANDOLFI, Dulce. Os anos 1930: As incertezas do Regime. In FERREIRA, Jorge; DELGADO, Lucilia de Almeida Neves. O Brasil Republicano II- O tempo do Nacional-estatismo: Do início da década de 1930 ao apogeu do Estado Novo. Civilização Brasileira: Rio de Janeiro, 2003.
+VARGAS, Getúlio Dornelles. Getúlio Vargas (verbetes e documentos biográficos). Fundação Getulio Vargas – CPDOC, s/d.
+-Advogado de Olga Benário apontou as consequencias de sua deportação pra Alemanha: https://jornal.usp.br/articulistas/maria-luiza-tucci-carneiro/o-caso-olga-benario-prestes-o-simbolismo-de-um-pedido-de-perdao/
+-A repercussão da deportação de Olga Benário na  imprensa brasileira (Publicação UFMG mostra que sua deportação grávida teria um fim f4t4l) 
+-Propaganda Getulista: material para análise   (Caroline Dähne)
+-O Regime Vargas, o Integralismo e a campanha anticomunista na década de 1930 (José Antonio de Andrade)
+-O CINEMA EDUCATIVO ATRAVÉS DO PENSAMENTO DE MUSSOLINI E VARGAS (Cristina Rosa)
+ A íntegra do HC de Olga Benário. que relatava a letalidade de sua transferencia https://www.stf.jus.br/arquivo/cms/sobreStfConhecaStfJulgamentoHistorico/anexo/HC_26155_Maria_Prestes_Olga_Benario_Processo_Integral.pdf
+Filinto Müller já havia combinado com oficiais da Gestapo, o embarque de militantes antif4scist45  no navio  “La Coruña” onde seriam retirados levados para campos de 3xterminio-  GUERREIRAS ANÔNIMAS
+POR UMA HISTÓRIA DA MULHER JUDIA
+Maria Luiza Tucci Carneiro
+FICHA TECNICA:
+Roteiro: Laura Sabino e Sued Carvalho
+Captação: Teia dos criadores
+Fotografia: Marcos Gomes e Mirela Persichine
+Roreiro de edição: Laura Sabino
+Edição: Felipe Martins 
+Pesquisa: Laura Sabino
+
+## Como bilionários destruíram a internet
+Laura Sabino | 2025-12-11T21:00:07+00:00
+https://www.youtube.com/watch?v=TiTNR1aruEA
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+A questão da censura nas plataformas digitais se intensificou nos últimos anos e se tornou um dos debates centrais sobre liberdade de expressão, poder corporativo e política na internet. 
+
+A internet se popularizou com a promessa de liberdade, de espaço aberto e de debates vivos… mas acabou se tornando o playground dos bilionários. Hoje, cada clique seu está nas mãos de grupos que transformam seus medos, paixões, alegrias e ansiedades em lucro.
+
+Neste vídeo, eu explico desde a origem da internet e sua popularização até o momento em que Google, Meta, Amazon, Apple e Microsoft privatizaram a rede e passaram a decidir o que aparece e, o que desaparece, da sua tela. Também falo como soberania digital vai além de termos redes criadas no Brasil, também falo  sobre regulamentação das redes e como lidar com o desafio imposto. 
+
+Fontes e indicações:
+
+Livros
+-A Era do Capitalismo de Vigilância — Shoshana Zuboff
+- A Revolução do Software Livre
+Autor: (escrito por diversos colaboradores do movimento)
+-Impérios da comunicação: do telephone à Internet, da AT&T ao Google — Tim Wu
+-Redes Sociais e Democracia: A Responsabilidade Criminal das Big Techs na Proteção da Constituição e do Estado Democrático de Direito — Fabrício Meira Macêdo
+-Algoritmos de Destruição em Massa — Cathy O’Neil
+
+ Matérias e Reportagens
+
+UOL – “PCO defende fala de Monark sobre partido nazista”
+
+Link: https://noticias.uol.com.br/politica/ultimas-noticias/2022/02/08/pco-defende-fala-monark-partido-nazista.htm
+
+Tema: histórico de declarações do PCO relacionada a discursos extremistas e uso político da narrativa da "liberdade irrestrita".
+
+ Agência Brasil – “Big Techs dos EUA influenciaram sanção de Trump contra o Brasil”
+
+Link: https://agenciabrasil.ebc.com.br/internacional/noticia/2025-07/big-techs-dos-eua-influenciaram-sancao-de-trump-contra-o-brasil
+
+Tema: influência direta das gigantes tecnológicas em decisões geopolíticas e sanções internacionais.
+
+Poder360 – “Trump exige que União Europeia acabe com a regulação das Big Techs”
+
+Link: https://www.poder360.com.br/futuro-indicativo/trump-exige-que-uniao-europeia-acabe-com-a-regulacao-das-big-techs/
+
+FICHA TECNICA:
+Roteiro: Laura Sabino 
+Captação: Teia dos criadores
+Fotografia: Marcos Gomes e Mirela Persichine
+Roreiro de edição: Laura Sabino
+Edição: Felipe Martins 
+Pesquisa: Laura Sabino
+
+## Como o capitalismo PRECISA e LUCRA com o trafico
+Laura Sabino | 2025-11-05T21:00:07+00:00
+https://www.youtube.com/watch?v=-F5KDEoQk9c
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+A questão das drogas e das facções é um dos maiores problemas que assolam o Brasil atualmente, e não apenas aqui, mas em várias partes do mundo. Os índices de criminalidade, dependência e medo geram uma pressão legítima por respostas rápidas e soluções eficazes. Na última semana, uma operação policial, como tantas outras, deixou centenas de corpos no chão, enquanto a engrenagem que sustenta esse sistema continuou intacta. A verdade é que o tráfico está profundamente inserido na economia formal e no capitalismo brasileiro. Bancos, bolsas de valores, grandes empresas do agronegócio, mercado imobiliário, politicos de esquerda e direita e até fundos de investimento lucram direta ou indiretamente com o dinheiro do narcotráfico. Parte do problema é que a narrativa simplista  de que o combate é apenas uma “guerra às drogas” entre polícia e facções esconde o papel de políticos, empresários e elites econômicas que se beneficiam do ciclo de crime e vício.
+
+No vídeo de hoje, vamos qmostrar como o tráfico de drogas não é só um problema das favelas: ele movimenta bilhões, influencia políticas públicas e alimenta um sistema que lucra com o sofrimento de milhares de pessoas.
+
+Fontes e indicações:
+
+-Estado, narcotráfico e sistema financeiro: algumas aproximações — (Ney Jansen Ferreira Neto)
+-Economia da droga e financeirização: os impactos do sistema financeiro de drogas ( Mathias Quaresma de Melo Netto.)
+-O enigma do capital  (David Harvey)
+-Drug money saved banks in global crisis, claims UN advisor  (Rajeev Syal- the guardian)
+-A Economia da Droga -(Kopp)
+-Drogas e Capitalismo: uma crítica marxista (Thiago Rodrigues)
+-O papel da inteligência financeira na persecução dos crimes de lavagem de dinheiro e ilícitos relacionados ( Antonio Henrique Graciano Suxberger)
+
+Tráfico de Drogas e Sistema Financeiro: Uma agenda de pesquisa necessária e inexplorada — David Silva Franco; Jefferson Vieira de Góes; Cristopher da Silva Ferraz; Lavínea Lisboa Seabra. 
+OJS UFSC
+Enxergando o outro lado: impactos da economia ilícita na economia formal
+Operações:
+-Operação Flak – 2017–2018 (investigações, PF/Tocantins)
+-Operação Carga Pesada – 2024 (Polícia Federal)
+-Crise Financeira de 2008 – 2008 (referência ao impacto global do dinheiro do narcotráfico)
+-Casos do PCC (Faria Lima / fintechs / combustíveis) – 2020–2024
+-Caso helicoca (casos políticos) – 2013–2019 (referências públicas)
+-Casos envolvendo o governador Cláudio Castro (PL-RJ) – 2023–2024
+-Investigações do STF e da Polícia Federal sobre emendas parlamentares – 2022–2024
+Fontes:
+-IPEA (Instituto de Pesquisa Econômica Aplicada)
+Referência: estimativa de que um terço dos assassinatos no Brasil estejam ligados ao tráfico de drogas (aprox. 22 mil por ano).
+-Unifesp (Universidade Federal de São Paulo)
+Referência: estudos sobre fatores sociais que aumentam risco de vício em populações pobres.
+-CREAD (Centro de Referência em Álcool e Drogas)
+Referência: estudos sobre condições sociais que influenciam dependência química e dificuldades de recuperação.
+-Faculdade de Medicina da USP
+Referência: pesquisa indicando que quase metade das vítimas de mortes violentas no Brasil consumiu álcool ou drogas antes de morrer.
+-Fontes oficiais: IPEA, Receita Federal, Polícia Federal, Justiça Federal, UNODC.
+FICHA TECNICA:
+Roteiro: Laura Sabino 
+Captação: Teia dos criadores
+Fotografia: Marcos Gomes e Mirela Persichine
+Roreiro de edição: Laura Sabino
+Edição: Felipe Martins 
+Pesquisa: Laura Sabino
+
+## Por que a esquerda NUNCA vai ser a maioria no congresso?
+Laura Sabino | 2025-10-09T21:00:07+00:00
+https://www.youtube.com/watch?v=MVljmM00zxs
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+O Congresso Nacional sempre foi um espaço dominado por elites, corrupção e interesses privados. Mas o sistema foi feito exatamente pra isso.
+Neste vídeo, eu te explico por que não é uma questão de "brasileiro não saber votar", e sim de um sistema eleitoral desenhado para impedir que a esquerda chegue ao poder e que tenhamos um congresso inimigo do povo e deputados fazendo do Estado um balcão de negócios da burguesia.
+Neste vídeo, explico por que a esquerda JAMAIAS foi ou será maioria no Congresso e por que, mesmo quando vence, jogando em um campo controlado pela burguesia, nossas vitorias serão limitadas. 
+Indicações e referencias: 
+-  Poder Político e Classes Sociais  de Nicos Poulantzas
+-Reforma Social ou Revolução? de Rosa de Luxemburgo
+-Aparelhos Ideológicos do Estado de Louis Althusser
+- 18 de Brumário de Luís Bonaparte, de Karl Marx
+-  "Democracia Contra o Capitalismo de llen Meiksins Wood
+-Marx e a crítica do modo de representação capitalista, de Jorge Grespan
+fontes: 
+-Quase metade da nova Câmara dos Deputados será formada por milionários
+https://www.gazetadopovo.com.br/republica/mais-vagas-na-camara-fundao-e-acumulo-de-salarios-como-o-congresso-legisla-em-causa-propria/
+- PEC da Blindagem: 5 dos 15 deputados do MA que votaram a favor são investigados por suspeita de corrupção
+https://g1.globo.com/ma/maranhao/noticia/2025/09/17/pec-da-blindagem-5-dos-15-deputados-do-ma-que-votaram-a-favor-sao-investigados-por-suspeita-de-corrupcao.ghtml
+-Congresso tem ‘bancada das bets’ e parlamentares já agem para legalizar cassinos e bingos https://www.estadao.com.br/politica/congresso-tem-bancada-dos-bets-e-parlamentares-ja-agem-para-legalizar-cassinos-e-bingos/?srsltid=AfmBOoobVS3SemgNNctQuyUht8uMjFzxCUoIqPE-Jvo0ppq3MS3RRcBt
+-Como o pai do ex-presidente Collor matou um colega senador no Congresso
+https://oglobo.globo.com/blogs/blog-do-acervo/post/2025/04/como-o-pai-do-ex-presidente-collor-matou-um-colega-senador-no-congresso.ghtml
+-https://www.em.com.br/app/noticia/politica/2018/10/25/interna_politica,1000006/candidatos-no-segundo-turno-doria-entrevistou-zema-em-2015.shtml
+-Máquina de dinheiro
+Empresa de Nikolas gasta R$ 750 mil na Meta para convocar cristãos para guerr
+https://www.em.com.br/app/noticia/politica/2018/10/25/interna_politica,1000006/candidatos-no-segundo-turno-doria-entrevistouhttps://www.intercept.com.br/2025/07/03/nikolas-meta-curso-destra/-zema-em-2015.shtml
+-PL anuncia Google, Meta e Bolsonaro em evento sobre comunicação da direita
+https://oglobo.globo.com/blogs/blog-do-acervo/post/2025/04/como-o-pai-do-ex-presidente-collor-matou-um-colega-senador-no-congresso.ghtml
+-85% dos eleitos com menos de 35 anos são "herdeiros"
+https://tribunahoje.com/noticias/politica/2018/09/26/60310-mandato-de-pai-para-filho-85-dos-eleitos-com-menos-de-35-anos-sao-herdeiros
+FICHA TECNICA:
+Roteiro: Laura Sabino 
+Captação: Teia dos criadores
+Fotografia: Marcos Gomes e Mirela Persichine
+Roreiro de edição: Laura Sabino
+Edição: Felipe Martins 
+Pesquisa: Laura Sabino e Sued
+
+## Nikolas Ferreira falou d artistas no ato contra a pec da b4nd1dagem e citou de Lei Rouanet.Respondi
+Laura Sabino | 2025-09-27T19:39:55+00:00
+https://www.youtube.com/watch?v=z-cPHSqZk4c
+
+
+## Como vota a direita?
+Laura Sabino | 2025-09-25T11:26:37+00:00
+https://www.youtube.com/watch?v=KEuKKYXRFng
+Nunca acredite nas palavras de um político. Acredite nas pautas que ele vota
+
+## Panteras Negras: Um movimento revolucionario nos EUA
+Laura Sabino | 2025-09-24T15:29:45+00:00
+https://www.youtube.com/watch?v=-PucEURxOEI
+APOIE O CANAL LAURA SABINO
+https://apoia.se/canallaurasabino
+
+Referência de rappers como Kendrick Lamar, Racionais MC’s e Tupac à musica  pop como Michael Jackson, SZA e Beyonce.
+ No vídeo de hoje, vou contar a história do Partido dos Panteras Negras: seu começo, suas ideias, a ligação com Angela Davis, a inspiração em Malcolm X, a ascensão e queda do movimento, o papel do marxismo negro, a repressão estatal, seu declínio e legado. Também  seu impacto cultural, presente em filmes, séries, músicas e na inspiração de movimentos ao redor do mundo.
+Captação : Teia de Criadores - Mirela Persichini e Marcos Gomes Souza
+
+Fontes e indicações: 
+-Os Panteras Negras: Uma Introdução (Henrique Marques Samyn)
+-Revoltas Escravas Negras: Uma História Documental do Povo Negro nos EUA (Herbert Aptheker)
+-O Partido dos Panteras Negras (David F. Walker, Marcus Kwame Anderson, Jim Anotsu)
+Por uma revolução antirracista: uma antologia de textos dos Panteras Negras 
+-Uma Autobiografia (Angela Davis)
+-Antologia: Partido dos Panteras Negras – Vol. I (Organizadores diversos)
+-O Manejo Correto de uma Revolução (Huey P. Newton)
+-O Programa de 10 pontos (Partido dos Panteras Negras)
+
+Roteiro: Laura Sabino
+Captação Teia de criadores
+Fotografia: Marcos Gomes e Mirela Persichine
+Roreiro de edição: Laura Sabino
+Edição: Felipe Martins 
+Pesquisa: Laura Sabino
+
+## Quem é Laura Sabino
+Laura Sabino | 2025-06-12T13:17:34+00:00
+https://www.youtube.com/watch?v=FjlRpXD7Eq0
+APOIE O CANAL LAURA SABINO
+https://apoia.se/canallaurasabino
+
+No vídeo de hoje, compartilho um pouco da minha história e explico por que o canal tem estado sem publicações regulares nos últimos tempos.
+Falo sobre minha trajetória de vida, desde a luta do meu bisavô s3m-t3rr4, passando pelos meus avós que criaram seus filhos na favela, até a minha infância e criação na periferia.
+Também conto sobre minha formação política, meu breve período como liberal, meu retorno à esquerda, e as vitórias e dores que marcaram esse caminho.
+
+Captação : Teia de Criadores - Mirela Persichini e Marcos Gomes Souza
+
+## Quem foi Che Guevara e porque ele incomoda a direita?
+Laura Sabino | 2024-10-11T18:57:43+00:00
+https://www.youtube.com/watch?v=LSQj3M1DnzE
+APOIE O CANAL LAURA SABINO: https://apoia.se/canallaurasabino
+
+No vídeo de hoje expliquei a história, vida, obra e militância de Che Guevara. Uma das figuras mais fortes, emblemáticas e importantes da politica mundial e latino americana. Afinal, qual a história de Che Guevara? Como ele se tornou ministro de Cuba? Por que sua figura se tornou tão popular? Qual seu desentendimento com Fidel?
+
+Roteiro e pesquisa:
+Laura Sabino e Aminta Zea
+Captação: Teia de criadores 
+
+Fontes e indicações: 
+-Che Guevara: a vida em vermelho (Jorge Castañeda)
+--Evocação (Aleida March)
+- De Moto Pela América do Sul (Che Guevara)
+-Che Guevara: uma biografia ( Jon Lee Anderson)
+-O Meu Irmão Che  (Juan Martin Guevara )
+-Che Guevara - textos revolucionários (Che Guevara)
+-Che Guevara: os valores que meu pai me ensinou (Aleida Guevara)
+- Artigo: o guerrilheiro heroico: o mito che e a revolução cubana
+- Artigo:  CHE GUEVARA: MITO, IMAGEM E IMAGINÁRIO
+ -Artigo: Che Guevara: a perigosa mania de continuar nascendo
+
+## Respostas aos vídeos de direita sobre minha viagem pra Cuba
+Laura Sabino | 2024-02-09T22:01:16+00:00
+https://www.youtube.com/watch?v=xV-rtsTM3Pw
+Apoie o canal Laura Sabino:
+https://apoia.se/canallaurasabino
+Nos últimos meses os vídeos da minha viagem a Cuba viralizaram e hoje eu vim responder os principais pontos com fontes, dados e História. 
+FONTES E INDICAÇÕES:
+Operação Colmeia
+ -Livro "A ILHA: Um repórter brasileiro no país de Fidel Castro" (Fernando Morais)
+-Filme "Wasp Network: Rede de Espiões " (netflix)
+Memorando Malory 
+https://dialogosdosul.operamundi.uol.com.br/america-latina/73093/memorando-mallory-bloqueio-economico-dos-eua-a-cuba-completa-60-anos
+Artigos:
+-IMPLICACIONES DEL BLOQUEO DE EEUU CONTRA CUBA y el proceso de normalización de relaciones* (Briseida Allard Olmos)
+- Impactos dos bloqueios economicos contra Cuba
+https://www.brasildefato.com.br/2021/09/01/bdf-explica-quais-os-impactos-do-bloqueio-economico-dos-eua-contra-cuba
+-Entenda o escândalo de uso político de dados que derrubou valor do Facebook e o colocou na mira de autoridades (https://g1.globo.com/economia/tecnologia/noticia/entenda-o-escandalo-de-uso-politico-de-dados-que-derrubou-valor-do-facebook-e-o-colocou-na-mira-de-autoridades.ghtml)
+-T1k T0k foi banido em Montana, nos Estados Unidos (https://www.em.com.br/app/noticia/tecnologia/2023/05/18/interna_tecnologia,1495430/tiktok-e-proibido-em-montana-nos-estados-unidos.shtml#:~:text=O%20aplicativo%20de%20v%C3%ADdeos%20chin%C3%AAs,em%20Montana%2C%20nos%20Estados%20Unidos.)
+- Os fatores que levaram Trump a anunciar bloqueio de T1Tok 
+https://g1.globo.com/economia/tecnologia/noticia/2020/09/18/os-fatores-que-levaram-trump-a-anunciar-bloqueio-de-tiktok-e-wechat-nos-eua.ghtml
+- Governo Biden apoia projeto de lei que pode banir T*T0k dos EUA
+https://g1.globo.com/tecnologia/noticia/2023/03/16/governo-biden-apoia-projeto-de-lei-que-pode-banir-tiktok-dos-eua.ghtml
+- TERROR Três explosões atingiram Cuba ontem -matéria de 1997
+https://www1.folha.uol.com.br/fsp/mundo/ft050913.htm
+- Dados sobre crescimento do uso de internet em Cuba 
+https://www.itu.int/hub/pubs/
+- Havana patrimônio da humanidade
+https://www.unesco.org/pt/articles/havana-onde-todo-mundo-contribui
+- Ranking revela que EUA é o 2º pior país do mundo para criar uma família
+Leia mais em: https://forbes.com.br/listas/2020/07/ranking-revela-que-eua-e-o-2o-pior-pais-do-mundo-para-criar-uma-familia-entre-membros-da-ocde/
+-Pobreza nos Estados Unidos aumenta e atinge 12,4% da população
+https://exame.com/mundo/pobreza-piora-nos-eua-e-atinge-124-da-populacao/
+-Cuba é líder isolada na América Latina em desempenho de alunos do ensino fundamental, com pontuação 40% superior à média de 11 países da região.
+https://www1.folha.uol.com.br/fsp/cotidian/ff10129833.htm#:~:text=Cuba%20%C3%A9%20l%C3%ADder%20isolada%20na,de%2011%20pa%C3%ADses%20da%20regi%C3%A3o.
+-Banco Mundial diz que sistema educativo de Cuba é o melhor da América Latina
+https://isosendacz.org/2023/04/11/banco-mundial-diz-que-sistema-educativo-de-cuba-e-o-melhor-da-america-latina/
+-Chefe da ONU elogia médicos de Cuba e afirma que país pode ensinar ao mundo como cuidar da saúde ... - Veja mais em https://noticias.uol.com.br/ultimas-noticias/onu-unic-rio/2014/01/30/chefe-da-onu-elogia-medicos-de-cuba-e-afirma-que-pais-pode-ensinar-ao-mundo-como-cuidar-da-saude.htm?cmpid=copiaecola
+https://noticias.uol.com.br/ultimas-noticias/onu-unic-rio/2014/01/30/chefe-da-onu-elogia-medicos-de-cuba-e-afirma-que-pais-pode-ensinar-ao-mundo-como-cuidar-da-saude.htm
+
+## Perguntei sobre os EUA para um cubano e essa foi a resposta dele
+Laura Sabino | 2023-08-22T17:00:07+00:00
+https://www.youtube.com/watch?v=EvvdIKs_lRM
+APOIE O CANAL LAURA SABINO
+https://apoia.se/canallaurasabino
+
+Fontes das informações citadas: 
+Os últimos soldados da Guerra Fria: A história dos agentes secretos infiltrados por Cuba em organizações de extrema direita dos Estados Unidos (Fernando Morais)
+
+Ataques a hotes
+https://www.prensalatina.com.br/2022/07/12/cuba-relembra-atentados-a-hoteis/
+
+Apresentação: Laura Sabino
+@mylaura_m 
+Câmera e edição
+Guilherme Prado
+@umguilhermeprado
+
+## Missão cumprida
+Tese Onze | 2023-07-20T15:00:09+00:00
+https://www.youtube.com/watch?v=CZoSh4qLGqU
+Hoje, nossa relação se encerra nos moldes do Tese Onze. No vídeo, explico as razões e já agradeço o carinho e a compreensão.
+
+
+Ficam o reconhecimento e o agradecimento permanente a todas essas pessoas e grupos incríveis que fizeram parte deste projeto em alguma intensidade e proximidade durante os últimos anos, na equipe do Tese Onze, do Fundamentes, do Espaço Base, do Sumud ou do Entreteses: Samuel Silva Borges, Camila Mantovani, Vitor Ávila, Ioná Ricobello, Gilberth Santos, Bruno Braga, Daniel Costa, Valdene Cordeiro, Mariana Tupinambá, Flávio Teixeira, Débora Goulart, Gustavo Fazan, Júlia Marx, Nane, Marv, Mateus, Thaisa, André Gavasso, Geovane Monteiro, Noah Machado, Rojú Soares, Lucas Machado, Negra Maria Fabiano, Mirella Diniz, Guilherme Lopes, Patricia Alfaro, Maria Leidiana, Cíntia Cardoso, Lucas Mota, Matheus Carvalho, Isolda Santos, Juliana Lucato, Bruno Meira, Chanice, Estúdio Caxa, Mapeo, Leia Marxistas, Urbã Cozinha Vegana.
+
+Recados importantes:
+Informações do Sumud serão postadas no instagram.com/sumud.doc
+O apoia.se/teseonze será totalmente encerrado em 31/08/2023 (tem recado para os apoiadores na plataforma)
+Sabrina no Twitter: safbf
+Site Sabrina e e-mail para contato: www.sabrinafernandes.com
+
+Livros da Sabrina em português:
+Edição especial de O manifesto Comunista https://amzn.to/3O2If19
+Se quiser mudar o mundo https://amzn.to/3O2IlWz 
+Sintomas Mórbidos (última tiragem) https://amzn.to/3NRYBJS
+
+## Acolhimento de LGBTs em comunidades cristãs - Camila Mantovani
+Tese Onze | 2023-07-19T11:47:07+00:00
+https://www.youtube.com/watch?v=PsytMvCVjPQ
+Em seu terceiro e último vídeo em colaboração com o Tese Onze, Camila aborda os dilemas e as violências de LGBTs cristãos, que são chamados a castrar seja sua sexualidade, seja sua fé.
+
+E termina apontando uma série de comunidades acolhedoras de LGBTs cristãos, que estão na luta contrária ao fundamentalismo LGBTfóbicos de demagogos.
+
+## O que é Ecocídio? Do colonialismo às mudanças climáticas - Samuel Silva Borges
+Tese Onze | 2023-07-18T16:26:40+00:00
+https://www.youtube.com/watch?v=oriZPfBM7Ao
+Trecho do vídeo "Ecocídio e Crimes Ambientais I 119".
+
+## Ecocídio e Crimes Ambientais I 119
+Tese Onze | 2023-07-14T14:15:13+00:00
+https://www.youtube.com/watch?v=R6q_6SEvstQ
+No seu último vídeo como colunista do Tese Onze, Samuel traz um pouco da discussão criminológica sobre mudanças climáticas e ecocídio, e como os crimes ambientais estão vinculados às estruturas do colonialismo e imperialismo, e o modelo destrutivo do extrativismo e do modo de produção capitalista, usando diferentes exemplos de danos corporativos. Por fim, discute sobre limites e potenciais das propostas de criminalizar o ecocídio.
+
+Para apoiar o projeto do Tese Onze: http://apoia.se/teseonze
+
+Ficha técnica:
+Concepção, pesquisa, roteiro, direção e produção: Samuel Silva Borges
+Edição de vídeo: Vitor Ávila e Samuel Silva Borges
+Interpretação em Libras: Gilberth Santos
+Legendagem em português: Samuel Silva Borges
+
+Referências e indicações: http://teseonze.com.br/referencias
+David Whyte. Ecocide: Kill the corporation before it kills us. Manchester University Press. 2020.
+https://rr.sapo.pt/artigo/o-mundo-em-tres-dimensoes/2019/06/24/se-o-pentagono-fosse-um-pais-emitia-mais-co2-do-que-portugal/155580/
+https://www.nytimes.com/2023/01/20/opinion/letters/exxon-climate-change.html
+https://www.motherjones.com/environment/2022/10/pentagon-climate-change-neta-crawford-book/#:~:text=The%20US%20military%20is%20the,the%20emissions%20of%20most%20countrieshttps://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2284225
+https://www.metropoles.com/materias-especiais/afundamento-de-maceio-provoca-exodo-urbano-de-55-mil-pessoas
+https://brasil.elpais.com/brasil/2015/09/22/economia/1442929060_472526.html
+https://news.mit.edu/2017/volkswagen-emissions-premature-deaths-europe-0303 
+https://brasil.elpais.com/brasil/2015/09/22/internacional/1442917192_752977.html#?rel=mas
+https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal 
+https://www.thecasecentre.org/caseSpotlight/2022/Volkswagen
+https://www.automotiveworld.com/news-releases/volkswagen-wins-international-sustainability-award/
+https://www.nytimes.com/2018/01/25/world/europe/volkswagen-diesel-emissions-monkeys.html
+https://phys.org/news/2018-01-vw-diesel-monkeys-humans.html
+https://www.sciencealert.com/german-carmaker-tests-intentionally-exposed-monkeys-humans-diesel-fumes-volkswagen-bmw-daimler
+https://www.cnbc.com/2018/06/05/volkswagen-vows-to-end-experiments-on-animals.html
+https://www.bbc.com/news/world-europe-42858668
+https://nissanclaimlawyersuk.com/#leadbot
+https://www.bbc.com/news/business-44763905
+https://www.bbc.com/news/business-35350474
+https://www.telegraph.co.uk/news/2023/04/29/mercedes-3bn-bill-emissions-cheating-high-court/ 
+https://www.bbc.com/news/business-44444361
+https://www.bbc.com/news/business-40740886
+https://www.bbc.com/news/business-36089558 https://en.wikipedia.org/wiki/Agent_Orange
+https://www.ihu.unisinos.br/categorias/186-noticias-2017/570616-canada-parem-com-a-violacao-de-direitos-feita-pelas-mineradoras-canadenses-na-america-latina-o-apelo-dos-bispos-a-trudeau
+http://emdefesadosterritorios.org/o-crime-da-braskem-a-mineracao-que-afundou-maceio/
+ https://www.biodieselbr.com/noticias/qualidade/motor/volkswagen-reconhece-fraudado-niveis-emissoes-nox-220915
+https://www.dw.com/en/what-to-expect-from-the-worlds-sixth-mass-extinction/a-60360245
+
+## O povo evangélico e o meio ambiente - Camila Mantovani
+Tese Onze | 2023-07-13T14:27:34+00:00
+https://www.youtube.com/watch?v=3ZHaGIaz7eM
+O povo evangélico no Brasil não é homogêneo e definitivamente não se reduz aos expoentes do fundamentalismo opressor e demais demagogos da fé que causam tanto dano à sociedade.
+
+Nessa segunda intervenção pro Tese Onze sobre esquerda e evangélicos no Brasil, a Camila Mantovani debate agora como a pauta ambiental demonstra um campo fértil pra se disputar os evangélicos, maioria no país, para uma direção emancipatória.
+
+Referências e indicações: http://teseonze.com.br/referencias
+Para apoiar o projeto do Tese Onze: http://apoia.se/teseonze
+
+Ficha técnica:
+Concepção, pesquisa, roteiro, direção e produção: Camila Mantovani
+Edição de vídeo: Vitor Ávila
+Gestão de projeto: Sabrina Fernandes e Samuel Silva Borges
+
+## Braskem e a farsa do extrativismo sustentável
+Tese Onze | 2023-07-12T19:31:34+00:00
+https://www.youtube.com/watch?v=MABMdyETP_k
+Quem é a Braskem?
+
+Trecho do vídeo "A Enganação Verde I 096".
+
+## Reagindo ao pior de Nikolas Ferreira | Laura Sabino
+Laura Sabino | 2023-07-12T18:00:07+00:00
+https://www.youtube.com/watch?v=ypcdFJ7GiMw
+APOIE O CANAL LAURA SABINO:  
+
+apoiar o canal Laura Sabino na APOIA.se! 
+
+Fala pessoal,no video de hoje resolvi ouvir a voz do povo e reagir aos videos do Nikolas Ferreira que vocês me enviaram.
+
+## Direito à Cidade é sobre Justiça na Cidade - Raphael Sebba
+Tese Onze | 2023-07-11T12:00:22+00:00
+https://www.youtube.com/watch?v=YNEyxmbAynA
+Trecho do vídeo "Violência Espacial x Direito à CIdade I 118"
+
+## O que é Afrofuturismo? - Pétala & Isa
+Tese Onze | 2023-07-07T20:00:14+00:00
+https://www.youtube.com/watch?v=h3pobGD2jY0
+Mais uma participação especial no Tese Onze. Nesse mês de julho de 2023, as @afrofuturas1202 chegam aqui para introduzir o conceito de afrofuturismo, discutindo sobre o tempo histórico e simbólico, as conexões entre futuro, presente e passado, e entre literatura e resistência política.
+
+## Hostilizar cristãos não favorece a esquerda - Camila Mantovani
+Tese Onze | 2023-07-05T20:00:12+00:00
+https://www.youtube.com/watch?v=gMu0E1VkY14
+Vídeo especial da Camila Mantovani abordando a questão da fé cristã e suas nuances históricas entre tendências de emancipação e opressão e enfatizando que não é do interesse de quem luta contra as opressão hostilizar a comunidade cristã como um todo. É possível e preferível que disputemos a fé cristã da maioria da população brasileira, e focar nosso combate aos oportunistas e demagogos que instrumentalizam a religião para os propósitos da exploração e opressão, seja de qual for a religião.
+
+## Arquitetura Hostil ou Violência Espacial? - Raphael Sebba
+Tese Onze | 2023-07-04T12:00:24+00:00
+https://www.youtube.com/watch?v=IYxE8CvEtYs
+Trecho do vídeo "Violência Espacial x Direito à Cidade I 118"
+
+## A Seletividade da Guerra às Drogas
+Tese Onze | 2023-07-03T12:00:39+00:00
+https://www.youtube.com/watch?v=p4G77SjnjUo
+Trecho do vídeo "A Guerra às Drogas é um Sucesso"
+
+## Tarifa Zero e Direito à Cidade
+Tese Onze | 2023-07-01T12:00:33+00:00
+https://www.youtube.com/watch?v=XPZIwp1KvPw
+Trecho do vídeo "Violência Espacial x Direito à Cidade I 118".
+
+## Violência Espacial x Direito à Cidade I 118
+Tese Onze | 2023-06-29T14:45:10+00:00
+https://www.youtube.com/watch?v=OC0THDl4sWE
+Mais um convidado especial no Tese Onze - dessa vez temos o querido Raphael Sebba, estudioso e militante por diversas causas que constituem a luta pelo direito à cidade, como moradia, mobilidade e cultura, trazendo um vídeo introdutório para entendermos as violências que estruturam um espaço urbano violento e segregado, concentrando todas as melhores coisas numa região, e todas as piores coisas em outras regiões.
+
+Referências indicadas para aprofundamento: 
+O Direito à Cidade (Henri Lefebvre)
+Guerra dos Lugares (Raquel Rolnik)
+A Natureza do Espaço (Milton Santos)
+Os Limites do Capital (David Harvey)
+Capital Espacial: o espaço como poder (Raphael Sebba)
+
+Ficha técnica:
+Editora-chefe: Sabrina Fernandes
+Assistência editorial: Samuel Silva Borges
+Concepção, pesquisa, roteiro e produção: Raphael Sebba
+Edição de vídeo: Vitor Ávila
+Interpretação em Libras: Gilberth Santos
+Legendagem em português: Samuel Silva Borges
+
+## O maior desafio da luta antiespecista - Vegano Vitor
+Tese Onze | 2023-06-27T12:21:45+00:00
+https://www.youtube.com/watch?v=9Nvo9YZPRi0
+Trecho do vídeo do Vitor Ávila (@VeganoVitor) "Liberdade Antiespecista", na íntegra aqui no canal.
+
+## Origem e Consequências da Guerra às Drogas - Samuel Silva Borges
+Tese Onze | 2023-06-23T23:05:38+00:00
+https://www.youtube.com/watch?v=udgeMm_m-9o
+Trecho do vídeo "O Sucesso da Guerra às Drogas", na íntegra aqui no canal.
+
+## Audiolivro - Da Moralidade Revolucionária - Ho Chi Mihn (1958)
+Audioteca Crítica | 2023-03-22T22:02:34+00:00
+https://www.youtube.com/watch?v=VNwhjeQzY_s
+Um dos maiores revolucionários do século XX, Ho Chi Mihn (nascido Nguyễn Sinh Cung) nasceu na antiga Indochina, região historicamente dominada por potências imperialistas. Ho foi importantíssimo no processo de independência vietnamita. Tendo combatido japoneses, estadounidenses e franceses, "Tio Ho" denunciou em seus textos abusos coloniais e agitou os povos oprimidos. Como político, foi presidente da República Democrática do Vietnã, de 1945 a 1969.
+
+Neste texto, Ho CHi Mihn aborda sua perspectiva de uma moral revolucionária, sempre prestativa a ideais coletivos, combatendo o individualismo e buscando aprofundamento ideológico e disciplina em busca da revolução.
+
+Texto da introdução: Guilherme Magalhães
+
+Leitura: ⁠Elisa Stefanelli⁠
+
+Edição: ⁠Rafael Zorzal⁠
+
+Texto: https://www.marxists.org/portugues/ho_chi_minh/1958/mes/moralidade.htm
+
+Apoiadores na Orelo : Gabriel Martins / Cadu   Marina Pullen /  Adriano Haim /  Janaina Scal Duia Castello /  Samurai Jurídico   /Rafael Martins de Farias Rebecchi  / Adalcino Junior /  Lucas Ferraroni / Veronica Oliveira  / Laranjeira /  Thalita Schnabel /  Lucas Graton / João Gabriel Morello  / Larys  / Matheus  / Ricardo Mendes   Bárbara Augusto /  Bruno Medeiros  / Lucas Zawacki  / Edilbran /  Gabriel Martins  / Leandro Fischer / Pedro Franco / Gabriel Queiros / Toka Pravda / Victória Morais / Gabriela Leandro
+
+
+Gostou do nosso trabalho? Considere apoiar na Orelo, assim seu nome aparecerá aqui, participará de sorteios e em breve terá acesso ao nosso grupo do Telegram! (https://orelo.cc/podcast/63596d0765a447074f37f367)
+
+## Estava turistando em Cuba e ISSO ACONTECEU - Comunista foi para Cuba
+Laura Sabino | 2023-02-03T13:30:10+00:00
+https://www.youtube.com/watch?v=B7kRUJhHNEQ
+APOIE O CANAL LAURA SABINO 
+https://apoia.se/canallaurasabino
+Finalmente conseguimos subir nosso segundo vídeo gravado aqui em Cuba. Ainda teremos muito conteúdo incrível e variado sobre como é Cuba hoje.
+
+Sigam @mylaura_m nas outras redes para acompanhar mais detalhes da viagem e sigam o @umguilhermeprado editor do canal  e produtor de conteúdo.
+
+## Audiolivro - "Ser um Jovem Comunista" e "Socialismo e o homem em Cuba" - Che Guevara
+Audioteca Crítica | 2023-01-18T20:25:10+00:00
+https://www.youtube.com/watch?v=ONuL-p08psE
+Este é o primeiríssimo episódio da nossa segunda temporada da Audioteca e nós (Guilherme, Elisa e Rafael) viemos trazer para vocês um gostinho das novidades que teremos em breve!
+
+Hoje contamos com a participação do camarada Froggy para introdução de um especial com dois textos de Ernesto Che Guevara - "Ser um Jovem Comunista" e "Socialismo e o homem em Cuba". Esse episódio faz parte da Semana Temática de Cuba da Soberana, então acompanhem o trabalho nas redes do coletivo!
+
+Entre as novidades, teremos sorteios periódicos e contamos com uma nova conta de divulgação no Instagram, que pode ser acessado aqui: https://www.instagram.com/audiotecacritica/
+
+Link para os textos: https://www.marxists.org/portugues/guevara/1965/03/90.pdf /  https://www.marxists.org/portugues/guevara/1962/10/20.htm
+
+Introdução: Froggy
+
+Leitura: Guilherme Magalhães
+
+Edição: Rafael Zorzal
+
+Arte: Groselha Atômica
+
+Soberana: https://www.instagram.com/soberana.tv/
+
+Apoiadores na Orelo : Gabriel Martins/ Cadu   Marina Pullen /  Adriano Haim /  Janaina Scal Duia Castello /  Samurai Jurídico   /Rafael Martins de Farias Rebecchi  / Adalcino Junior /  Lucas Ferraroni / Veronica Oliveira  / Laranjeira /  Thalita Schnabel /  Lucas Graton / João Gabriel Morello  / Larys  / Matheus  / Ricardo Mendes   Bárbara Augusto /  Bruno Medeiros  / Lucas Zawacki  / Edilbran /  Gabriel Martins  / Leandro Fischer
+
+Gostou do nosso trabalho? Considere apoiar na Orelo, assim seu nome aparecerá aqui, participará de sorteios e em breve terá acesso ao nosso grupo do Telegram! (https://orelo.cc/podcast/63596d0765a447074f37f367)
+
+## Audiobook- O Racismo Como Arma Ideológica de Dominação - Clóvis Moura (1994)
+Audioteca Crítica | 2022-12-21T23:00:51+00:00
+https://www.youtube.com/watch?v=Sp_PbJhy6yI
+O capitalismo não "inventou" o racismo. Apesar disso, é extremamente lucrativo para esse sistema nós brigarmos entre si e não buscarmos resolver o problema em sua raiz. Nesse texto, Clóvis Moura aborda essas particularidades do capitalismo e como ele se utiliza da discriminação para nos manter cativos à dominação ideológica.
+
+Link pro texto: https://www.marxists.org/portugues/moura/1994/10/racismo.htm
+
+Link para doar no Orelo: https://orelo.cc/podcast/63596d0765a447074f37f367
+
+Leitura: Elisa Stefaneli
+
+Edição: Rafael Zorzal.
+
+## Audiobook- O Direito Absoluto Sobre os Nossos Corpos - Lohana Berkins (2000)
+Audioteca Crítica | 2022-11-30T18:35:18+00:00
+https://www.youtube.com/watch?v=UmL5mJdKnsQ
+Lohanna Berkins foi uma ativista política argentina, nascida a 1965 em Pocitos, província de Salta. Foi expulsa de casa com pouca idade, mudando-se para Buenos Aires onde precisou se prostituir para sobreviver, em plena ditadura militar. Em 1994 fundou a Associação de Luta Pela Identidade Travesti e Transexual, presidindo-a até a sua morte. Foi educadora, professora em escolas e assessora legislativa de políticos que lutavam pelos direitos dos trabalhadores sexuais e de pessoas marginalizadas. Entre as organizações que trabalhou estava o Partido Comunista da Argentina, tornando-se a primeira travesti com um cargo público no país.
+
+A 11 de Outubro de 2011, ganhou o prêmio de "Personalidade Notória em Direitos Humanos" pelo governo da província de Buenos Aires. Também participou do filme-documentário "Fúria Travesti",  que conta a história da cooperativa textil de Nadia Echazú. Em 2012, no governo de Cristina Kischner, foi aprovada a primeira lei de identidade de gênero. Lohana foi então nomeada chefe do Escritório de Identidade de Gênero e Orientação Sexual em 2013.
+
+Lohanna faleceu em 2016, no Hospital Italiano, em Buenos Aires, aos 50 anos de idade.
+
+
+Texto: https://www.marxists.org/portugues/berkins/2000/12/18.htm
+
+Leitura: Vil Aprato
+
+Editor: Rafael Zorzal
+
+Apoiadores:  Apoia.se: André Claudio Gonçalves do Nascimento, Daniel Alves Paiva, Giovana Sarlo Rito, Gisa Santana, Guilherme Massari, Raphael Homen, Xavier Neto, Rafael Figueiredo, Gilberto Pereira Sassi, Daniel Davi Libâneo, Cabele Silva, Giovana Sarlo Rito, Lourenço Serpa, Rafael Figueiredo / Orelo: Cadu, Marina Pullen, André Batista Berri.    
+
+Lembrando que você pode nos apoiar em apoia.se/comuninja ou pela plataforma Orelo, onde ganhamos 3 centavos para cada reprodução que passar dos 70% do episódio: 
+
+https://orelo.cc/podcast/63596d0765a447074f37f367
+
+(A audioteca também está disponível no Spotify, Deezer, Orelo, Google Podcasts, Castbox e Amazon Music).
+
+## Audiobook - Precisamos de Camaradagem - Jodi Dean
+Audioteca Crítica | 2022-11-23T22:12:51+00:00
+https://www.youtube.com/watch?v=CwO3MAleisg
+Jodi Dean é uma professora de história e teoria política em Hobart and William Smith Colleges, em Nova Iorque. Autora de livros como "The Communist Horizon", Dean é integrante do Party for Socialism and Liberation (PSL), um partido marxista revolucionário dos Estados Unidos. A autora é também muito crítica do imperialismo e das contradições endêmicas do capitalismo, denunciando como a história das revoluções socialistas é contada como engessadas e estática, enquanto a história do capitalismo é contado como dinâmico e cheio de nuances. 
+
+Sinopse do texto: Por muito tempo, a retórica individualista do "autocuidado" eclipsou nosso senso de trabalho coletivo em busca de objetivos comuns. A camaradagem tem a ver com nossa responsabilidade uns pelos outros - e nos torna melhores e mais fortes do que jamais poderíamos ser sozinhos.
+
+Texto: https://jacobin.com.br/2019/11/precisamos-de-camaradas/
+
+Leitura: Elisa Stefaneli
+
+Edição: Rafael Zorzal
+
+Apoiadores:  Apoia.se: André Claudio Gonçalves do Nascimento, Daniel Alves Paiva, Giovana Sarlo Rito, Gisa Santana, Guilherme Massari, Raphael Homen, Xavier Neto, Rafael Figueiredo, Gilberto Pereira Sassi, Daniel Davi Libâneo, Cabele Silva, Giovana Sarlo Rito, Lourenço Serpa, Rafael Figueiredo / Orelo: Cadu, Marina Pullen, André Batista Berri.  
+
+Lembrando que você pode nos apoiar em apoia.se/comuninja ou pela plataforma Orelo, onde ganhamos 3 centavos para cada reprodução que passar dos 70% do episódio: https://orelo.cc/podcast/63596d0765a447074f37f367
+
+## A literatura e a arte devem temperar as massas para a construção do socialismo - Enver Hoxha (1965)
+Audioteca Crítica | 2022-11-17T17:13:23+00:00
+https://www.youtube.com/watch?v=rcOdKdB83zk
+Neste episódio, Enver Hoxha, secretário-geral do Partido do Trabalho da Albânia, discorre sobre os propósitos da arte socialista. Uma contribuição de valor imensurável, a arte deve ser "nacional em sua forma e socialista em seu conteúdo", e deve elevar a consciência da classe para a construção de uma nova sociedade.
+
+Texto: https://www.marxists.org/portugues/hoxha/1965/10/26.htm
+
+Introdução: Thales Caramante (Unidade Popular)
+Leitura: Guilherme Magalhães
+
+Edição: Rafael Zorzal
+
+Apoiadores:  Apoia.se: André Claudio Gonçalves do Nascimento, Daniel Alves Paiva, Giovana Sarlo Rito, Gisa Santana, Guilherme Massari, Raphael Homen, Xavier Neto, Rafael Figueiredo, Gilberto Pereira Sassi, Daniel Davi Libâneo, Cabele Silva, Giovana Sarlo Rito, Lourenço Serpa, Rafael Figueiredo / Orelo: Cadu, Marina Pullen, André Batista Berri.  
+
+Lembrando que você pode nos apoiar em apoia.se/comuninja ou pela plataforma Orelo, onde ganhamos 3 centavos para cada reprodução que passar dos 70% do episódio: https://orelo.cc/podcast/63596d0765a447074f37f367
+
+## Audiobook - Um Catedrático Liberal Fala de Igualdade - Lenin (1914)
+Audioteca Crítica | 2022-11-09T17:26:45+00:00
+https://www.youtube.com/watch?v=uTcdzxAJaV0
+Neste texto de 1914, Lenin rebate o economista russo Mikhail Tugan-Baranovsky sobre diferentes perspectivas da ideia de "igualdade".
+
+Texto disponível em: https://www.marxists.org/portugues/lenin/1914/03/11.htm
+
+Leitura: Daniel Oliveira
+
+Edição: Rafael Zorzal
+
+Apoiadores:  Apoia.se: Daniel Alves Paiva, Giovana Sarlo Rito, Gisa Santana, Guilherme Massari, Raphael Homen, Xavier Neto Rafael Figueiredo, Gilberto Pereira Sassi / Orelo: Cadu, Marina Pullen, André Batista Berri.
+
+Lembrando que você pode nos apoiar em apoia.se/comuninja ou pela plataforma Orelo, onde ganhamos 3 centavos para cada reprodução que passar dos 70% do episódio: 
+
+https://orelo.cc/podcast/63596d0765a447074f37f367
+
+## Audiobook -Poder em Qualquer Lugar Onde Haja Povo - Fred Hampton
+Audioteca Crítica | 2022-11-06T15:03:33+00:00
+https://www.youtube.com/watch?v=ScQm6RHXAwk
+Para além da nossa programação normal, neste mês de Novembro lançaremos episódios extras em homenagem ao mês da consciência negra, dando um foco especial para autores e autoras negras.
+
+O primeiro episódio dessa série é a leitura de hoje, “Poder em qualquer lugar onde haja povo”. Trata-se de um discurso proferido por Fred Hampton em 1969 enquanto vice-presidente do Partido dos Panteras Negras. Fred foi um importante ativista político estadunidense, auxiliando os panteras com seus conhecimentos aprendidos na formação em direito pela Triton Junior College. O conhecimento da lei permitiu que eles se protegessem da violência policial, realidade comum nos subúrbios de Chicago.
+
+No texto a seguir, Fred mostra como conseguiu atuar um policial em flagrante, realizando uma prisão cidadã e evitando que uma situação saísse do controle. além de trazer a teoria marxista-leninista de forma didática para os seus camaradas, usando exemplos tangíveis do cotidiano da classe trabalhadora local. Fred foi brutalmente assassinado pela polícia em dezembro de 69, mas sua memória foi eternizada em livros, músicas e filmes. Quem tiver interesse em conhecer mais sobre a figura de Fred Hampton e o Partido dos Panteras Negras, sugerimos o filme “Judas e o Messias Negro”, de 2021, dirigido por Shaka King. 
+
+Texto: https://jacobin.com.br/2020/08/poder-em-qualquer-lugar-onde-haja-povo/
+
+Leitura: Guilherme Magalhães (https://linktr.ee/Comuninja)
+
+Edição: Rafael Zorzal (https://www.instagram.com/zorzaverso/)
+
+Apoiadores:  Apoia.se: Daniel Alves Paiva, Giovana Sarlo Rito, Gisa Santana, Guilherme Massari, Raphael Homen, Xavier Neto Rafael Figueiredo, Gilberto Pereira Sassi / Orelo: Cadu, Marina Pullen, André Batista Berri.
+
+Lembrando que você pode nos apoiar em apoia.se/comuninja ou pela plataforma Orelo, onde ganhamos 3 centavos para cada reprodução que passar dos 70% do episódio: https://orelo.cc/podcast/63596d0765a447074f37f367
+
+## Audiobook - Fascismo - Clara Zetkin (1923)
+Audioteca Crítica | 2022-11-02T13:00:29+00:00
+https://www.youtube.com/watch?v=s35YWCNjgy0
+Clara Josephine Zetkin (1857-1933) foi uma importante revolucionária, professora, política e jornalista marxista alemã. Tendo sido perseguida diversas vezes devido a leis anticomunistas, Clara passou grande parte da vida em exílio, mudando-se constantemente com o marido. Participou de jornais revolucionários clandestinos como o Der Sozialdemokrat, jornal oficial do Partido Social-Democrata Alemão.
+
+Junto de Alexandra Kollontai, propôs a criação do Dia Internacional da Mulher Trabalhadora, em 26 de agosto de 1910, durante a Segunda Conferência Internacional das Mulheres Socialistas, realizada na Casa do Povo (Folket Hus), em Copenhage.
+
+Em 1915, participou da criação da Liga Spartacus, o que viria a ser o Partido Comunista da Alemanha. Como deputada, participa de diversas ações denunciando a postura alemã com guerras, o que lhe rendeu diversas detensões e enfim a prisão. Com a ascenção do nazismo, é exilada em Moscou, onde morre em 1933. Em vida, foi homenageada com as condecorações Ordem de Lênin (1932) e a ordem do Estandarte Vermelho (1927). Seu túmulo se encontra junto à Muralha do Kremlin, na praça vermelha, em Moscou, junto de outras figuras célebres como Joséf Stalin e Iuri Gagarin.
+
+Link para o texto: https://www.marxists.org/portugues/zetkin/1923/08/fascismo.htm
+
+Leitura: Elisa Stefanelli
+
+Edição: Rafael Zorzal
+
+Gostou do nosso conteúdo? Considere ajudar-nos em apoia.se/comuninja !
+
+## Audibook - Luta Interna e Dialética - Carlos Marighella (1966)
+Audioteca Crítica | 2022-10-26T19:15:13+00:00
+https://www.youtube.com/watch?v=_sOgNobE8ew
+Introdução: Froggy (https://linktr.ee/0froggy)
+
+Leitura: Fernanda Viegas (https://www.instagram.com/sailor.nanda/)
+
+Edição: Rafael Zorzal 
+
+Gostou do nosso trabalho? Considere apoiar em apoia.se/comuninja // ou pelo pix: senwyr@gmail.com
+
+## Audiobook -Sobre o Caráter Ideológico dos Mexericos - Enver Hoxha (1969)
+Audioteca Crítica | 2022-10-19T14:52:39+00:00
+https://www.youtube.com/watch?v=liJE321kWjs
+Enver Hoxha foi o primeiro secretário-geral do Partido do Trabalho da República Popular Socialista da Albânia, sendo conhecido pelas suas posições antirevisionistas perante a União Soviética e, mais tarde, a China. Neste breve texto, Hoxha elabora sua preocupação com os "mexericos" (ou fofocas) como forma de suscitar discórdia e a divisão no seio das organizações de trabalhadores. A boa crítica eleva o moral da organização, melhorando o trabalho do militante ou do partido, e nunca deve ser feita pelas costas como forma de antagonização gratuita ou desmobilizante para o campo político. Diz ele:
+
+"A crítica deve, em todas as circunstâncias, caracterizar-se por um objetivo moral, político e ideológico, ter uma função educativa para o indivíduo ou para o coletivo criticados, nunca ter como objetivo esmagar moralmente o elemento em causa, mas, pelo contrário, elevar o seu moral para lhe permitir corrigir os seus erros"
+
+Texto: https://www.marxists.org/portugues/hoxha/1969/09/12.htm
+
+Apoiadores: Daniel Alves Paiva, Xavier Neto, Giovana Sarlo Rito, Guilherme Massari, Lourenço Serpa, Gisa santana, Fernanda Viegas, luiz henrique jacinto, Rafael Figueiredo, gilberto pereira sassi, Helena Kunz Aires
+
+Leitura: Guilherme Magalhães
+
+Edição: Rafael Zorzal
+
+Gostou do nosso conteúdo? Considere ajudar-nos em https://apoia.se/comuninja
+
+Ou pelo pix: senwyr@gmail.com!
+
+## Audiobook - Sobre as Correntes Filosóficas Dentro do Movimento Feminista - Anuradha Gandhi
+Audioteca Crítica | 2022-10-13T20:16:33+00:00
+https://www.youtube.com/watch?v=tv5ibVknC3k
+Nesse livro de 2006, a militante comunista Anuradha Gandhi apresenta uma visão geral do movimento de mulheres no ocidente, perpasando críticas ao feminismo liberal, radical, anarquista, ecofeminismo e o pós-modernismo.
+
+Texto: https://www.marxists.org/portugues/gandhi/2006/correntes/index.htm
+
+Introdução: Sued Carvalho
+
+Leitura: Elisa Stefaneli
+
+Edição: Rafael Zorzal (https://linkr.bio/zorzaverso)
+
+Apoiadores do mês: Giovana Sarlo, Gisa Santana, Xavier Neto, Raphael Homem, Guilherme Massari, Lourenço Serpa, Fernanda Viegas, Rafael Figueiredo, Gilberto Pereira, Helena Kunz 
+
+Gostou do nosso conteúdo? Considere ajudar no https://apoia.se/comuninja ou pelo pix: senwyr@gmail.com
+
+00:00:00 - Introdução Sued
+00:09:31 - Apresentação/Visão Geral do Movimento de Mulheres no Ocidente 
+00:35:06 - Feminismo Liberal 
+00:47:18 - Feminismo Radical 
+01:16:15 - Anarcafeminismo 
+01:22:47 - Ecofeminismo 
+01:33:11 - feminismo socialista 
+02:07:49 - Pós Modernismo e Feminismo 
+02:14:16 - Resumo 
+02:19:48 - Movimento de Mulheres na India
+
+## Audiobook- Os Fundamentos Sociais da Questão Feminina - Alexandra Kollontai (1907)
+Audioteca Crítica | 2022-09-21T21:47:58+00:00
+https://www.youtube.com/watch?v=AZ1_cKGqP_E
+Nesses extratos de 1907, Kollontai aborda as problemáticas do movimento feminista que não leva em consideração a questão de classe em sua análise. No lugar de estigmatizar e rivalizar seus pares masculinos de forma abstrata, as mulheres devem se organizar e se voltar para as estruturas que as prendem à dupla escravidão sofrida pelas mulheres proletárias, como a burguesia, a igreja e a família tradicional.
+
+"Enquanto para as feministas burguesas, alcançar a igualdade de direitos com os homens sob o atual mundo capitalista representa um fim suficientemente concreto em si mesmo, a igualdade de direitos no tempo presente é, para as mulheres proletárias,  apenas um meio para progressos na luta contra a escravidão econômica da classe trabalhadora."
+
+Texto: https://www.marxists.org/portugues/kollontai/1907/mes/fundamentos.htm
+
+Leitura: Elisa Stefanelli
+
+Edição: Rafael Zorzal (https://linkr.bio/zorzaverso)
+
+Apoie o nosso trabalho aqui: https://apoia.se/comuninja
+
+ou pelo pix: senwyr@gmail.com
+
+## Audiobook - As Três Fontes e Três partes componentes do marxismo (1913)
+Audioteca Crítica | 2022-09-14T18:13:20+00:00
+https://www.youtube.com/watch?v=889PJ0Mgz3M
+Neste texto de 1913, Lenin reúne elementos representativos da concepção científica que toma como base o marxismo-leninismo. Ainda que antigo, é um texto bastante didático para entender os pilares do marxismo e a atualidade do seu método ainda hoje. 
+
+Leitura: Guilherme Magalhães
+
+Edição: Guilherme Magalhães e Rafael Zorzal
+
+Arte: Elisa Stefanelli
+
+Gostou do nosso projeto? Considere contribuir no apoia.se/comuninja!
+
+## Audiobook - Manifesto do Partido Comunista (1848)
+Audioteca Crítica | 2022-08-26T21:00:08+00:00
+https://www.youtube.com/watch?v=cFhf0oKHUQ0
+Talvez o documento político mais importante do século XIX, O Manifesto do Partido Comunista teve sua primeira edição em 1848 e distingue as várias formas de opressão social do capitalismo, além de tecer críticas à classe dominante que o opera: a burguesia.
+
+Nesse audiolivro contamos com a participação especial de Ian Neves (https://twitter.com/ianfneves) fazendo a introdução e trazendo o contexto histórico da Obra. Sigam as redes do camarada e seu canal na Twitch também (twitch.tv/historiapublica).
+
+Marcações de tempo:
+
+Abertura: 00:00
+
+Introdução/ Capítulo 1: 9:41 (Guilherme Magalhães)
+
+Cap 2: 41:01 (Elisa Stefaneli)
+
+Cap 3: 01:00:36 (Rafel Zorzal)
+
+Cap 4: 01:21:38 (Nicolas Caous)
+
+Créditos: 01:25:33
+
+Ficha Técnica:
+
+Introdução:
+
+Ian Neves
+
+Leitura:
+
+Guilherme Magalhães 
+
+Elisa Stefaneli
+
+Nicolas Caous
+
+Rafael Zorzal
+
+Edição:
+
+Rafel Zorzal
+
+Considerem apoiar o nosso projeto, sugerir pautas e receber antecipadamente os nossos conteúdos: https://apoia.se/comuninja

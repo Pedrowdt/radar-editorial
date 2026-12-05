@@ -1,0 +1,24 @@
+name: Coleta RSS
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: coleta-rss
+  cancel-in-progress: false
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python coletor.py
+      - run: |
+          git config user.name 'radar-editorial[bot]'
+          git config user.email 'radar-editorial[bot]@users.noreply.github.com'
+          git add docs
+          git diff --cached --quiet || (git commit -m 'Atualiza radar RSS' && git push)
