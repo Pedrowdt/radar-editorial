@@ -1,5 +1,5 @@
 # Radar Editorial
-Coleta UTC: 2026-12-05T21:17:08.236652+00:00
+Coleta UTC: 2026-12-05T21:22:16.389375+00:00
 Canais sem erro: 11/11
 
 ## Falta gente no Estado brasileiro: o funcionalismo não é inchado, é pequeno demais (e a Polícia Fe...
