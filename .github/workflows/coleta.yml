@@ -1,24 +1,52 @@
 name: Coleta RSS
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 */6 * * *'
+
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
 concurrency:
   group: coleta-rss
   cancel-in-progress: false
+
 jobs:
   coleta:
     runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: python coletor.py
-      - run: |
+
+      - name: Coletar feeds RSS
+        run: python coletor.py
+
+      - name: Atualizar banco de dados
+        run: |
           git config user.name 'radar-editorial[bot]'
           git config user.email 'radar-editorial[bot]@users.noreply.github.com'
           git add docs
           git diff --cached --quiet || (git commit -m 'Atualiza radar RSS' && git push)
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparar painel
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Publicar painel
+        id: deployment
+        uses: actions/deploy-pages@v4
