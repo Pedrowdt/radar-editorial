@@ -1,6 +1,165 @@
 # Radar Editorial
-Coleta UTC: 2026-12-06T07:33:39.904244+00:00
+Coleta UTC: 2026-12-06T20:31:15.581515+00:00
 Canais sem erro: 11/11
+
+## Qual é o grande problema do capitalismo?
+José Kobori | 2026-12-06T20:00:16+00:00
+https://www.youtube.com/watch?v=sx-iNM7OPMQ
+Qual é o grande problema do capitalismo?
+
+Assista à entrevista completa no canal @irmaos.diaspodcast 
+
+#capitalismo #economia
+
+## Por que a carreira acadêmica no Brasil é tão difícil?
+João Carvalho | 2026-12-06T17:58:19+00:00
+https://www.youtube.com/watch?v=aBnz4_OnI54
+Olá jovens!
+
+Conversa com Quadrinhos na Sarjeta sobre vida acadêmica no Brasil: formação em História e Letras Clássicas, orientação difícil, o Itamaraty, concursos públicos, a licença para fazer doutorado no serviço público federal, sindicato e a experiência de dar aula em faculdades do interior desde os 23 anos, além de uma passagem pelo cinema.
+
+Capítulos:
+0:00 Formação em História e Letras Clássicas
+1:46 Mestrado na USP e o orientador
+2:52 Pós em Direito e Democracia: ICL + Unitelma Sapienza
+4:31 Defesa no limite e o doutorado barrado
+5:10 Desistindo da academia: concursos, Itamaraty e Caixa
+6:03 Sindicato, greve e volta pra Belo Horizonte
+6:11 De volta ao doutorado (que ficou parado)
+7:00 Militância, internet e o doutorado em segundo plano
+7:34 Licença para doutorado no serviço público federal
+9:29 Do cinema ao doutorado em literatura
+10:49 Dando aula do que não estudou
+11:45 Primeiras aulas aos 23 em faculdade do interior
+13:44 Professor "por toda Santa Catarina"
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Coreia do Norte vs. Mundo: O programa nuclear e a sobrevivência
+João Carvalho | 2026-12-06T15:30:08+00:00
+https://www.youtube.com/watch?v=cWwfZS6wm6g
+João Carvalho analisa a Coreia do Norte: guerras, reconstrução, educação, notícias que viralizam na imprensa mundial e o programa nuclear como garantia de sobrevivência.
+
+Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
+
+Capítulos:
+0:00 Nenhuma guerra desde a Guerra da Coreia
+1:33 Destruição e reconstrução
+3:04 Educação formal
+4:38 Notícias que a imprensa mundial reproduz
+6:14 Bloqueio e armas nucleares
+7:46 Comparação com Trump
+
+Olá jovens! 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## "Esquerda que faz cosplay de direita: chega uma hora que o cara prefere o original"
+João Carvalho | 2026-12-06T15:01:45+00:00
+https://www.youtube.com/watch?v=wGeyZEvxIq0
+"Esquerda que faz cosplay de direita: chega uma hora que o cara prefere o original"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Nem Ricardo Nunes Gostou do Natal do Ricardo Nunes
+Filipe Boni | 2026-12-06T15:00:07+00:00
+https://www.youtube.com/watch?v=B299Q1exgms
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+A árvore de Natal na frente da prefeitura de São Paulo tem 23 metros e o aluguel dela está previsto em R$ 6.210 por dia. São 41 diárias: R$ 254.610. Nos calçadões do Centro, cada pinheiro de plástico de 2 metros e meio tem aluguel previsto de R$ 11.685.
+
+Fui ler a planilha do Natal de R$ 19,7 milhões do Ricardo Nunes, peça por peça. E fui atrás da pergunta que explica a conta: como a prefeitura gasta esse dinheiro sem licitação, num edital de R$ 13,6 milhões que teve um inscrito só.
+
+## A taxa de juros alta está quebrando o varejo?
+José Kobori | 2026-12-06T11:00:06+00:00
+https://www.youtube.com/watch?v=U-qeTDldyIY
+A taxa de juros alta está quebrando o varejo?
+
+Assista à entrevista completa no canal
+@inteligencialtda no YouTube.
+
+#taxadejuros #selic #economia
 
 ## Dicas para concurso público: estude o núcleo duro de várias matérias e faça muitas provas antigas
 João Carvalho | 2026-12-06T00:00:28+00:00
