@@ -1,18 +1,79 @@
 # Radar Editorial
-Coleta UTC: 2026-12-06T20:31:15.581515+00:00
+Coleta UTC: 2026-12-07T08:12:03.278971+00:00
 Canais sem erro: 11/11
 
-## Qual é o grande problema do capitalismo?
-José Kobori | 2026-12-06T20:00:16+00:00
-https://www.youtube.com/watch?v=sx-iNM7OPMQ
-Qual é o grande problema do capitalismo?
+## Cortar o metrô matou menos no papel: a conta real virou acidente de moto no SUS #Shorts
+Filipe Boni | 2026-12-07T01:00:16+00:00
+https://www.youtube.com/watch?v=T9H0LRTGWPo
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=BbKMLW1Qeb8
 
-Assista à entrevista completa no canal @irmaos.diaspodcast 
+Canal Principal: https://www.youtube.com/@Filipe_Boni
 
-#capitalismo #economia
+#Shorts
+
+## PIB VEM NEGATIVO (-0,4%) E GOVERNO JÁ PREPARA NOVO PACOTE DE AJUSTE FISCAL
+Humberto Matos | 2026-12-07T00:55:27+00:00
+https://www.youtube.com/watch?v=jtx4SqS3sto
+Dólar volta a subir e Bolsa volta a cair, efeito Trabuco durou pouco. 
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## O que é a Licença para Interesses Particulares (e por que ainda não larguei o Itamaraty de vez)
+João Carvalho | 2026-12-07T00:01:59+00:00
+https://www.youtube.com/watch?v=a4c5Ns0FbCk
+O que é a Licença para Interesses Particulares (e por que ainda não larguei o Itamaraty de vez)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Ministério de Lula: banqueiro, Centrão, bolsonaristas, negociantes e progressistas submissos |7.12
+João Carvalho | 2026-12-06T23:24:03+00:00
+https://www.youtube.com/watch?v=jvOWqvL_rE0
+Destaques do Manhã Brasil desta segunda-feira (7 de dezembro):
+1. A montagem do Ministério de Lula 4 anda em ritmo cada dia mais acelerado e espera-se para esta semana a confirmação de vários nomes. Mesmo sem ter todos os ministros confirmados, já é possível traçar o perfil do Ministério do último governo Lula.
+E ele não é bonito.  Tem banqueiro, bolsonarista, representantes de oligarquias regionais, nomes do Centrão, burocratas, negociantes diversos e progressistas submissos. Gilberto Maringoni fará uma avaliação do Ministério de Lula. 
+2. Nasce do PSOL depois da saída de Boulos e seu grupo. Uma reunião do Diretório Nacional do partido neste sábado mostrou uma  legenda bem mais à esquerda e com um grande equilíbrio de forças entre as correntes marxistas e as progressistas. O segundo secretário-geral do partido, Everton Vieira, estará no Manhã para contar como foi o importante encontro
+3. A Amazônia segue queimando por ação direta do agro, da especulação imobiliária e do garimpo. Prefeituras e governos estaduais de extrema direita, direita e lulistas na região Norte são ativos cúmplices dos criminosos, enquanto o governo Lula observa tudo com leniência e os progressistas não se sensibilizam com a devastação. Nesta quarta, dia 9, haverá atos públicos em todo o país. Nesta segunda, a principal líder indígena de esquerda do país, Auricélia Arapiuns estará no Manhã
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
 
 ## Por que a carreira acadêmica no Brasil é tão difícil?
-João Carvalho | 2026-12-06T17:58:19+00:00
+João Carvalho | 2026-12-06T23:00:10+00:00
 https://www.youtube.com/watch?v=aBnz4_OnI54
 Olá jovens!
 
@@ -65,6 +126,80 @@ ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre
 # Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
 
 #JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Como fazer avaliação neuropsicológica e teste de QI (superdotação) na vida adulta
+João Carvalho | 2026-12-06T21:01:13+00:00
+https://www.youtube.com/watch?v=1elUMm1HIEo
+Como fazer avaliação neuropsicológica e teste de QI (superdotação) na vida adulta
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Ajuste fiscal: entenda por que cortar gastos pode prejudicar a economia
+José Kobori | 2026-12-06T21:00:35+00:00
+https://www.youtube.com/watch?v=xbesvkf7mbs
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+O Brasil corre o risco de repetir os erros econômicos de 2015? Nesse trecho da entrevista ao canal @inteligencialtda, José Kobori e @LindberghFarias analisam os riscos de um ajuste fiscal baseado em cortes de gastos, os efeitos dos juros elevados e o papel do investimento público no crescimento econômico.
+
+Entrevista completa: https://www.youtube.com/live/d3W0bjSUB4Y 
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O VAREJO ESTÁ MORRENDO? A CRISE NA SANTA IFIGÊNIA | Mamba Digital
+Gustavo Gaiofato | 2026-12-06T21:00:25+00:00
+https://www.youtube.com/watch?v=UsERy35igCk
+Vídeo usado no react: https://www.youtube.com/watch?v=2kwtO3al7tk 
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+O comércio de rua em São Paulo corre risco de acabar? Analisamos o impacto da internet no declínio da Santa Ifigênia.
+
+O cenário do comércio de rua enfrenta uma transformação profunda com o avanço das vendas online. Discutimos se a digitalização do consumo é a causa definitiva do enfraquecimento de polos tradicionais como a Santa Ifigênia ou se ainda existe espaço para a sobrevivência do comércio físico em grandes metrópoles.
+
+Além da análise econômica, trazemos uma campanha de solidariedade de Natal para apoiar famílias em Palhoça, Santa Catarina. Entender como a economia local reage a essas mudanças é essencial para compreender a crise do varejo atual e o futuro dos espaços comerciais urbanos.
+
+Você acredita que as lojas físicas ainda têm futuro ou a internet substituirá todo o mercado? Deixe seu comentário e inscreva-se para acompanhar novas análises sobre o cenário brasileiro.
+
+0:00 O futuro do comércio de rua
+1:45 Visitando a Santa Efigênia
+4:27 O declínio do fluxo presencial
+8:00 O monopólio das grandes plataformas
+16:52 Logística e o desafio do frete
+26:35 O diferencial do atendimento humano
+
+## Exigência de 2 milhões de pessoas deixou só uma ONG disputar o Natal do Centro #Shorts
+Filipe Boni | 2026-12-06T21:00:11+00:00
+https://www.youtube.com/watch?v=Hv-gnQkct20
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=B299Q1exgms
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Qual é o grande problema do capitalismo?
+José Kobori | 2026-12-06T20:00:16+00:00
+https://www.youtube.com/watch?v=sx-iNM7OPMQ
+Qual é o grande problema do capitalismo?
+
+Assista à entrevista completa no canal @irmaos.diaspodcast 
+
+#capitalismo #economia
 
 ## Coreia do Norte vs. Mundo: O programa nuclear e a sobrevivência
 João Carvalho | 2026-12-06T15:30:08+00:00
@@ -540,7 +675,7 @@ O mercado precisa se acalmar. Mas a que custo?
 
 Assista à entrevista completa no canal @inteligencialtda no YouTube.
 
-## A pior personagem de O Problema dos Três Corpos (com spoilers)
+## O Problema dos Três Corpos: a pior personagem, Turgueniev e Tolstói anarquista cristão
 João Carvalho | 2026-12-04T15:30:05+00:00
 https://www.youtube.com/watch?v=BxpOULEHkBU
 Olá jovens!
