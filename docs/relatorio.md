@@ -1,6 +1,6 @@
 # Radar Editorial
-Coleta UTC: 2026-12-08T20:41:49.242627+00:00
-Canais sem erro: 12/12
+Coleta UTC: 2026-12-08T20:44:49.864742+00:00
+Canais sem erro: 13/13
 
 ## Como Lula pretende fazer seu melhor MANDATO? | Luna Zarattini, Paulo Teixeira e Tamir Felipe
 Cortes Podcast 3 Irmãos | 2026-12-08T20:38:21+00:00
@@ -546,6 +546,11 @@ Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
 ------------------------------------------------------------------------------------------------------
 Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
 Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O que achei da indicação de Trabuco para a Fazenda?
+Elias Jabbour | 2026-12-07T19:48:40+00:00
+https://www.youtube.com/watch?v=uXXi8bxKNPs
+Entrevista completa em https://www.youtube.com/watch?v=ylm6O0SZQgU
 
 ## Trabuco na Fazenda: haverá cortes na SAÚDE e na EDUCAÇÃO? | Luna , Teixeira e Tamir
 Cortes Podcast 3 Irmãos | 2026-12-07T18:00:15+00:00
@@ -3843,6 +3848,13 @@ Clube de Canais para IOS e outros dispositivos não compatíveis:
 
 https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
 
+## SOBRE O AJUSTE FISCAL: qual a minha opinião?
+Elias Jabbour | 2026-11-17T14:00:30+00:00
+https://www.youtube.com/watch?v=CMcB18aN_KY
+Bate-papo completo em:
+
+https://www.youtube.com/watch?v=uhn9nKW8PRY
+
 ## TESOURAÇO DO LULA?
 Humberto Matos | 2026-11-16T01:19:58+00:00
 https://www.youtube.com/watch?v=HJVqRVu6n9E
@@ -3854,6 +3866,13 @@ Esquenta o debate na esquerda, sobre o ajuste fiscal.
 Clube de Canais para IOS e outros dispositivos não compatíveis:
 
 https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Eu ERREI sobre Renan Santos: por que MUDEI DE IDEIA?
+Elias Jabbour | 2026-11-15T15:32:15+00:00
+https://www.youtube.com/watch?v=aMIj9z_uVwM
+Entrevista completa em:
+
+https://www.youtube.com/watch?v=MCx4d11HINU&t=1642s
 
 ## O FIASCO DO PARAGUAI
 Ian Neves | 2026-11-13T16:16:08+00:00
@@ -3920,6 +3939,13 @@ Clube de Canais para IOS e outros dispositivos não compatíveis:
 
 https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
 
+## Liberal tirou sarro de mim e defendeu o Paraguai. E agora?
+Elias Jabbour | 2026-11-12T13:22:36+00:00
+https://www.youtube.com/watch?v=2yi65Ba-Kl4
+Debate completo em:
+
+https://www.youtube.com/watch?v=hnDixrHyUro
+
 ## COMEÇA A ORGANIZAÇÃO COMUNISTA: PALESTRA EM PELOTAS
 Humberto Matos | 2026-11-11T15:00:08+00:00
 https://www.youtube.com/watch?v=d7sLKMr8oW0
@@ -3982,6 +4008,12 @@ Samuel Borelli | 2026-11-09T21:08:00+00:00
 https://www.youtube.com/watch?v=_XPixAtmN0U
 
 
+## EU AVISEI: liberal defendeu o Paraguai e foi REFUTADO
+Elias Jabbour | 2026-11-09T18:24:28+00:00
+https://www.youtube.com/watch?v=I_gjeGVfEBg
+DEBATE COMPLETO EM 
+https://www.youtube.com/watch?v=_ciQBJRdj2w&t=4054s
+
 ## A BATALHA DOS JUROS: BANCO CENTRAL MANTÉM TAXA BÁSICA EM 13,75%
 Humberto Matos | 2026-11-09T01:01:48+00:00
 https://www.youtube.com/watch?v=FhlMqPvjBYA
@@ -4003,6 +4035,11 @@ Minutagem
 Clube de Canais para IOS e outros dispositivos não compatíveis:
 
 https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## De quais ARMAMENTOS o Brasil precisa para ter uma poderosa FORÇAS ARMADAS? Com Farinazzo
+Elias Jabbour | 2026-11-08T22:13:49+00:00
+https://www.youtube.com/watch?v=j1yQaOEnkUE
+LIVE COMPLETA: https://www.youtube.com/watch?v=_t_qIBqFoNY&t=1s
 
 ## Acabou o amor! Brigas na direita
 Samuel Borelli | 2026-11-06T21:57:48+00:00
@@ -4031,6 +4068,11 @@ Samuel Borelli | 2026-11-05T22:41:01+00:00
 https://www.youtube.com/watch?v=4mG5D1V36Ig
 
 
+## ANALISANDO CASO REAL DE UM MEI: os impostos são muito altos?
+Elias Jabbour | 2026-11-05T20:35:26+00:00
+https://www.youtube.com/watch?v=gkWba9ahhKg
+LIVE TODO DOMINGO ÀS 20h
+
 ## GÊNIO OU LOUCO: QUAL É A PROPOSTA DE ANDRÉ LARA RESENDE?
 Humberto Matos | 2026-11-04T15:00:07+00:00
 https://www.youtube.com/watch?v=lRyxMtEusf8
@@ -4047,6 +4089,11 @@ https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
 Samuel Borelli | 2026-11-03T22:36:51+00:00
 https://www.youtube.com/watch?v=6-PNejlP2Rg
 
+
+## O que Lula 4 deve fazer para e economia crescer?
+Elias Jabbour | 2026-11-03T21:16:36+00:00
+https://www.youtube.com/watch?v=vhCWAmyVq1k
+LIVE TODO DOMINGO ÀS 20h
 
 ## POR QUE A EUROPA ESTÁ SE REVOLTANDO?
 Ian Neves | 2026-11-03T21:15:05+00:00
@@ -4129,6 +4176,16 @@ Samuel Borelli | 2026-10-31T22:43:23+00:00
 https://www.youtube.com/watch?v=Y5MgC5GjUtg
 
 
+## LULA E BOLSONARO SE AJOELHAM PARA BANQUEIROS? Embate tenso com Rubão e Sestaro
+Elias Jabbour | 2026-10-31T19:04:26+00:00
+https://www.youtube.com/watch?v=hX1tyYvNvqc
+LIVE TODO DOMINGO ÀS 20h
+
+## Após comentário de Jones Manoel, ainda vou falar com Renan Santos?
+Elias Jabbour | 2026-10-30T12:59:47+00:00
+https://www.youtube.com/watch?v=wiNENLSPdf0
+LIVE TODO DOMINGO ÀS 20h
+
 ## COMO A ESQUERDA CONSEGUIU UMA VIRADA HISTÓRICA
 Ian Neves | 2026-10-29T23:04:24+00:00
 https://www.youtube.com/watch?v=gmLDXkz4WJI
@@ -4147,6 +4204,26 @@ Se inscreva!
 Ative o sino!
 
 Links:
+
+## A aula de economia que DESMONTOU o discurso de ESTADO MÍNIMO
+Elias Jabbour | 2026-10-29T20:10:03+00:00
+https://www.youtube.com/watch?v=mWcmV8KknzA
+LIVE TODO DOMINGO ÀS 20h
+
+## Sobre meu convite ao Renan Santos: por que precisamos dialogar com a direita?
+Elias Jabbour | 2026-10-27T15:20:29+00:00
+https://www.youtube.com/watch?v=1IguYWqbOgU
+LIVE TODO DOMINGO ÀS 20h
+
+## ACABOU A CAMPANHA: VAMOS VENCER E LULA VAI CONSEGUIR GOVERNAR
+Elias Jabbour | 2026-10-24T23:03:29+00:00
+https://www.youtube.com/watch?v=edgloqf0At8
+LIVE TODO DOMINGO ÀS 20h
+
+## Por que a eleição está mais complicada? Onde Lula Errou?
+Elias Jabbour | 2026-10-23T21:54:27+00:00
+https://www.youtube.com/watch?v=Ax9QDkO-F14
+LIVE TODO DOMINGO ÀS 20h
 
 ## A INFLUÊNCIA DAS BIG TECHS NAS ELEIÇÕES BRASILEIRAS
 Ian Neves | 2026-10-23T21:44:58+00:00
@@ -4190,6 +4267,11 @@ https://www.niskanencenter.org/peter-thiels-plan-become-ceo-america/
 https://www.cbsnews.com/news/jd-vance-trump-vp-peter-thiel-billionaire/
 https://g1.globo.com/tecnologia/noticia/2025/01/20/musk-zuckerberg-e-bezos-ceos-de-big-techs-comparecem-a-posse-de-trump-nos-eua.ghtml
 https://jornal.usp.br/campus-ribeirao-preto/brasil-possui-a-segunda-maior-reserva-de-terras-raras-do-mundo/
+
+## Como vamos atuar no pior Congresso da história?
+Elias Jabbour | 2026-10-22T19:00:26+00:00
+https://www.youtube.com/watch?v=ZJUsN5mc5OQ
+LIVE TODO DOMINGO ÀS 20h
 
 ## APROVADO O FIM DA ESCALA 6X1!
 Ian Neves | 2026-10-21T20:30:03+00:00
