@@ -1,7 +1,7 @@
 import json, re, html, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime, timezone
-CANAIS = {'Filipe Boni':'filipe_boni','Samuel Borelli':'samuelborelli','João Carvalho':'assimdisseojoao','Ian Neves':'iannevesoficial','Soberana':'soberana_tv','Audioteca Crítica':'audiotecacritica','Tese Onze':'teseonze','Humberto Matos':'humbertomatos','Gustavo Gaiofato':'gustavogaiofato','Laura Sabino':'mylaura_m','José Kobori':'josekoborioficial','Cortes Podcast 3 Irmãos':'cortespodcast3irmaosoficial','Elias Jabbour':'EliasMKJabbour'}
+CANAIS = {'Filipe Boni':'filipe_boni','Samuel Borelli':'samuelborelli','João Carvalho':'assimdisseojoao','Ian Neves':'iannevesoficial','Soberana':'soberana_tv','Audioteca Crítica':'audiotecacritica','Tese Onze':'teseonze','Humberto Matos':'humbertomatos','Gustavo Gaiofato':'gustavogaiofato','Laura Sabino':'mylaura_m','José Kobori':'josekoborioficial','Cortes Podcast 3 Irmãos':'cortespodcast3irmaosoficial','Elias Jabbour':'EliasMKJabbour','O Mundi':'omundi'}
 D=Path('docs'); D.mkdir(exist_ok=True)
 def load(p,default):
  return json.loads(p.read_text()) if p.exists() else default

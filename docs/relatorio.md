@@ -1,6 +1,6 @@
 # Radar Editorial
-Coleta UTC: 2026-12-08T20:45:09.596095+00:00
-Canais sem erro: 13/13
+Coleta UTC: 2026-12-08T20:57:24.656810+00:00
+Canais sem erro: 14/14
 
 ## Como Lula pretende fazer seu melhor MANDATO? | Luna Zarattini, Paulo Teixeira e Tamir Felipe
 Cortes Podcast 3 Irmãos | 2026-12-08T20:38:21+00:00
@@ -96,6 +96,106 @@ Convidado
 José Kobori | 2026-12-08T19:59:55+00:00
 https://www.youtube.com/watch?v=oewH0e5Hi5o
 
+
+## O que mudou entre os turnos? Laura Sabino comenta as eleições
+O Mundi | 2026-12-08T19:45:44+00:00
+https://www.youtube.com/watch?v=A0HufH7aenk
+Como Laura Sabino viveu o primeiro e o segundo turno das eleições? Neste corte, ela relembra a disputa eleitoral e apresenta sua visão sobre os dois momentos da campanha.
+
+Confira o relato e comente: o que mais marcou essas eleições para você?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 LAURA SABINO | Marxismo voltou a ser uma narrativa de sucesso? | 20 MINUTOS https://youtube.com/live/c8mgr6kJnMk
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## O que Laura Sabino pensa de Lula e do PT?
+O Mundi | 2026-12-08T19:18:34+00:00
+https://www.youtube.com/watch?v=Z8bTckddFnM
+O que Laura Sabino pensa de Lula e do PT? Neste corte, ela apresenta sua opinião sobre o presidente e o Partido dos Trabalhadores e comenta sua visão da esquerda brasileira.
+
+Confira a conversa e deixe sua opinião nos comentários.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 LAURA SABINO | Marxismo voltou a ser uma narrativa de sucesso? | 20 MINUTOS https://youtube.com/live/c8mgr6kJnMk
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Lindbergh Farias explica sua crítica ao ajuste fiscal do governo federal
+O Mundi | 2026-12-08T18:00:09+00:00
+https://www.youtube.com/watch?v=0t5VGeIsNj8
+Por que Lindbergh Farias critica o ajuste fiscal do governo federal? Neste corte, ele explica sua posição e apresenta seus questionamentos sobre a política fiscal do governo Lula.
+
+Confira os argumentos e deixe sua opinião nos comentários.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 LINDBERGH FARIAS | Novo ajuste fiscal é bom para o país?  | 20 MINUTOS https://youtube.com/live/le845gAJpV0
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Tudo sobre o novo ajuste fiscal | OS ALTMANS
+O Mundi | 2026-12-08T16:17:40+00:00
+https://www.youtube.com/watch?v=xGh6YNJlIXs
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## Platão vs. A Poesia: A guerra que Nietzsche tentou explicar
 João Carvalho | 2026-12-08T15:30:30+00:00
@@ -238,6 +338,32 @@ Em novembro saiu que a Sabesp registrou 137 amostras de água com a bactéria E.
 
 Eu baixei 13 anos desses exames, de 2014 a 2026, e coloquei na mesma tabela. De janeiro a setembro, o número de amostras com E. coli na rede ficou entre 12 e 64 em todos os anos até 2025. Em 2026 foram 137, com só 8% a mais de exames.
 
+## Ajuste fiscal: o que Jones Manoel questiona na posição do PT?
+O Mundi | 2026-12-08T14:00:09+00:00
+https://www.youtube.com/watch?v=X7ifLdaFBdM
+Por que a crítica de Jones Manoel ao ajuste fiscal gerou polêmica com o PT? Neste corte, ele apresenta seus argumentos e comenta a divergência sobre a política econômica do governo Lula.
+
+Assista e deixe sua opinião: você concorda com essa crítica?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
 ## O PT da Bahia foi responsabilizado pelo caso VORCARO? | Luna , Teixeira e Tamir
 Cortes Podcast 3 Irmãos | 2026-12-08T14:00:02+00:00
 https://www.youtube.com/watch?v=Be_x6_1y5G4
@@ -328,10 +454,142 @@ Deezer - https://3irmaos.in/deezer
 ______________________________________
 Convidado
 
+## Por que Jones Manoel critica a política econômica do governo?
+O Mundi | 2026-12-08T13:53:08+00:00
+https://www.youtube.com/watch?v=IlroPu0I9Ek
+Por que Jones Manoel critica a política econômica do governo Lula? Neste corte, ele questiona os caminhos escolhidos pelo governo federal e apresenta sua avaliação sobre os rumos da economia brasileira.
+
+Confira os argumentos e comente: você concorda com essa análise?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## O que explica a derrota do PT? Jones Manoel avalia as eleições
+O Mundi | 2026-12-08T13:23:49+00:00
+https://www.youtube.com/watch?v=_3eG6Omdxd8
+O que explica a vitória da extrema direita e a derrota do PT nas eleições? Neste corte, Jones Manoel apresenta sua análise dos resultados e discute os desafios da esquerda brasileira diante desse cenário.
+
+Confira a avaliação e comente: o que mais pesou nesse resultado?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Jones Manoel ironiza tentativa de vender Trabuco como "banqueiro do bem"
+O Mundi | 2026-12-08T13:00:24+00:00
+https://www.youtube.com/watch?v=_Mes-YO6mgQ
+Neste trecho do 20 Minutos, Jones Manoel critica as tentativas de suavizar a imagem de Luiz Carlos Trabuco no debate público, ironizando discursos que tratam o executivo do Bradesco como um simples "bancário" ou apontam um suposto preconceito contra banqueiros na sociedade brasileira.   
+
+Com sarcasmo, Jones questiona quantas greves Trabuco participou ou se é filiado ao Sindicato dos Bancários de São Paulo, e rebate a tese de que sua origem humilde definiria sua atuação política, lembrando que Jair Bolsonaro também teve origem pobre.  
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Trabuco foi a escolha certa? A análise de Jones Manoel
+O Mundi | 2026-12-08T12:49:51+00:00
+https://www.youtube.com/watch?v=fmRoE7ewPgw
+O que Jones Manoel pensa da escolha de Trabuco? Neste corte, ele apresenta sua avaliação e comenta o significado dessa decisão para os rumos da política econômica brasileira.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
 ## Day trade, bets e criptomoedas: quem realmente ganha dinheiro com isso?
 José Kobori | 2026-12-08T12:14:47+00:00
 https://www.youtube.com/watch?v=J00gVdcseiI
 
+
+## Mercosul em crise? Por que Lula ameaça negociar sozinho e cobra os países vizinhos
+O Mundi | 2026-12-08T09:17:32+00:00
+https://www.youtube.com/watch?v=Kuamq86blHs
+A 69ª Cúpula do Mercosul, realizada em Montevidéu, expôs divergências sobre os rumos da integração regional. Lula criticou as negociações comerciais individuais defendidas por Argentina e Uruguai e ameaçou buscar acordos por conta própria. 
+
+O que está por trás desse impasse? O Mercosul corre risco de fragmentação? E o que esperar da presidência argentina de Javier Milei? 
+
+O Rodamundo, com Ana Prestes, Fernanda Forgerini e Vanessa Martina, comentam o tema. 
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## O Brasil já foi uma das maiores potências industriais do mundo!
 Cortes Podcast 3 Irmãos | 2026-12-08T01:25:51+00:00
@@ -420,6 +678,32 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 Convidado
+
+## LINDBERGH FARIAS | Novo ajuste fiscal é bom para o país?  | 20 MINUTOS
+O Mundi | 2026-12-08T01:01:30+00:00
+https://www.youtube.com/watch?v=le845gAJpV0
+Nesta edição do 20 Minutos, o deputado federal Lindbergh Farias (PT-RJ) analisa os impactos da política fiscal do governo sobre o crescimento do país e debate se as medidas de contenção de gastos podem frear a atividade econômica e provocar uma desaceleração.
+
+A conversa aborda a disputa de rumos na condução da economia, o peso das metas fiscais e dos juros sobre os investimentos públicos e a geração de empregos, além dos desafios para preservar os direitos sociais e impulsionar o desenvolvimento sem ceder às pressões do mercado financeiro.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## A "verdade" sobre Xinjiang: Guhan preso achando que era o Igor
 João Carvalho | 2026-12-08T00:01:27+00:00
@@ -547,10 +831,88 @@ Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
 Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
 Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
 
+## Por que Breno Altman continua no PT mesmo criticando o governo Lula?
+O Mundi | 2026-12-07T21:00:11+00:00
+https://www.youtube.com/watch?v=3loW-vSzzCs
+Neste trecho do programa Os Altmans, Breno Altman responde por que segue filiado ao PT e defende o governo Lula mesmo criticando a condução macroeconômica e defendendo a superação do modelo neoliberal pelo desenvolvimentismo. Segundo ele, não há hoje saída para a classe trabalhadora que não passe pelo partido e pelo êxito do atual governo.  
+
+ Ao rebater setores da esquerda que apostam no desgaste da gestão petista, Breno afirma que "Lula não é Kerensky", alertando que um eventual fracasso do governo não abriria caminho para uma revolução, mas para o retorno duradouro da extrema direita. Ele ressalta ainda que o PT continua sendo o único partido de massas com raízes profundas na classe trabalhadora em todo o país, concluindo que boas ideias só fazem diferença quando ganham alcance junto às massas.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
 ## O que achei da indicação de Trabuco para a Fazenda?
 Elias Jabbour | 2026-12-07T19:48:40+00:00
 https://www.youtube.com/watch?v=uXXi8bxKNPs
 Entrevista completa em https://www.youtube.com/watch?v=ylm6O0SZQgU
+
+## O que Jones Manoel pensa de Lula e do PT?
+O Mundi | 2026-12-07T19:30:59+00:00
+https://www.youtube.com/watch?v=vK0oko-zg4I
+O que Jones Manoel pensa de Lula e do PT? Neste corte, ele apresenta sua visão sobre o presidente e o Partido dos Trabalhadores, contribuindo para o debate sobre os rumos da esquerda brasileira.
+
+Assista à análise e comente: você concorda com essa avaliação?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Por que Jones Manoel defende uma candidatura da esquerda radical à Presidência?
+O Mundi | 2026-12-07T19:23:33+00:00
+https://www.youtube.com/watch?v=qy95k7QqZPY
+Por que Jones Manoel ainda defende uma candidatura de extrema esquerda à Presidência? Neste corte, ele explica sua posição e apresenta os motivos pelos quais considera essa alternativa necessária na política brasileira.
+
+Confira os argumentos e deixe sua opinião nos comentários.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## Trabuco na Fazenda: haverá cortes na SAÚDE e na EDUCAÇÃO? | Luna , Teixeira e Tamir
 Cortes Podcast 3 Irmãos | 2026-12-07T18:00:15+00:00
@@ -641,6 +1003,32 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 Convidado
+
+## Jones Manoel: o que muda na sua vida como deputado federal?
+O Mundi | 2026-12-07T18:00:10+00:00
+https://www.youtube.com/watch?v=icM2Ez5xHH4
+Como será a nova rotina de Jones Manoel como deputado federal? Neste corte, ele fala sobre as mudanças na sua vida e suas expectativas para a atuação na Câmara dos Deputados.
+
+O que você espera desse mandato?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## Vida no Interior vs Capital: Por Que Cidade Pequena É Mais Humana? | João Carvalho
 João Carvalho | 2026-12-07T15:30:17+00:00
