@@ -1,16 +1,57 @@
 # Radar Editorial
-Coleta UTC: 2026-12-08T02:00:06.055061+00:00
+Coleta UTC: 2026-12-08T18:27:14.969515+00:00
 Canais sem erro: 11/11
 
-## A "verdade" sobre Xinjiang: Guhan preso achando que era o Igor
-João Carvalho | 2026-12-08T00:01:27+00:00
-https://www.youtube.com/watch?v=4_oxgv80N3w
-A "verdade" sobre Xinjiang: Guhan preso achando que era o Igor
+## Platão vs. A Poesia: A guerra que Nietzsche tentou explicar
+João Carvalho | 2026-12-08T15:30:30+00:00
+https://www.youtube.com/watch?v=Eq_0G27-_sA
+Olá jovens!
 
-#joaocarvalho #assimdisseojoao #politica #shorts
+Nietzsche, a tragédia grega e a filosofia trágica na política: educação estética, a briga entre Platão e a tragédia, o classicismo alemão, o espírito da época da treta, o pensamento trágico e a ideia de que o diálogo pode ser arrogante (O Óleo de Lorenzo). Debate com Quadrinhos na Sarjeta.
+
+Capítulos:
+0:00 Nietzsche e o classicismo alemão
+1:30 A briga antiga entre filosofia e poesia
+3:00 Educação estética e carnaval
+4:30 Redes sociais, ethos e arquitetura da atenção
+6:00 Pensamento trágico
+7:30 Arrogante e atrevida: O Óleo de Lorenzo
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Pacote tem ataque brutal à Previdência, BPC e Fundeb | Teto de gastos cai de 2,5% para 1,8% |8.12
-João Carvalho | 2026-12-07T23:47:39+00:00
+João Carvalho | 2026-12-08T15:07:17+00:00
 https://www.youtube.com/watch?v=vklZ37cqyko
 Destaques do Manhã Brasil desta terça-feira (8 de dezembro):
 O governo anunciou nesta segunda-feira a segunda parte do ajuste fiscal e, segundo o novo ministro da Fazenda, Luiz Carlos Trabuco, haverá terceira, quarta, quinta…
@@ -54,6 +95,65 @@ Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Rupt
 Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
 
 Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Apoiar o governo não é calar: por que um marxista precisa criticar o Lula pela esquerda
+João Carvalho | 2026-12-08T15:00:54+00:00
+https://www.youtube.com/watch?v=TZiM-XaFOVY
+Apoiar o governo não é calar: por que um marxista precisa criticar o Lula pela esquerda
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## NOVO PACOTE FISCAL: QUEM VAI APOIAR O GOVERNO?
+Humberto Matos | 2026-12-08T15:00:10+00:00
+https://www.youtube.com/watch?v=9zTSDCEYPwk
+Cortes desagradam o mercado e a classe trabalhadora, quem vai apoiar o Governo?
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Analisei 13 Anos de Exames de Água da Sabesp e Achei Isso
+Filipe Boni | 2026-12-08T15:00:08+00:00
+https://www.youtube.com/watch?v=YWGVk2-QIdM
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Em novembro saiu que a Sabesp registrou 137 amostras de água com a bactéria E. coli em 68 cidades de São Paulo. A Sabesp respondeu que as publicações eram informação falsa e que ia à Justiça. Só que o número é dela: a coleta, o laboratório e o cadastro no sistema do Ministério da Saúde são da própria empresa.
+
+Eu baixei 13 anos desses exames, de 2014 a 2026, e coloquei na mesma tabela. De janeiro a setembro, o número de amostras com E. coli na rede ficou entre 12 e 64 em todos os anos até 2025. Em 2026 foram 137, com só 8% a mais de exames.
+
+## Day trade, bets e criptomoedas: quem realmente ganha dinheiro com isso?
+José Kobori | 2026-12-08T12:14:47+00:00
+https://www.youtube.com/watch?v=J00gVdcseiI
+
+
+## A "verdade" sobre Xinjiang: Guhan preso achando que era o Igor
+João Carvalho | 2026-12-08T00:01:27+00:00
+https://www.youtube.com/watch?v=4_oxgv80N3w
+A "verdade" sobre Xinjiang: Guhan preso achando que era o Igor
+
+#joaocarvalho #assimdisseojoao #politica #shorts
 
 ## Deu briga generalizada
 Samuel Borelli | 2026-12-07T21:12:25+00:00
