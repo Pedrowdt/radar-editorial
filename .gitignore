@@ -3,3 +3,10 @@ __pycache__/
 *.bak
 .env
 .env.*
+analises-locais/
+*.radar.json
+*.radar.md
+*.radar.txt
+*.vtt
+.radar-*/
+radar-legendas-*/
