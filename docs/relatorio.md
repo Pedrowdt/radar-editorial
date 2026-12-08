@@ -1,5 +1,5 @@
 # Radar Editorial
-Coleta UTC: 2026-12-08T20:44:49.864742+00:00
+Coleta UTC: 2026-12-08T20:45:09.596095+00:00
 Canais sem erro: 13/13
 
 ## Como Lula pretende fazer seu melhor MANDATO? | Luna Zarattini, Paulo Teixeira e Tamir Felipe
