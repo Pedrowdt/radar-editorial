@@ -1,0 +1,10 @@
+services:
+  - name: radar-editorial-poc
+    type: web
+    runtime: docker
+    plan: free
+    branch: feature/analise-videos
+    autoDeployTrigger: 'off'
+    dockerfilePath: ./render_poc/Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz

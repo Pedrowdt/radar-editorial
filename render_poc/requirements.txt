@@ -1,0 +1,2 @@
+gunicorn==27.0.1
+yt-dlp[default]==2026.12.06

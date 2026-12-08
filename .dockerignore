@@ -1,0 +1,8 @@
+**
+!analyzer/
+!analyzer/*.py
+!render_poc/
+!render_poc/health.py
+!render_poc/probe.py
+!render_poc/start.sh
+!render_poc/requirements.txt
