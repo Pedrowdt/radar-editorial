@@ -1,7 +1,7 @@
 import json, re, html, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime, timezone
-CANAIS = {'Filipe Boni':'filipe_boni','Samuel Borelli':'samuelborelli','João Carvalho':'assimdisseojoao','Ian Neves':'iannevesoficial','Soberana':'soberana_tv','Audioteca Crítica':'audiotecacritica','Tese Onze':'teseonze','Humberto Matos':'humbertomatos','Gustavo Gaiofato':'gustavogaiofato','Laura Sabino':'mylaura_m','José Kobori':'josekoborioficial'}
+CANAIS = {'Filipe Boni':'filipe_boni','Samuel Borelli':'samuelborelli','João Carvalho':'assimdisseojoao','Ian Neves':'iannevesoficial','Soberana':'soberana_tv','Audioteca Crítica':'audiotecacritica','Tese Onze':'teseonze','Humberto Matos':'humbertomatos','Gustavo Gaiofato':'gustavogaiofato','Laura Sabino':'mylaura_m','José Kobori':'josekoborioficial','Cortes Podcast 3 Irmãos':'cortespodcast3irmaosoficial'}
 D=Path('docs'); D.mkdir(exist_ok=True)
 def load(p,default):
  return json.loads(p.read_text()) if p.exists() else default
@@ -24,9 +24,9 @@ for nome,handle in CANAIS.items():
  except Exception as exc: erros.append(f'{nome}: {exc}')
 for name,obj in [('canais',ids),('videos',videos)]: (D/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=2))
 now=datetime.now(timezone.utc).isoformat(); items=sorted(videos.values(),key=lambda x:x['data'],reverse=True)
-report=['# Radar Editorial',f'Coleta UTC: {now}',f'Canais sem erro: {len(CANAIS)-len(erros)}/11',*erros,'']
+report=['# Radar Editorial',f'Coleta UTC: {now}',f'Canais sem erro: {len(CANAIS)-len(erros)}/{len(CANAIS)}',*erros,'']
 for v in items: report.extend([f"## {v['titulo']}",f"{v['canal']} | {v['data']}",v['link'],v['descricao'],''])
 (D/'relatorio.md').write_text('\n'.join(report))
 esc=html.escape
-(D/'index.html').write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Radar Editorial</title><style>body{font:16px system-ui;max-width:800px;margin:auto;padding:20px}article{border-bottom:1px solid #aaa;padding:15px 0}small{color:#666}</style><h1>Radar Editorial</h1><p>'+esc(now)+f' | {len(CANAIS)-len(erros)}/11 canais sem erro</p><p><a href="relatorio.md">Relatório para curadoria</a></p><p>'+esc('; '.join(erros))+'</p>'+''.join('<article><small>'+esc(v['canal']+' | '+v['data'])+'</small><h3><a href="'+esc(v['link'],quote=True)+'">'+esc(v['titulo'])+'</a></h3><details><summary>Descrição</summary><p>'+esc(v['descricao'])+'</p></details></article>' for v in items)+'</html>')
+(D/'index.html').write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Radar Editorial</title><style>body{font:16px system-ui;max-width:800px;margin:auto;padding:20px}article{border-bottom:1px solid #aaa;padding:15px 0}small{color:#666}</style><h1>Radar Editorial</h1><p>'+esc(now)+f' | {len(CANAIS)-len(erros)}/{len(CANAIS)} canais sem erro</p><p><a href="relatorio.md">Relatório para curadoria</a></p><p>'+esc('; '.join(erros))+'</p>'+''.join('<article><small>'+esc(v['canal']+' | '+v['data'])+'</small><h3><a href="'+esc(v['link'],quote=True)+'">'+esc(v['titulo'])+'</a></h3><details><summary>Descrição</summary><p>'+esc(v['descricao'])+'</p></details></article>' for v in items)+'</html>')
 print(f'{len(items)} vídeos; {len(erros)} erros'); print('\n'.join(erros))
