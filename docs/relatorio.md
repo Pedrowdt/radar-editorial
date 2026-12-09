@@ -1,6 +1,337 @@
 # Radar Editorial
-Coleta UTC: 2026-12-08T20:57:44.064855+00:00
+Coleta UTC: 2026-12-09T11:23:07.590731+00:00
 Canais sem erro: 14/14
+
+## Lula poderia ter mudado o Brasil?
+José Kobori | 2026-12-09T11:00:37+00:00
+https://www.youtube.com/watch?v=NLTRS8zhcFY
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Por que o Brasil nunca consegue mudar de verdade? Nesse trecho da entrevista ao canal @FlowPodcast, José Kobori analisa os limites do sistema político, a influência do poder econômico e os obstáculos ao desenvolvimento do país. Uma reflexão sobre participação popular, desigualdade e a necessidade de um projeto nacional de desenvolvimento.
+
+Entrevista completa: https://www.youtube.com/live/HygT4TV8ZnQ?si=rZQZrmB-6RZjfyuG
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Maioridade penal aos 16 anos avança e pacote fiscal mira bancos e big techs | Boletim de Brasília
+O Mundi | 2026-12-09T01:15:07+00:00
+https://www.youtube.com/watch?v=QwQgDqIIm5Q
+Confira os destaques desta terça-feira no Congresso Nacional no boletim diário do Consórcio de Mídias Independentes, direto de Brasília com Fabrício Reinaldi para o Opera Mundi.   Na Câmara, a Comissão Especial aprovou por 22 votos a 7 o parecer do deputado Mendonça Filho (PL-PE) à PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos para todos os crimes, e agora segue para votação no plenário. O plenário também aprovou a urgência do projeto de lei do novo pacote fiscal do governo Lula, relatado por Cláudio Cajado (PP-BA), que prevê arrecadar R$ 18 bilhões em 2027 com contribuição de 5% sobre receitas de grandes plataformas digitais, alta da CSLL dos bancos de 20% para 25% e tributação mínima sobre rendimentos rurais de altas rendas.   
+
+O boletim detalha ainda a PEC de controle de despesas em tramitação no Senado que terá relatoria de Mauro Benevides Filho (União-CE) na Câmara, prevê R$ 11 bilhões em cortes focados em emendas de bancada e reduz o teto de crescimento real dos Poderes sem afetar Bolsa Família, BPC ou Seguro-Desemprego, além do projeto de regulação concorrencial das Big Techs via Cade.   #OperaMundi #ConsórcioDeMídiasIndependentes #Brasília #CongressoNacional #MaioridadePenal #AjusteFiscal #BigTechs #PolíticaBrasileira #shorts 
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Sabesp registrou o triplo de bactéria na água em 2026 e chamou de fake news #Shorts
+Filipe Boni | 2026-12-09T01:00:05+00:00
+https://www.youtube.com/watch?v=tMItVm6j58Q
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=YWGVk2-QIdM
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## JOSÉ KOBORI |Brasil está preparado para a crise da economia mundial? | 20 MINUTOS
+O Mundi | 2026-12-09T00:39:11+00:00
+https://www.youtube.com/watch?v=FHP8Hyl9TpQ
+Nesta edição do 20 Minutos, o economista e professor José Kobori avalia o cenário internacional e analisa se o Brasil possui estrutura e instrumentos para enfrentar os efeitos de uma nova crise na economia mundial.
+
+Durante a entrevista, Kobori examina os focos de instabilidade nos mercados globais, os reflexos das disputas geopolíticas e comerciais sobre os países emergentes e quais estratégias econômicas o governo brasileiro precisa adotar para proteger a indústria, o emprego e a renda da população.
+
+Novidade: Opera Mundi agora está no Prisma News, o app que reúne, em um só lugar, como
+veículos de diferentes linhas cobrem o mesmo fato. Use o cupom MUNDI e ganhe 7 dias de assinatura
+grátis. Acesse: https://www.prismanews.com.br/ · Instagram: @prismanewsoficial
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Ataques violentos contra a esquerda: ande junto, treine, milite em grupo e saiba se defender
+João Carvalho | 2026-12-09T00:01:40+00:00
+https://www.youtube.com/watch?v=cHMY58Er9Sk
+Ataques violentos contra a esquerda: ande junto, treine, milite em grupo e saiba se defender
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Governo e Congresso atropelam ritos para votar já pacote contra Educação, Previdência e BPC |9.12
+João Carvalho | 2026-12-08T23:41:29+00:00
+https://www.youtube.com/watch?v=rdGJYW2f6R0
+Destaques do Manhã Brasil desta quarta-feira (9 de dezembro):
+1. Atropelando as regras democráticas básicas de tramitação de projetos no Congresso, Lula, Alcolumbre e Motta fecharam acordo para que o pacote de ajuste que ataca a Previdência, o BPC e a Educação não seja discutido com a sociedade ou com os parlamentares e vá direto a voto no plenário. Sequer haverá discussão nas comissões da Câmara ou Senado. O projeto de lei e a PEC foram divulgados apenas na tarde desta terça-feira e podem ir a voto em plenário nesta quarta ou quinta. 
+O governo, conforme esperado, já recua do confronto com o “andar de cima”. Apesar de a taxação da renda  dos empresários do agro ter sido apresentada na segunda e constar do PPT oficial, mostrado na coletiva, nesta terça o governo já voltou atrás. Na apresentação, havia até o valor a ser  arrecadado pela cobrança de Imposto de Renda dos barões do agro, R$6 bilhões em 2027 e mais de R$25 bilhões em 4 anos. Mas o relator do projeto, Paulo Pimenta, anunciou que nada será cobrado.
+Outro recuo: o que era R$17 bilhões e economia com corte de 30% das emendas parlamentares já virou R$10 bilhões. Hugo Motta e Acolumbre acertaram com o governo que as emendas individuais e de comissão são intocáveis. Serão cortadas apenas as emendas das bancadas  estaduais.
+Vamos falar sobre o pacote e a economia do país com David Deccache e Elias Jabbour
+2. Comissão Especial  da Câmara dos Deputados aprovou nesta terça a redução da maioridade penal para 16 anos. Adolescentes que cometerem qualquer crime poderão ser presos se a decisão for confirmada no plenário nesta  quarta e em sequência no Senado.
+3. A praga dos data centers se espalha pelo país e para saber dela vamos receber os professores João Paulo Centelhas e Pedro Jorge de Freitas
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Por que Jones Manoel mudou a forma de criticar Lula e o PT?
+O Mundi | 2026-12-08T23:00:04+00:00
+https://www.youtube.com/watch?v=2SSJeYq6w_8
+Neste trecho do 20 Minutos, Jones Manoel avalia se seu discurso sobre o PT e o presidente Lula mudou após a campanha eleitoral. Ele explica que o conteúdo teórico de suas críticas permanece o mesmo, mas que a experiência nas pequenas cidades e na zona rural de Pernambuco mostrou a necessidade de ter mais cuidado com a forma, carregando menos nos adjetivos para dialogar com os trabalhadores.   Ao relatar sua passagem pela Zona da Mata pernambucana — região marcada pela monocultura da cana-de-açúcar, por engenhos endividados que descumprem a função social da terra e pela violência no campo —, Jones destaca uma contradição reveladora. Segundo ele, os próprios agricultores cobram mais enfrentamento e consideram os governos petistas moderados demais na reforma agrária, mas reagem em defesa de Lula quando a crítica deixa o campo da luta política e passa a atacar diretamente o presidente. 
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Como as rebeliões dos escravizados mudaram o DESTINO do Brasil?| Breno Altman
+Cortes Podcast 3 Irmãos | 2026-12-08T22:00:28+00:00
+https://www.youtube.com/watch?v=aucEm0ZTS4k
+Episódio Completo:https://www.youtube.com/live/d6vQe18J0nk
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Tentou expl0dir carro numa estrutura do governo (VÍDEO)
+Samuel Borelli | 2026-12-08T21:22:29+00:00
+https://www.youtube.com/watch?v=ceAowQq99pE
+
+
+## Essa vai ser a minha PRIMEIRA PEC
+Elias Jabbour | 2026-12-08T21:08:56+00:00
+https://www.youtube.com/watch?v=cYQMDUhMdfg
+Entrevista completa em https://www.youtube.com/watch?v=ylm6O0SZQgU
+
+## "As bets são tigrinhos de papel": por que a China proíbe
+João Carvalho | 2026-12-08T21:01:32+00:00
+https://www.youtube.com/watch?v=Q_X6dI-HBG8
+"As bets são tigrinhos de papel": por que a China proíbe
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Um Trabuco na Fazenda?
+José Kobori | 2026-12-08T21:00:14+00:00
+https://www.youtube.com/watch?v=ccxWAKNE43w
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Por que a indicação de Trabuco preocupa? Nesse corte do JK Cast #281, José Kobori analisa a escolha de Lula para o Ministério da Fazenda, a influência do mercado financeiro sobre a política econômica e os riscos de um ajuste fiscal que pode penalizar os mais pobres e levar o país à recessão.
+
+Episódio completo: https://youtu.be/DedGHmXerJ8
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## A DIETA DE BOLSONARO E OUTROS POLÍTICOS | Matando Matheus a Grito
+Gustavo Gaiofato | 2026-12-08T21:00:11+00:00
+https://www.youtube.com/watch?v=TmRevUgLcNg
+Vídeo original: https://www.youtube.com/watch?v=bOQW1uLnmAI
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Analisamos a dieta de Bolsonaro e outros políticos para entender o que há por trás das escolhas alimentares dessas figuras.
+
+Neste vídeo, discuto o padrão alimentar de Jair Bolsonaro, focando em imagens e comentários sobre o seu consumo diário. A análise explora como o pão com leite condensado e café se tornou um símbolo recorrente, além de observar outros hábitos alimentares que compõem a rotina de figuras públicas no cenário político brasileiro. O objetivo é refletir sobre como essas escolhas de dieta são performadas e exibidas para o público.
+
+Ao observar a rotina alimentar desses líderes, conseguimos notar como a política de imagem se funde com elementos do cotidiano. A exibição de refeições simples, como o pão com leite condensado, serve como uma estratégia de conexão direta com o eleitorado, reforçando uma identidade baseada na simplicidade.
+
+O que você acha da importância da dieta de políticos na construção de sua imagem pública? Deixe seu comentário e inscreva-se para acompanhar novas análises sobre o cenário brasileiro.
+
+## Fiz a Crítica de Vingadores: Doutor Destino e o Vilão É o Outro #Shorts
+Filipe Boni | 2026-12-08T21:00:07+00:00
+https://www.youtube.com/watch?v=VyjmfGS5LM4
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=G83FeTgbNME
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
 
 ## Como Lula pretende fazer seu melhor MANDATO? | Luna Zarattini, Paulo Teixeira e Tamir Felipe
 Cortes Podcast 3 Irmãos | 2026-12-08T20:38:21+00:00
