@@ -1,6 +1,386 @@
 # Radar Editorial
-Coleta UTC: 2026-12-13T04:27:18.454670+00:00
+Coleta UTC: 2026-12-13T21:37:05.405524+00:00
 Canais sem erro: 14/14
+
+## Distimia, ciclotimia e TEA: "o seu humor normal é aqui"
+João Carvalho | 2026-12-13T21:01:27+00:00
+https://www.youtube.com/watch?v=LMrFfYn4-DI
+Distimia, ciclotimia e TEA: "o seu humor normal é aqui"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## O mercado de inteligência artificial virou uma pirâmide trilionária?
+José Kobori | 2026-12-13T21:00:06+00:00
+https://www.youtube.com/watch?v=mh5UtXePUIQ
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+A inteligência artificial está sustentada por dinheiro que não existe? Nesse trecho da entrevista ao canal @omundi, José Kobori o ciclo de investimentos entre as gigantes da tecnologia, a fragilidade desse modelo e os riscos de uma eventual explosão da bolha da IA para a economia mundial.
+
+Entrevista completa: https://www.youtube.com/live/FHP8Hyl9TpQ
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Como os IMIGRANTES que vieram ao Brasil conseguiram prosperar? | Jonas Kaz
+Cortes Podcast 3 Irmãos | 2026-12-13T18:00:34+00:00
+https://www.youtube.com/watch?v=oTHgw1MTQ4k
+Episódio Completo:https://youtube.com/live/UVHihOC7aqY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## A inflação por si só é ruim?
+José Kobori | 2026-12-13T17:00:05+00:00
+https://www.youtube.com/watch?v=Vwv0KpTJJLs
+A inflação por si só é ruim?
+
+#inflação #taxadejuros #selic #economía
+
+## VICTOR CAIRO | Embaixador de Cuba denuncia cerco contra a ilha | 20 MINUTOS
+O Mundi | 2026-12-13T15:15:24+00:00
+https://www.youtube.com/watch?v=DUeJcsQXDtM
+Nesta entrevista ao vivo no Opera Mundi, o embaixador de Cuba no Brasil denuncia o agravamento do cerco econômico, comercial e financeiro imposto pelos Estados Unidos contra a ilha e analisa os impactos diretos dessa ofensiva sobre a vida da população cubana.
+
+A conversa aborda o estrangulamento provocado pelas sanções unilaterais — que dificultam o acesso a combustíveis, alimentos, insumos médicos e financiamento internacional — e discute a resistência do povo cubano, as relações com o Brasil e os caminhos da solidariedade internacional em defesa da soberania de Cuba.
+
+#OperaMundi #20Minutos #Cuba #BloqueioACuba #Soberania #AméricaLatina #Geopolítica #PolíticaInternacional
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## "Depende": a ONU que matou líder revolucionário na África e a pergunta que não diz nada
+João Carvalho | 2026-12-13T15:01:41+00:00
+https://www.youtube.com/watch?v=zR2J3_0DBv4
+"Depende": a ONU que matou líder revolucionário na África e a pergunta que não diz nada
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Documentário: Benjamin Netanyahu, a Biografia de um M*rda
+Filipe Boni | 2026-12-13T15:00:31+00:00
+https://www.youtube.com/watch?v=PiAFL503Vds
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+## Qual é a maior MENTIRA da indústria farmacêutica? | Jonas Kaz
+Cortes Podcast 3 Irmãos | 2026-12-13T14:00:01+00:00
+https://www.youtube.com/watch?v=qIG7OpnPUyk
+Episódio Completo:https://youtube.com/live/UVHihOC7aqY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Haveria capitalismo sem ESCRAVIDÃO? Liberal se rendeu
+Elias Jabbour | 2026-12-13T13:00:17+00:00
+https://www.youtube.com/watch?v=KKpjJYawdE4
+Um dos blocos no debate com 20 liberais no Spectrum.
+
+Vídeo completo: https://www.youtube.com/watch?v=A4swgb-TcrI&t=3907s
+
+## Por que o empresário precisa que o Estado invista na economia?
+José Kobori | 2026-12-13T12:00:19+00:00
+https://www.youtube.com/watch?v=FdoKhL2u73A
+Por que o empresário precisa que o Estado invista na economia?
+
+#estado #economia #ajustefiscal
+
+## Se tivesse um plebiscito em Cuba, o governo continuaria
+Cortes Podcast 3 Irmãos | 2026-12-13T11:00:32+00:00
+https://www.youtube.com/watch?v=maWhVdNDipw
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
 
 ## Deng nunca destruiu Mao como Khrushchev destruiu Stalin
 João Carvalho | 2026-12-13T00:01:42+00:00
@@ -432,7 +812,7 @@ Editora Boitempo – Cupom GAIOFATO20
 NeoAvant (iluminação e automação residencial)
 Link com 12% off: https://neoavant.com.br/gustavogaiofato
 
-## O Que Ensinar aos Alunos de Economia
+## Estude economia política: o mundo não funciona como dizem os manuais
 José Kobori | 2026-12-12T11:00:05+00:00
 https://www.youtube.com/watch?v=AMcFuIpHkC8
 🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
@@ -1228,42 +1608,6 @@ O que Jones Manoel faria se fosse presidente do Brasil? Neste corte, ele apresen
 Confira a conversa e comente: com quais propostas você concorda ou discorda?
 
 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS  https://youtube.com/live/D1E_0IahSOA
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## VICTOR CAIRO | Embaixador de Cuba denuncia cerco contra a ilha | 20 MINUTOS
-O Mundi | 2026-12-11T13:32:21+00:00
-https://www.youtube.com/watch?v=DUeJcsQXDtM
-Nesta entrevista ao vivo no Opera Mundi, o embaixador de Cuba no Brasil denuncia o agravamento do cerco econômico, comercial e financeiro imposto pelos Estados Unidos contra a ilha e analisa os impactos diretos dessa ofensiva sobre a vida da população cubana.
-
-A conversa aborda o estrangulamento provocado pelas sanções unilaterais — que dificultam o acesso a combustíveis, alimentos, insumos médicos e financiamento internacional — e discute a resistência do povo cubano, as relações com o Brasil e os caminhos da solidariedade internacional em defesa da soberania de Cuba.
-
-#OperaMundi #20Minutos #Cuba #BloqueioACuba #Soberania #AméricaLatina #Geopolítica #PolíticaInternacional
 
 💛 APOIE O JORNALISMO INDEPENDENTE
 Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
