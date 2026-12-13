@@ -1,13 +1,460 @@
 # Radar Editorial
-Coleta UTC: 2026-12-12T09:35:36.663323+00:00
+Coleta UTC: 2026-12-13T04:27:18.454670+00:00
 Canais sem erro: 14/14
 
-## Novo governo Lula girou ao centro? | OS ALTMANS
+## Deng nunca destruiu Mao como Khrushchev destruiu Stalin
+João Carvalho | 2026-12-13T00:01:42+00:00
+https://www.youtube.com/watch?v=oik06SKW6SI
+Deng nunca destruiu Mao como Khrushchev destruiu Stalin
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## "Ela é incoerente" e "não é bolsonarista"
+Samuel Borelli | 2026-12-12T22:11:22+00:00
+https://www.youtube.com/watch?v=94cOL_uquRQ
+
+
+## Qual é a importância da AVIBRAS para o Brasil? | Rodolfo Laterza e Lucas Mendes
+Cortes Podcast 3 Irmãos | 2026-12-12T22:00:39+00:00
+https://www.youtube.com/watch?v=GGmQMhnZ10I
+Episódio Completo:https://youtube.com/live/bKTih1RKWIo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga:  https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) -  https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+____________________________________________________
+   
+NERES
+A maquininha que não belisca o saco 😅   
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider!
+Instagram: @insiderstore
+
+  
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+  INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses!  https://3irmaos.in/institutooliver
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD)  https://3irmaos.in/institutooliver
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉    https://3irmaos.in/soldiers
+________________________________________________________  
+ 
+✴️ Futuristic Games & Magazine - Loja especializada em Games e Brinquedos!
+Conheça as novidades e faça sua encomenda, com envio para todo o Brasil, no https://3irmaos.in/insta-futuristic
+__________________
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+## Rodolfo Laterza alerta contra exclusividade da PF e "guardas pretorianas" municipais
+O Mundi | 2026-12-12T22:00:06+00:00
+https://www.youtube.com/watch?v=62Y_63-JD0Y
+Neste trecho do 20 Minutos, o delegado e pesquisador Rodolfo Laterza aponta falhas graves em propostas de centralização da segurança pública no Brasil. Ele critica a ideia de dar à União competência exclusiva para ditar o Plano Nacional de Segurança Pública de cima para baixo, ignorando as realidades regionais, e alerta contra a tentativa de conferir apenas à Polícia Federal a atribuição de investigar organizações criminosas, o que transferiria milhares de inquéritos ligados ao PCC em São Paulo para uma estrutura federal sem capacidade para absorvê-los.   
+
+Laterza também condena a criação indiscriminada de polícias municipais sem critérios financeiros e institucionais. Lembrando que mais de 70% dos municípios brasileiros dependem de repasses da União e dos estados, ele adverte que prefeituras sem orçamento adequado acabariam transformando essas corporações em verdadeiras "guardas pretorianas" locais e gerando sobreposição com as Polícias Militares.  
+
+ #OperaMundi #20Minutos #RodolfoLaterza #SegurançaPública #PolíciaFederal #PolíciaCivil #CrimeOrganizado #Shorts
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Os comunistas podem fazer a diferença no Congresso?
+Elias Jabbour | 2026-12-12T21:28:30+00:00
+https://www.youtube.com/watch?v=vMzF0y0ujwk
+Entrevista completa em 
+
+https://www.youtube.com/watch?v=0ooV7KDeNyk
+
+## Da porta pra fora é martelo, da porta pra dentro é conversa: como criticar sem escalar a treta
+João Carvalho | 2026-12-12T21:00:33+00:00
+https://www.youtube.com/watch?v=ESOkLwHP9vE
+Da porta pra fora é martelo, da porta pra dentro é conversa: como criticar sem escalar a treta
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Polícia sem ordem judicial e a Constituição que manda usar prédio vazio #Shorts
+Filipe Boni | 2026-12-12T21:00:30+00:00
+https://www.youtube.com/watch?v=GoElmamaVO4
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=Hui6a7CyMRY
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Qual é o verdadeiro motivo da CRISE na Europa? | Rodolfo Laterza e Lucas Mendes
+Cortes Podcast 3 Irmãos | 2026-12-12T18:00:15+00:00
+https://www.youtube.com/watch?v=8L9PTBANh-c
+Episódio Completo:https://youtube.com/live/bKTih1RKWIo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga:  https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) -  https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+____________________________________________________
+   
+NERES
+A maquininha que não belisca o saco 😅   
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider!
+Instagram: @insiderstore
+
+  
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+  INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses!  https://3irmaos.in/institutooliver
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD)  https://3irmaos.in/institutooliver
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉    https://3irmaos.in/soldiers
+________________________________________________________  
+ 
+✴️ Futuristic Games & Magazine - Loja especializada em Games e Brinquedos!
+Conheça as novidades e faça sua encomenda, com envio para todo o Brasil, no https://3irmaos.in/insta-futuristic
+__________________
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+## Fábio Félix: "O Estado ajuda as facções a recrutar gente nos presídios"
+O Mundi | 2026-12-12T17:00:35+00:00
+https://www.youtube.com/watch?v=1CUT9arclBk
+Neste trecho do 20 Minutos, o deputado distrital Fábio Félix (PSOL-DF) critica o que classifica como "negacionismo" na segurança pública brasileira e aponta que o país encarcera mais de 800 mil pessoas sem nenhum projeto real de ressocialização, o que resulta em altíssimas taxas de reincidência. Segundo ele, ao submeter os detentos a violações de direitos em um sistema falido, o próprio Estado facilita o recrutamento pelas facções criminosas e promove uma "punição emburrecida" que alimenta ainda mais a criminalidade.   Fábio reconhece o medo legítimo da população diante dos assaltos e da insegurança nas grandes capitais como São Paulo e Rio de Janeiro, mas compara o apelo pela redução da maioridade penal e pelo encarceramento em massa à busca por "cloroquina": um falso remédio que não resolve os problemas estruturais da segurança pública.   
+
+#OperaMundi #20Minutos #FábioFélix #SegurançaPública #SistemaPrisional #MaioridadePenal #PolíticaBrasileira #Shorts💛
+
+ APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Qual o legado de Mao Tsé-Tung?
+Elias Jabbour | 2026-12-12T16:19:36+00:00
+https://www.youtube.com/watch?v=b6rHIMUVFbM
+Neste episódio do Acervo Elias Jabbour, recuperamos uma análise originalmente publicada no canal da TV Grabois, em 09/2021.
+
+Qual o legado de Mao Tsé-Tung para a história da China e do mundo?
+
+
+Vídeo original: https://www.youtube.com/watch?v=7wXAGim7JpE
+Canal da TV Grabois: https://www.youtube.com/@TVGrabois
+
+## Existe LIBERDADE religiosa na China? | Emilio garcia
+Cortes Podcast 3 Irmãos | 2026-12-12T15:52:19+00:00
+https://www.youtube.com/watch?v=AVVUpIbCNkE
+Episódio Completo:https://youtube.com/live/bKTih1RKWIo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga:  https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) -  https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+____________________________________________________
+   
+NERES
+A maquininha que não belisca o saco 😅   
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider!
+Instagram: @insiderstore
+
+  
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+  INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses!  https://3irmaos.in/institutooliver
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD)  https://3irmaos.in/institutooliver
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉    https://3irmaos.in/soldiers
+________________________________________________________  
+ 
+✴️ Futuristic Games & Magazine - Loja especializada em Games e Brinquedos!
+Conheça as novidades e faça sua encomenda, com envio para todo o Brasil, no https://3irmaos.in/insta-futuristic
+__________________
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+## Dá para vencer o neoliberalismo do governo Lula? 'Na rua dá, sem fazer nada não dá'
+João Carvalho | 2026-12-12T15:01:54+00:00
+https://www.youtube.com/watch?v=tsG6rrOtHkM
+Dá para vencer o neoliberalismo do governo Lula? 'Na rua dá, sem fazer nada não dá'
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Graças ao Fiuk, Quase Virei Namoradinha Por R$800
+Filipe Boni | 2026-12-12T15:00:24+00:00
+https://www.youtube.com/watch?v=4GIPgCliDg4
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Em dezembro de 2026 o Fiuk estreou na Privacy, a R$ 200 por mês, e o Brasil inteiro discutiu o banho de calça jeans. Eu fiquei com outra pergunta: nesse mercado, quando alguém paga e manda mensagem pra uma modelo, quem responde? O vídeo não é sobre o perfil do Fiuk. Ninguém disse como funciona o dele.
+
+Eu achei uma vaga aberta numa agência de São Paulo: R$ 800 fixos por mês, 44 horas por semana, pra conversar com assinante "em nome de criadoras", mais comissão sobre o que vender. Homem pode se candidatar. Abri o balanço oficial do OnlyFans, registrado no governo britânico: no ano encerrado em novembro de 2025, os fãs pagaram US$ 7,8 bilhões, a empresa tinha 47 funcionários, e 73% da receita veio de compras fora da assinatura, como foto avulsa, mensagem paga e gorjeta.
+
+## COMO STARTUP ESTÁ CONSTRUINDO O PRÓPRIO PAÍS
+Gustavo Gaiofato | 2026-12-12T14:00:02+00:00
+https://www.youtube.com/watch?v=rRGGTGr0uSw
+Gostou do vídeo? Deixe o like, compartilhe e comente.
+
+Quer apoiar meu trabalho e acessar mais conteúdo?
+Assine a área de membros a partir de 7,99 por mês!
+_______________________________________________________________
+Acesse meu site e confira artigos, aulas, cursos e muito mais
+www.gustavogaiofato.com.br
+______________________________________________________________
+Acesse o Discord para enviar sugestão de react: https://discord.gg/xh5GqzdkW
+
+Conecte sua conta do YouTube ao Discord e acesse a área EXCLUSIVA para membros apoiadores: https://discord.gg/bNGRFq4C6 
+
+Acesse o Discord do Clube de Leitura e participe de todas as atividades: https://discord.gg/DBsHjKURq 
+_______________________________________________________________
+Compre com as marcas parceiras do canal e garanta descontos exclusivos
+
+Editora Boitempo – Cupom GAIOFATO20
+
+NeoAvant (iluminação e automação residencial)
+Link com 12% off: https://neoavant.com.br/gustavogaiofato
+
+## O Que Ensinar aos Alunos de Economia
+José Kobori | 2026-12-12T11:00:05+00:00
+https://www.youtube.com/watch?v=AMcFuIpHkC8
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+O que ensinar aos alunos de economia? Nesse corte do JK Cast #281, José Kobori explica por que é fundamental ir além dos manuais econômicos e estudar economia política, geopolítica e as relações de poder que determinam o desenvolvimento das nações.
+
+Episódio completo: https://youtu.be/DedGHmXerJ8
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Novo governo Lula vai girar ao centro? | OS ALTMANS
 O Mundi | 2026-12-12T00:40:35+00:00
 https://www.youtube.com/watch?v=Wk2ZQXknDRg
 Nesta edição do programa Os Altmans, no Opera Mundi, a análise política examina os rumos do novo governo Lula e debate se a ampliação das alianças partidárias representa um giro ao centro na condução do país.
 
-A partir da formação de uma "frente amplíssima" que reúne desde legendas da esquerda, como PT, PCdoB, PDT, Rede e PV, até siglas de centro e centro-direita, como PSB, MDB, PSD e Solidariedade, o debate avalia os limites da governabilidade no Congresso Nacional, as concessões na disputa pela agenda econômica e social e os desafios para atender às demandas da classe trabalhadora diante da atual correlação de forças em Brasília.
+A partir da formação de uma "frente amplíssima" que reúne desde legendas de esquerda e centro-esquerda, como PT, PCdoB, PDT, PSB, Rede e PV, até siglas de centro direita, como PP, União Brasil, Republicanos, MDB, PSD e Solidariedade, o debate avalia os limites da governabilidade no Congresso Nacional, as concessões na disputa pela agenda econômica e social e os desafios para atender às demandas da classe trabalhadora diante da atual correlação de forças em Brasília.
 
 💛 APOIE O JORNALISMO INDEPENDENTE
 Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
