@@ -1,6 +1,202 @@
 # Radar Editorial
-Coleta UTC: 2026-12-13T21:37:05.405524+00:00
+Coleta UTC: 2026-12-14T14:05:23.563506+00:00
 Canais sem erro: 14/14
+
+## LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
+Gustavo Gaiofato | 2026-12-14T12:43:37+00:00
+https://www.youtube.com/watch?v=2tTTFM15CS0
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://amzn.to/4ANf74w
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato 
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+## O Brasil vai conseguir crescer com o novo ajuste fiscal?
+Elias Jabbour | 2026-12-14T12:00:31+00:00
+https://www.youtube.com/watch?v=C3nXvblSlBo
+Entrevista completa em 
+
+https://www.youtube.com/watch?v=zuWWMyisqqo
+
+## O capitalismo financeiro sempre tentou dominar a indústria?
+José Kobori | 2026-12-14T11:16:39+00:00
+https://www.youtube.com/watch?v=JAduG_-iJEg
+O capitalismo financeiro sempre tentou dominar a indústria?
+
+A disputa entre o capitalismo financeiro e o capitalismo industrial não é recente. David Ricardo já alertava para o risco de uma classe rentista explorar a indústria e dificultar o crescimento econômico. Uma discussão que continua atual.
+
+## Natal Sem Fome 2026 @PapodePreta @bebel_ecologia @TecnologiaeClasse
+Soberana | 2026-12-14T10:09:27+00:00
+https://www.youtube.com/watch?v=2Oe3legsr1o
+🎄 LIVE DE ARRECADAÇÃO NATAL SEM FOME E SEM MISÉRIA
+
+✊ Contribua com o Natal Sem Fome do MLB através do pix: natalsemfomemlb@gmail.com
+Se o Estado não garante o básico, nós garantimos coletivamente!
+
+## AJUSTE FISCAL SERÁ COLOCADO NA CONSTITUIÇÃO, COMO PODEREMOS INVESTIR?
+Humberto Matos | 2026-12-14T01:28:17+00:00
+https://www.youtube.com/watch?v=MzviMhrd2Kw
+Governo opta pelo modelo que impede o Brasil de sair de uma recessão. Qual é o risco?
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Dividir o pão para tomar os moinhos: a lógica das alianças com classes vacilantes
+João Carvalho | 2026-12-14T00:01:31+00:00
+https://www.youtube.com/watch?v=1AeNEMsW-yo
+Dividir o pão para tomar os moinhos: a lógica das alianças com classes vacilantes
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Camilo, Galípolo, Gonet: por que os nomeados por Lula atacam tanto o povo brasileiro? |14.12
+João Carvalho | 2026-12-13T22:29:31+00:00
+https://www.youtube.com/watch?v=NqTYbFNiLno
+Destaques da edição desta segunda-feira (14 de dezembro) no Manhã Brasi:
+1. Depois da aprovação do pacote contra do arrocho e da austeridade, da manutenção da taxa Selic em 13,75% e das iniciativas contra o fim da escala 6x1, há uma pergunta crucial sobre a situação do país e do governo Lula: afinal de contas,  por que os nomeados por Lula atacam tanto o povo brasileiro?
+Os três exemplos que são o título desta edição do Manhã são exemplares:
+Camilo Santana é ex-ministro da Educação, líder do PT no Senado e futuro ministro da Casa Civil. O que ele fez: inseriu dois jabutis na PEC do ajuste fiscal. No primeiro, atacou o fim da escala 6x1; no segundo, reintroduziu o financiamento das empresas nas campanhas eleitorais, transformando as eleições num pasto para a burguesia. Fez mais: apresentou um projeto para a redução da maioridade penal para 16 anos de idade. 
+Paulo Gonet foi nomeado e reconduzido por Lula para a Procuradoria Geral da República. Mesmo advertido que Gonet é historicamente um homem de direita, ligado à arquireacionária Opus Dei, contra as políticas de cotas e radical lavajatista, Lula nomeou-o. Tem acumulado uma série de pareceres contra os trabalhadores e, na ultima sexta, solicitou ao STF que adie a entrada em vigor da redução da escala 6x1, para atender a burguesia
+Gabriel Galípolo é presidente do Banco Central nomeado por Lula, assim como os demais 6 diretores da instituição. Em dezembro de 2024, disse que o seu nomeado seria o melhor presidente da história do BC. Pois “o melhor presidente” está sufocando o Brasil com taxas de juros escorchantes há quase 2 anos. Pegou a taxa Selic a 12,15% ao ano em dezembro de 2024, elevou a 13,15%, depois foi escalando até inacreditáveis 14,90% e agora estamos a 13,75%, esmagando a economia brasileira
+Convidados do Manhã: o economista Pedro Paulo Z. Bastos e Gilberto Maringoni
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## O SUCESSO está ao alcance de qualquer um? | Jonas Kaz
+Cortes Podcast 3 Irmãos | 2026-12-13T22:00:20+00:00
+https://www.youtube.com/watch?v=DQbR-7c_QH0
+Episódio Completo:https://youtube.com/live/UVHihOC7aqY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Netanyahu financiou o Hamas pra impedir a Palestina e colheu o 7 de outubro #Shorts
+Filipe Boni | 2026-12-13T22:00:03+00:00
+https://www.youtube.com/watch?v=sdAnJcD5JRY
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=PiAFL503Vds
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
 
 ## Distimia, ciclotimia e TEA: "o seu humor normal é aqui"
 João Carvalho | 2026-12-13T21:01:27+00:00
@@ -2300,14 +2496,6 @@ Site 👉 https://operamundi.uol.com.br
 
 🌎 O QUE É OPERA MUNDI
 Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## Natal Sem Fome 2026 @PapodePreta @bebel_ecologia @TecnologiaeClasse
-Soberana | 2026-12-10T18:20:52+00:00
-https://www.youtube.com/watch?v=2Oe3legsr1o
-🎄 LIVE DE ARRECADAÇÃO NATAL SEM FOME E SEM MISÉRIA
-
-✊ Contribua com o Natal Sem Fome do MLB através do pix: natalsemfomemlb@gmail.com
-Se o Estado não garante o básico, nós garantimos coletivamente!
 
 ## Sabe como foi o ESTADO NOVO de Getúlio Vargas de verdade? | Breno Altman
 Cortes Podcast 3 Irmãos | 2026-12-10T18:00:34+00:00
