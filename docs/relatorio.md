@@ -1,6 +1,744 @@
 # Radar Editorial
-Coleta UTC: 2026-12-14T14:05:23.563506+00:00
+Coleta UTC: 2026-12-15T13:56:49.772735+00:00
 Canais sem erro: 14/14
+
+## BPC: combate à fraude ou corte de benefícios?
+José Kobori | 2026-12-15T12:04:44+00:00
+https://www.youtube.com/watch?v=jMwHXkxMBj0
+Estão combatendo fraudes no BPC ou cortando o benefício dos mais pobres?
+Fraudes no BPC precisam ser combatidas, mas sem auditoria, como definir o tamanho do problema? O risco é cortar benefícios de quem realmente precisa.
+
+## HELDER MALDONADO E MARCO BEZZI | A incrível história dos Galãs Feios | 20 MINUTOS
+O Mundi | 2026-12-15T01:03:27+00:00
+https://www.youtube.com/watch?v=wu7wXg9XiIg
+Nesta edição ao vivo no Opera Mundi, Marco Bezzi e Helder Maldonado contam a trajetória dos Galãs Feios e analisam como o humor e a sátira política se tornaram ferramentas fundamentais de enfrentamento ao neofascismo, à desinformação e à extrema direita nas redes sociais.
+
+Na conversa, os criadores relembram os bastidores da construção do canal, os desafios da comunicação independente diante dos algoritmos das plataformas e o papel da crítica ácida na disputa de narrativas no Brasil contemporâneo.
+
+#OperaMundi #20Minutos #GalãsFeios #MarcoBezzi #HelderMaldonado #HumorPolítico #Comunicação #PolíticaBrasileira
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## 87% criticam ajuste nas redes | Aparecem mais rolos de Moraes e Jaques Wagner com Vorcaro |15.12
+João Carvalho | 2026-12-15T00:32:06+00:00
+https://www.youtube.com/watch?v=tyq3lU9tC_8
+Destaques da edição desta terça-feira (15 de dezembro) no Manhã Brasil:
+
+1.Entenda a razão de o campo progressista estar numa cruzada de vida e morte contra a esquerda radical, que em tudo lembra o tempo do macartismo nos Estados Unidos: o pacote fiscal do governo Lula deu xabu nas redes ou deu ruim, como se fala hoje em dia.
+Pesquisa da empresa de pesquisas Palver divulgada nesta segunda indica: entre as mensagens nas redes que tomaram posição sobre o pacote de ajuste, nada menos que 87% criticaram o governo, enquanto 13% defenderam as medidas. Lula foi citado em 45% das mensagens, com mais de 80% das menções apresentando teor negativo.
+Como a esquerda radical é a grande crítica do pacote neoliberal de estreia de Lula 4, o resultado faz com que seja ela o alvo dos ataques do lulismo, do progressismo. 
+É isto que explica o principal confronto político do país neste momento. 
+2. Morreu nesta segunda aos 94 anos o cacique Raoni líder do povo Kayapó e reconhecido mundialmente pela luta por direitos indígenas. Ao lado de Sting, Raoni rodou o mundo no final dos anos 80, em defesa da Amazônia e dos povos indígenas e se tornou admirado nos quatro cantos do planeta. 
+3. Novos rolos entre Alexandre de Moraes e Jaques Wagner com Daniel Vorcaro apareceram nesta segunda
+4. Por fim, aguarda-se para esta terça a conclusão no STF da votação sobre o adiamento da entrada em vigor da escala 5x2. Até o começo da noite,o placar pela manutenção da quarta-feira como data de início era 3 a 0.
+Convidados desta terça: o comunicador político Thiago Penedo, o líder da LAI, Liga Antiimperialista Internacional Wender Francisco de Assis e Vini Days, presidente da SAMECA, Saúde Mental Camarada
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Embaixadas dos EUA e da Austrália: o perigo é depois da eleição
+João Carvalho | 2026-12-15T00:01:22+00:00
+https://www.youtube.com/watch?v=5KPrA3vjFvg
+Embaixadas dos EUA e da Austrália: o perigo é depois da eleição
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## O discurso de Lula no G20
+O Mundi | 2026-12-14T22:01:07+00:00
+https://www.youtube.com/watch?v=xTiXXs5aaM0
+"Transações comerciais devem pautar-se por benefícios mútuos, não disputas geopolíticas", disse  Lula durante sua participação no G20. Esta é a nova cúpula que o presidente brasileiro participa e destacou que o unilateralismo não é a solução para as crises econômicas, defendendo cooperação global como o único caminho para combater a desigualdade. 
+
+Concorda com essa visão? Comente abaixo! 👇
+
+📸 Viory
+
+ #G20 #Lula #Economia #Geopolítica #shorts
+
+## O que Lula está negociando para as indicações ao STF? | Alessandra Orofino
+Cortes Podcast 3 Irmãos | 2026-12-14T22:00:04+00:00
+https://www.youtube.com/watch?v=qqA4E5NvCE0
+Episódio Completo:https://youtube.com/live/btNnrFC7JHY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Live de React: O Boêmio voltou finalmente... porque razão quis voltar? (Dica: BOLETOS)
+João Carvalho | 2026-12-14T21:25:06+00:00
+https://www.youtube.com/watch?v=o2TiSbgpbCI
+Tem react, tem pergunta, talvez tenha ate respostas
+
+► DONA INSIDER !!!!!  DESCONTO PROGRESSIVO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► Assine o plano anual da Filmicca por apenas 99 reais - https://assista.filmicca.com.br
+
+► ASSINE O NOSSO APOIA-SE E MANTENHA O CANAL VIVO
+https://apoia.se/assimdisseojoao
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho
+
+------------------------------------------------------------------
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História #JoãoResponde #CortesdoJoão
+
+## 'É culpa do Flávio?' A lógica bolsonarista de que a culpa é sempre do Lula (e o zap contra a mate...
+João Carvalho | 2026-12-14T21:02:39+00:00
+https://www.youtube.com/watch?v=qmZTK49YBCU
+'É culpa do Flávio?' A lógica bolsonarista de que a culpa é sempre do Lula (e o zap contra a materialidade)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## 97% dos traders perdem dinheiro: por que o day trade continua atraindo tanta gente?
+José Kobori | 2026-12-14T21:00:35+00:00
+https://www.youtube.com/watch?v=8-dSL13TR3o
+🔻 Inscrições abertas | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Garanta a sua vaga: https://josekobori.com.br/youtube-rev
+
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+97% dos traders perdem dinheiro: por que o day trade continua atraindo tanta gente? Nesse corte do JK Cast #281, José Kobori explica por que a promessa de ganhos rápidos seduz pessoas em busca de uma saída para as dificuldades financeiras e alerta para os riscos dessa atividade.
+
+Episódio completo: https://youtu.be/DedGHmXerJ8
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## MONARK QUESTIONA DEPUTADO DE DIREITA SOBRE A CHINA
+Gustavo Gaiofato | 2026-12-14T21:00:01+00:00
+https://www.youtube.com/watch?v=wK5Iy54_gOg
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+## A PRIVATIZAÇÃO DA SABESP É UMA MERD4
+Ian Neves | 2026-12-14T20:49:26+00:00
+https://www.youtube.com/watch?v=ExWPIpf2uaY
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+🎄Doe para o Natal Sem Fome do MLB 🎄
+Pix: natalsemfomemlb@gmail.com
+Instagram do MLB: https://www.instagram.com/mlbnacional/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Fontes:
+https://youtu.be/OHLRR6hK7Rw?si=-teWhg8vikQ_5pl6&t=89
+https://youtu.be/OHLRR6hK7Rw?si=fKcJygjOh0-Cmj4_&t=171
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGMKIlXfPcB0-VWnXU_nKiBECESMYMz_OpccFWEBW8ixX0AvochfX3LIF&s=10
+https://i.pinimg.com/736x/a5/97/12/a59712a37af2e115ffed34f55ecdf47a.jpg
+https://www.cnnbrasil.com.br/politica/tarcisio-diz-que-pode-disputar-a-presidencia-em-2030/
+https://youtube.com/shorts/nUF0Nqh24gE?si=nlx1QYMHqa_4I6Nv
+https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/02/amostras-de-agua-fora-do-padrao-mais-que-dobram-em-sao-jose-dos-campos-apontam-dados-da-sabesp.ghtml
+https://youtu.be/h4wHt7woGD0?si=FCEwQBmafB1P47o-&t=23
+https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/02/sabesp-vai-reajustar-tarifa-de-agua-em-cidades-do-interior-de-sp-a-partir-de-2027-veja-valores.ghtml
+https://g1.globo.com/sp/sao-paulo/noticia/2026/01/01/aumento-de-611percent-nas-contas-de-agua-da-sabesp-em-sp-comeca-a-valer-nesta-quinta-feira-1-de-janeiro-de-2026.ghtml
+https://valor.globo.com/empresas/noticia/2026/12/01/governo-de-sp-dar-subsdio-de-r-4-bi-para-reduzir-reajuste-de-tarifas-da-sabesp.ghtml
+https://www.poder360.com.br/poder-eleicoes-2026/tarcisio-chama-privatizacao-da-sabesp-de-projeto-mais-transformador/
+https://spriomais.com.br/2023/03/01/governo-de-sp-autoriza-estudos-para-desestatizacao-da-sabesp/
+https://g1.globo.com/sp/sao-paulo/noticia/2023/01/17/na-suica-tarcisio-diz-que-planeja-privatizar-sabesp-ate-o-fim-de-2024.ghtml
+https://www.facebook.com/reel/29656722127296306
+https://agenciabrasil.ebc.com.br/economia/noticia/2023-06/especialista-nao-ve-justificativa-para-privatizacao-da-sabesp
+https://g1.globo.com/sp/sao-paulo/noticia/2023/04/10/datafolha-53percent-dos-paulistas-sao-contra-privatizacao-da-sabesp-40percent-a-favor.ghtml
+https://agenciabrasil.ebc.com.br/geral/noticia/2023-11/funcionalismo-publico-do-estado-de-sp-anuncia-greve-geral-para-terca
+https://g1.globo.com/sp/sao-paulo/noticia/2023/12/06/votacao-na-alesp-pela-privatizacao-da-sabesp-tem-confronto-entre-pm-e-manifestantes-grupo-tentou-invadir-plenario-e-sessao-foi-suspensa.ghtml
+https://www.youtube.com/watch?v=1vpo68bmsxQ&t=9s
+https://g1.globo.com/sp/sao-paulo/noticia/2023/12/12/tarcisio-admite-que-conta-de-agua-vai-subir-mesmo-com-privatizacao-da-sabesp.ghtml
+https://g1.globo.com/jornal-nacional/noticia/2024/07/23/sabesp-maior-empresa-de-saneamento-do-brasil-e-privatizada-em-sao-paulo.ghtml
+https://spbancarios.com.br/11/2026/privatizacao-sabesp-tarcisio-demissoes-infracoes-trabalhistas
+https://sindutemg.org.br/noticias/apos-privatizacao-sabesp-anuncia-200-de-aumento-na-conta-de-agua/
+https://apublica.org/2023/12/governo-tarcisio-deu-5-vezes-mais-emendas-a-deputados-que-votaram-para-privatizar-sabesp/
+
+## O mapa da fome no Brasil.
+Soberana | 2026-12-14T20:30:27+00:00
+https://www.youtube.com/watch?v=tqayxzTBGTg
+Contribua com a campanha doando no pix natalsemfomemlb@gmail.com
+
+## O que eu acho dos ataques ao Jones Manoel, inclusive da esquerda?
+Elias Jabbour | 2026-12-14T19:42:20+00:00
+https://www.youtube.com/watch?v=AT0hnQ5R0rY
+Curta o vídeo, compartilhe e deixe o seu comentário.
+
+Entrevista completa em: https://www.youtube.com/watch?v=hhpq5v3BaYs
+
+## Por que Jones Manoel critica a política econômica do governo?
+O Mundi | 2026-12-14T18:30:19+00:00
+https://www.youtube.com/watch?v=IlroPu0I9Ek
+Por que Jones Manoel critica a política econômica do governo Lula? Neste corte, ele questiona os caminhos escolhidos pelo governo federal e apresenta sua avaliação sobre os rumos da economia brasileira.
+
+Confira os argumentos e comente: você concorda com essa análise?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Camilo, Galípolo, Gonet: por que os nomeados por Lula atacam tanto o povo brasileiro? |14.12
+João Carvalho | 2026-12-14T18:18:34+00:00
+https://www.youtube.com/watch?v=NqTYbFNiLno
+Destaques da edição desta segunda-feira (14 de dezembro) no Manhã Brasi:
+1. Depois da aprovação do pacote contra do arrocho e da austeridade, da manutenção da taxa Selic em 13,75% e das iniciativas contra o fim da escala 6x1, há uma pergunta crucial sobre a situação do país e do governo Lula: afinal de contas,  por que os nomeados por Lula atacam tanto o povo brasileiro?
+Os três exemplos que são o título desta edição do Manhã são exemplares:
+Camilo Santana é ex-ministro da Educação, líder do PT no Senado e futuro ministro da Casa Civil. O que ele fez: inseriu dois jabutis na PEC do ajuste fiscal. No primeiro, atacou o fim da escala 6x1; no segundo, reintroduziu o financiamento das empresas nas campanhas eleitorais, transformando as eleições num pasto para a burguesia. Fez mais: apresentou um projeto para a redução da maioridade penal para 16 anos de idade. 
+Paulo Gonet foi nomeado e reconduzido por Lula para a Procuradoria Geral da República. Mesmo advertido que Gonet é historicamente um homem de direita, ligado à arquireacionária Opus Dei, contra as políticas de cotas e radical lavajatista, Lula nomeou-o. Tem acumulado uma série de pareceres contra os trabalhadores e, na ultima sexta, solicitou ao STF que adie a entrada em vigor da redução da escala 6x1, para atender a burguesia
+Gabriel Galípolo é presidente do Banco Central nomeado por Lula, assim como os demais 6 diretores da instituição. Em dezembro de 2024, disse que o seu nomeado seria o melhor presidente da história do BC. Pois “o melhor presidente” está sufocando o Brasil com taxas de juros escorchantes há quase 2 anos. Pegou a taxa Selic a 12,15% ao ano em dezembro de 2024, elevou a 13,15%, depois foi escalando até inacreditáveis 14,90% e agora estamos a 13,75%, esmagando a economia brasileira
+Convidados do Manhã: o economista Pedro Paulo Z. Bastos e Gilberto Maringoni
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Quem está ATACANDO a base da esquerda brasileira? | Alessandra Orofino
+Cortes Podcast 3 Irmãos | 2026-12-14T18:00:05+00:00
+https://www.youtube.com/watch?v=KR0-pavroLo
+Episódio Completo:https://youtube.com/live/btNnrFC7JHY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Novo governo Lula vai girar ao centro? | OS ALTMANS
+O Mundi | 2026-12-14T16:05:46+00:00
+https://www.youtube.com/watch?v=Wk2ZQXknDRg
+Nesta edição do programa Os Altmans, no Opera Mundi, a análise política examina os rumos do novo governo Lula e debate se a ampliação das alianças partidárias representa um giro ao centro na condução do país.
+
+A partir da formação de uma "frente amplíssima" que reúne desde legendas de esquerda e centro-esquerda, como PT, PCdoB, PDT, PSB, Rede e PV, até siglas de centro direita, como PP, União Brasil, Republicanos, MDB, PSD e Solidariedade, o debate avalia os limites da governabilidade no Congresso Nacional, as concessões na disputa pela agenda econômica e social e os desafios para atender às demandas da classe trabalhadora diante da atual correlação de forças em Brasília.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+0:00 Abertura
+0:18 Café com História e o ritmo de trabalho
+1:42 O Lula 4 vai para o centro?
+2:14 O problema real: um Congresso desfavorável
+4:01 Frente amplíssima ou luta de classes
+5:34 O exemplo de Petro na Colômbia
+9:27 Custos e benefícios de cada método
+14:35 Uma estratégia de confronto
+15:04 Da Carta ao Povo Brasileiro ao gradualismo
+16:42 Boom das commodities e os pobres no orçamento
+21:19 Depois de 2008, o capital muda de agenda
+24:08 A queda da taxa de lucro e o golpe de 2016
+27:48 Por que a aliança agora exige mais concessões
+30:19 Os créditos tributários dos bancos
+33:43 Ganhar ganhando, perder ganhando
+36:27 A leitura do primeiro turno, não do segundo
+38:49 Picanha e cerveja e o esgotamento do gradualismo
+40:13 Urgência social e extrema direita
+41:26 Alianças e o financiamento empresarial de campanha
+42:43 Os nomes do Lula 4 e o giro ao centro
+44:08 Camilo Santana e o jabuti da escala 6x1
+47:03 Alckmin, segurança pública e defesa
+48:12 Por que Lula evita riscos
+50:04 A analogia do Opera Mundi
+51:55 Lula, o Tite da política
+53:26 Sair do modelo: juros e reformas
+54:27 Trabuco: banqueiro, não bancário
+55:38 A hora de arriscar é agora
+56:50 Por que Petro perdeu na Colômbia
+58:29 Debate na esquerda sem adjetivos
+59:17 O giro à esquerda que venceu o segundo turno
+1:00:03 Lula ainda acredita na mobilização popular?
+1:02:57 O risco de um beco sem saída
+1:04:16 Damares, Fundeb e o fundo de investimento
+1:07:10 A apreensão da base petista
+1:07:57 A derrota do primeiro turno
+1:08:50 Por que o povo não elege maioria de esquerda
+1:11:30 Alianças e a perda de identidade do PT
+1:16:04 Como apoiar o Opera Mundi
+1:17:14 Judeu ateu e o Natal
+1:19:16 Um cenário político confuso
+1:20:33 Mao e a contradição principal
+1:22:34 Divergências no campo popular
+1:24:19 Lula não é Kerenski
+1:24:53 Como criticar sem desestabilizar
+1:27:25 Infalibilidade e culto à personalidade
+1:29:10 O gradualismo alimenta a extrema direita
+1:31:22 Perguntas da audiência
+
+## Dois dias sem comer por causa de um flerte? "O máximo que pode acontecer é dar certo"
+João Carvalho | 2026-12-14T15:01:08+00:00
+https://www.youtube.com/watch?v=aPGkZZbPOb0
+Dois dias sem comer por causa de um flerte? "O máximo que pode acontecer é dar certo"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Fui Conferir o Crush Novo da Esquerda, Renan Santos
+Filipe Boni | 2026-12-14T15:00:26+00:00
+https://www.youtube.com/watch?v=FooXBAdodNc
+Campanha do Baralho da Fodição:
+https://www.catarse.com.br/baralhodafodicao
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Nesse vídeo eu fui atrás de uma pergunta: o Renan Santos e o MBL mudaram mesmo? Depois da eleição de 2026, o Renan passou a dizer que tinha passado do tom e que agora conversa com a esquerda. 
+
+Eu comparei esse discurso novo com o que o grupo fez nos últimos anos: o caso do professor Gustavo Gaiofato, os filhotes que saíram do MBL e cresceram mais que ele, e o plano de governo que o Renan levou pra eleição.
+
+Também abri a apuração do TSE nas 5.571 cidades do Brasil pra ver onde o MBL tem voto de verdade. O resultado ajuda a entender a mudança de tom e o tamanho real da direita que não é bolsonarista.
+
+## Cuba corre risco de ataque dos EUA? Ana Prestes analisa
+O Mundi | 2026-12-14T15:00:08+00:00
+https://www.youtube.com/watch?v=wSsMxCKClU0
+Cuba corre risco de um ataque dos Estados Unidos? Neste corte, Ana Prestes analisa a situação cubana e comenta as declarações de Donald Trump e Marco Rubio, traçando paralelos com a pressão sobre a Venezuela.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+ANA PRESTES | A política externa brasileira depois da reeleição de Lula | 20 MINUTOS https://youtube.com/live/xDKS5aisYCc
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## O PT esqueceu de quem o colocou no PODER? | Alessandra Orofino
+Cortes Podcast 3 Irmãos | 2026-12-14T14:00:31+00:00
+https://www.youtube.com/watch?v=3VxkGnEeHwY
+Episódio Completo:https://youtube.com/live/btNnrFC7JHY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
 
 ## LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
 Gustavo Gaiofato | 2026-12-14T12:43:37+00:00
@@ -53,51 +791,6 @@ https://www.youtube.com/watch?v=1AeNEMsW-yo
 Dividir o pão para tomar os moinhos: a lógica das alianças com classes vacilantes
 
 #joaocarvalho #assimdisseojoao #politica #shorts
-
-## Camilo, Galípolo, Gonet: por que os nomeados por Lula atacam tanto o povo brasileiro? |14.12
-João Carvalho | 2026-12-13T22:29:31+00:00
-https://www.youtube.com/watch?v=NqTYbFNiLno
-Destaques da edição desta segunda-feira (14 de dezembro) no Manhã Brasi:
-1. Depois da aprovação do pacote contra do arrocho e da austeridade, da manutenção da taxa Selic em 13,75% e das iniciativas contra o fim da escala 6x1, há uma pergunta crucial sobre a situação do país e do governo Lula: afinal de contas,  por que os nomeados por Lula atacam tanto o povo brasileiro?
-Os três exemplos que são o título desta edição do Manhã são exemplares:
-Camilo Santana é ex-ministro da Educação, líder do PT no Senado e futuro ministro da Casa Civil. O que ele fez: inseriu dois jabutis na PEC do ajuste fiscal. No primeiro, atacou o fim da escala 6x1; no segundo, reintroduziu o financiamento das empresas nas campanhas eleitorais, transformando as eleições num pasto para a burguesia. Fez mais: apresentou um projeto para a redução da maioridade penal para 16 anos de idade. 
-Paulo Gonet foi nomeado e reconduzido por Lula para a Procuradoria Geral da República. Mesmo advertido que Gonet é historicamente um homem de direita, ligado à arquireacionária Opus Dei, contra as políticas de cotas e radical lavajatista, Lula nomeou-o. Tem acumulado uma série de pareceres contra os trabalhadores e, na ultima sexta, solicitou ao STF que adie a entrada em vigor da redução da escala 6x1, para atender a burguesia
-Gabriel Galípolo é presidente do Banco Central nomeado por Lula, assim como os demais 6 diretores da instituição. Em dezembro de 2024, disse que o seu nomeado seria o melhor presidente da história do BC. Pois “o melhor presidente” está sufocando o Brasil com taxas de juros escorchantes há quase 2 anos. Pegou a taxa Selic a 12,15% ao ano em dezembro de 2024, elevou a 13,15%, depois foi escalando até inacreditáveis 14,90% e agora estamos a 13,75%, esmagando a economia brasileira
-Convidados do Manhã: o economista Pedro Paulo Z. Bastos e Gilberto Maringoni
-
-Acesse nosso site: jonesmanoel.com.br
-
-Nossa loja: https://umapenca.com/jonesmanoel/
-
-Ajude a manter e melhorar o canal
-
-Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
-
-jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
-
-Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
-(O cupom só funciona se tiver um livro meu no seu carrinho)
-
-Seja membro deste canal e ganhe benefícios:
-https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
-
-Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
-PIX: jonesmanoel.agenda@gmail.com
-
-Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
-
-Nossa lista do telegram: https://t.me/jonesmanoel
-
-Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
-
-A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
-
-A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
-
-Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
-Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
-
-Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
 
 ## O SUCESSO está ao alcance de qualquer um? | Jonas Kaz
 Cortes Podcast 3 Irmãos | 2026-12-13T22:00:20+00:00
@@ -1024,40 +1717,6 @@ Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
 ------------------------------------------------------------------------------------------------------
 Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
 Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
-
-## Novo governo Lula vai girar ao centro? | OS ALTMANS
-O Mundi | 2026-12-12T00:40:35+00:00
-https://www.youtube.com/watch?v=Wk2ZQXknDRg
-Nesta edição do programa Os Altmans, no Opera Mundi, a análise política examina os rumos do novo governo Lula e debate se a ampliação das alianças partidárias representa um giro ao centro na condução do país.
-
-A partir da formação de uma "frente amplíssima" que reúne desde legendas de esquerda e centro-esquerda, como PT, PCdoB, PDT, PSB, Rede e PV, até siglas de centro direita, como PP, União Brasil, Republicanos, MDB, PSD e Solidariedade, o debate avalia os limites da governabilidade no Congresso Nacional, as concessões na disputa pela agenda econômica e social e os desafios para atender às demandas da classe trabalhadora diante da atual correlação de forças em Brasília.
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## ANA PRESTES | A política externa brasileira depois da reeleição de Lula | 20 MINUTOS
 O Mundi | 2026-12-12T00:30:18+00:00
@@ -4351,32 +5010,6 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 Convidado
-
-## Por que Jones Manoel critica a política econômica do governo?
-O Mundi | 2026-12-08T13:53:08+00:00
-https://www.youtube.com/watch?v=IlroPu0I9Ek
-Por que Jones Manoel critica a política econômica do governo Lula? Neste corte, ele questiona os caminhos escolhidos pelo governo federal e apresenta sua avaliação sobre os rumos da economia brasileira.
-
-Confira os argumentos e comente: você concorda com essa análise?
-
-😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
-👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
-
-🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
-
-🔴 SEJA MEMBRO DO CANAL 🔴 
-https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
-
-Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
-
-Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
-
-👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
-
-🤔 AFINAL, O QUE É A OPERA MUNDI?
-Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## O que explica a derrota do PT? Jones Manoel avalia as eleições
 O Mundi | 2026-12-08T13:23:49+00:00
