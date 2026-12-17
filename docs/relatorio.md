@@ -1,36 +1,188 @@
 # Radar Editorial
-Coleta UTC: 2026-12-16T21:04:32.942486+00:00
+Coleta UTC: 2026-12-17T05:52:44.524168+00:00
 Canais sem erro: 14/14
 
-## Falta materialismo no PT? E o Centrão apoiaria o Alckmin? O PSDB mudou, não o Alckmin (e o Haddad...
-João Carvalho | 2026-12-16T21:01:08+00:00
-https://www.youtube.com/watch?v=UZ7hEorxQJk
-Falta materialismo no PT? E o Centrão apoiaria o Alckmin? O PSDB mudou, não o Alckmin (e o Haddad é um tucano vestido de vermelho)
+## MIGUEL NICOLELIS | Como o ajuste fiscal afeta a ciência brasileira | 20 MINUTOS
+O Mundi | 2026-12-17T01:49:16+00:00
+https://www.youtube.com/watch?v=wXgNL2jWz6I
+Nesta edição ao vivo no Opera Mundi, o neurocientista Miguel Nicolelis vai analisar os efeitos do Plano Moretti-Trabuco sobre o desenvolvimento tecnológico e científico do país. Crítico do ajuste fiscal, seu balanço é que o governo Lula está marcado pelo subinvestimento no setor, minando as possibilidades de reindustrialização e crescimento econômico do Brasil.
+
+#OperaMundi #20Minutos #MiguelNicolelis #InteligênciaArtificial #BigTechs #Ciência #Tecnologia #SoberaniaDigital
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## CRISE NA EDUCAÇÃO: RISCO DE COLAPSAR
+Humberto Matos | 2026-12-17T00:49:30+00:00
+https://www.youtube.com/watch?v=7FZJMJPiyu4
+Educação brasileira corre o risco de parar.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## Lula: 4º mandato começará com popularidade baixa | MRB quer candidato do PSOL para a Câmara  |17.12
+João Carvalho | 2026-12-17T00:41:43+00:00
+https://www.youtube.com/watch?v=aDfYDzRRsmE
+Destaques da edição desta quinta-feira (17 de dezembro) no Manhã Brasil:
+1. Governo Lula 4 começará com a sombra de uma popularidade baixa, mesmo com o influxo da vitória eleitoral. Com o cenário econômico por um fio devido à orientação neoliberal do governo, ameaça de estagnação ou até recessão e juros sem horizonte de baixa, os riscos políticos são evidentes.
+Nesta quarta, três pesquisas  apontaram o mesmo rumo.
+O PoderData indicou 50% de aprovação ao governo Lula e apenas 43% de aprovação. A pesquisa foi feita por telefone entre o último sábado e terça-feira.
+AtlasIntel apresentou números semelhantes: Desaprovação de 50,5% e aprovação de 46,8%. A pesquisa, pela Internet, foi feita entre sexta e segunda-feira.
+A pesquisa que apresentou melhores números para Lula foi a da Ipsos-Ipec. A pergunta foi diferente das outras duas (aprovação/desaprovação). Para 51%, Lula está no caminho certo; para 43%, não. A favorabilidade perde força quando a pesquisa é cotejada com outra nos mesmos termos feita em dezembro de 2022, também poucas semanas antes da posse. Na ocasião, 62% apontavam Lula no rumo certo (11 pontos a menos agora) e apenas  29% diziam que o rumo estava errado (14 pontos a mais agora). A pesquisa foi feita  no começo do mês, entre  3 e 7 de dezembro.
+2.O MRB anunciou nesta quarta posição favorável ao lançamento de uma candidatura do PSOL à Presidência da Câmara, em contraposição a Hugo Motta, que tem apoio do Centrão, dos progressistas e de segmentos da extrema-direita. Um grupo lulista de deputados federais do partido está defendendo o apoio a Motta.
+Estarão no Manhã Brasil o economista, Thiago Machado, Clarice Ferraz, uma das maiores especialistas em energia do país, e Silvio Freitas, diretor de comunicação do SINTE-PI
+
+Acesse nosso site: jonesmanoel.com.br
+
+Nossa loja: https://umapenca.com/jonesmanoel/
+
+Ajude a manter e melhorar o canal
+
+Cupom Boitempo JONESMANOEL (20% de desconto em todo catálogo).
+
+jonesmanoel20 - Desconto de 20% em quaisquer produtos da Ruptura Editorial
+
+Cupom de 20% de desconto na Autonomia Literária - #JonesAutonomia 
+(O cupom só funciona se tiver um livro meu no seu carrinho)
+
+Seja membro deste canal e ganhe benefícios:
+https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A/join
+
+Apoia-se: https://apoia.se/jonesmanoel?fbclid=I
+PIX: jonesmanoel.agenda@gmail.com
+
+Nossa lista de transmissão do WhatsApp: https://whatsapp.com/channel/0029VaGaLeV17En4ggzxCi2z 
+
+Nossa lista do telegram: https://t.me/jonesmanoel
+
+Nosso curso online: "Domenico Losurdo e Frantz Fanon: introdução ao marxismo anticolonial" - https://classeesquerda.com/cursos/15/show
+
+A negação do Brasil negro: imperialismo, dependência e questão racial na obra de Guerreiro Ramos: https://autonomialiteraria.com.br/loja/teoria-politica/a-negacao-do-brasil-negro-imperialismo-dependencia-e-questao-racial-na-obra-de-guerreiro-ramos/?srsltid=AfmBOoprfvbZPKRlsgLFopPy10Rx0l_p9VZnmf9Nfa5UXMCjKBsI78Kn
+
+A batalha pela memória: reflexões sobre o socialismo e a revolução no século 20: https://www.rupturaeditorial.com/produto/a-batalha-pela-memoria-reflexoes-sobre-o-socialismo-e-a-revolucao-no-seculo-20/
+
+Useo cupom jonesmanoel20 - Desconto de 20% em quaisquer produtos na Editora Ruptura
+Pátria socialista ou morte: https://autonomialiteraria.com.br/loja/colecao-quebrando-as-correntes/patria-socialista-ou-morte-marxismo-latino-americano-e-caribenho/
+
+Colonialismo e luta anticolonial: desafios da revolução no século XXI: https://www2.boitempoeditorial.com.br/produto/colonialismo-e-luta-anticolonial-desafios-da-revolucao-no-seculo-xxi-1020
+
+## Família dividida pela política: o luto do passado e por que a energia que resolve um problema não...
+João Carvalho | 2026-12-17T00:01:28+00:00
+https://www.youtube.com/watch?v=7HPbGxWrRAU
+Família dividida pela política: o luto do passado e por que a energia que resolve um problema não é a que o causou
 
 #joaocarvalho #assimdisseojoao #politica #shorts
 
-## Simulei tirar 100 mil do CDI como o Primo Rico mandou e perdi 10 mil #Shorts
-Filipe Boni | 2026-12-16T21:00:25+00:00
-https://www.youtube.com/watch?v=Coxs2OcHBdk
-Assista o Vídeo Original Em: https://www.youtube.com/watch?v=Ub78c1FY9UI
+## Lula usou o POVO para vencer e o MERCADO para governar? | Pastor Henrique Vieira
+Cortes Podcast 3 Irmãos | 2026-12-16T22:00:33+00:00
+https://www.youtube.com/watch?v=k_aqfTS7Yqw
+Episódio Completo:https://youtube.com/live/i5xrrWWoDOA
 
-Canal Principal: https://www.youtube.com/@Filipe_Boni
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
 
-#Shorts
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
 
-## O futuro que o MLB constrói
-Soberana | 2026-12-16T20:30:35+00:00
-https://www.youtube.com/watch?v=mFwUfeLffX4
-Continue apoiando a campanha do MLB com natalsemfomemlb@gmail.com
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
 
-## Recado de Lula a Trump no G20 em Miami
-O Mundi | 2026-12-16T20:11:24+00:00
-https://www.youtube.com/watch?v=890np07kD-8
-Lula sobe o tom no G20 em Miami: críticas diretas a Trump por não reconhecer a vitória eleitoral no Brasil e por acolher membros da fammília Bolsonaro nos EUA. 
-#G20 #Lula #Trump #Bolsonaro #shorts
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
 
 ## Live de React: Discurso do Lula na OMC ou Kobori fala sobre o fim do capitalismo - VOCE DECIDE
-João Carvalho | 2026-12-16T18:19:30+00:00
+João Carvalho | 2026-12-16T21:18:13+00:00
 https://www.youtube.com/watch?v=0Bw7LvJYclE
 Tem react, tem pergunta, talvez tenha ate respostas
 
@@ -65,6 +217,33 @@ ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre
 # Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
 
 #JoãoCarvalho #AssimdisseoJoão #Historiador #História #JoãoResponde #CortesdoJoão
+
+## Falta materialismo no PT? E o Centrão apoiaria o Alckmin? O PSDB mudou, não o Alckmin (e o Haddad...
+João Carvalho | 2026-12-16T21:01:08+00:00
+https://www.youtube.com/watch?v=UZ7hEorxQJk
+Falta materialismo no PT? E o Centrão apoiaria o Alckmin? O PSDB mudou, não o Alckmin (e o Haddad é um tucano vestido de vermelho)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Simulei tirar 100 mil do CDI como o Primo Rico mandou e perdi 10 mil #Shorts
+Filipe Boni | 2026-12-16T21:00:25+00:00
+https://www.youtube.com/watch?v=Coxs2OcHBdk
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=Ub78c1FY9UI
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## O futuro que o MLB constrói
+Soberana | 2026-12-16T20:30:35+00:00
+https://www.youtube.com/watch?v=mFwUfeLffX4
+Continue apoiando a campanha do MLB com natalsemfomemlb@gmail.com
+
+## Recado de Lula a Trump no G20 em Miami
+O Mundi | 2026-12-16T20:11:24+00:00
+https://www.youtube.com/watch?v=890np07kD-8
+Lula sobe o tom no G20 em Miami: críticas diretas a Trump por não reconhecer a vitória eleitoral no Brasil e por acolher membros da fammília Bolsonaro nos EUA. 
+#G20 #Lula #Trump #Bolsonaro #shorts
 
 ## Lula pode melhorar a vida do povo ou o MERCADO não deixa? | Pastor Henrique Vieira
 Cortes Podcast 3 Irmãos | 2026-12-16T18:00:21+00:00
@@ -472,8 +651,8 @@ Existem autores brasileiros que pensam o trabalho hoje? Ricardo Antunes, Ruy Bra
 ## Se Este Vídeo Sumir, Foi o Davy Jones
 Filipe Boni | 2026-12-16T15:00:27+00:00
 https://www.youtube.com/watch?v=h5e5M9TEPYI
-Campanha do Baralho da Fodição:
-https://www.catarse.com.br/baralhodafodicao
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
 
 Curso de roteiro “Quer Que Eu Desenhe?”:
 https://filipeboni.com
@@ -626,7 +805,7 @@ Site 👉 https://operamundi.uol.com.br
 🌎 O QUE É OPERA MUNDI
 Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
-## "PADEIRO EMPRESÁRIO" ATACA NOVAMENTE: empresário também é trabalhador?
+## Ensinando o BÁSICO para bolsonarista: empresário defende empresário
 Elias Jabbour | 2026-12-16T13:00:26+00:00
 https://www.youtube.com/watch?v=83AAB3lrbTY
 Debate realizado em 15/12, na CNN.
@@ -4465,42 +4644,6 @@ Nos 50 anos da Chacina da Lapa, ocorrida em 16 de dezembro de 1976, o ex-deputad
 O relato resgata a memória dos dirigentes assassinados — Pedro Pomar, Ângelo Arroyo e João Batista Franco Drumond —, denuncia as torturas sofridas pelos presos na operação e reflete sobre os desafios atuais da luta por memória, verdade e justiça no Brasil.
 
 #OperaMundi #20Minutos #AldoArantes #ChacinaDaLapa #DitaduraMilitar #MemóriaVerdadeEJustiça #HistóriaDoBrasil
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## MIGUEL NICOLELIS | O futuro da inteligência artificial e a batalha contra as big techs | 20 MINUTOS
-O Mundi | 2026-12-10T21:34:28+00:00
-https://www.youtube.com/watch?v=wXgNL2jWz6I
-Nesta edição ao vivo no Opera Mundi, o neurocientista Miguel Nicolelis analisa os riscos sociais, cognitivos e geopolíticos do avanço descontrolado da inteligência artificial e alerta para a concentração de poder nas mãos das grandes corporações de tecnologia.
-
-Em pauta, a desmistificação da propaganda em torno das máquinas, os impactos sobre o trabalho e o pensamento humano e a urgência de enfrentar o monopólio das big techs em defesa da ciência e da soberania digital.
-
-#OperaMundi #20Minutos #MiguelNicolelis #InteligênciaArtificial #BigTechs #Ciência #Tecnologia #SoberaniaDigital
 
 💛 APOIE O JORNALISMO INDEPENDENTE
 Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
