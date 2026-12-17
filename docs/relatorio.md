@@ -1,6 +1,11 @@
 # Radar Editorial
-Coleta UTC: 2026-12-17T05:52:44.524168+00:00
+Coleta UTC: 2026-12-17T13:05:01.841634+00:00
 Canais sem erro: 14/14
+
+## Por que criticar o governo também é uma forma de luta política?
+José Kobori | 2026-12-17T11:46:01+00:00
+https://www.youtube.com/watch?v=t0ILRomZzgQ
+🔻ÚLTIMO DIA | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Acesse josekobori.com.br e garanta a sua vaga!
 
 ## MIGUEL NICOLELIS | Como o ajuste fiscal afeta a ciência brasileira | 20 MINUTOS
 O Mundi | 2026-12-17T01:49:16+00:00
@@ -4646,9 +4651,8 @@ O relato resgata a memória dos dirigentes assassinados — Pedro Pomar, Ângelo
 #OperaMundi #20Minutos #AldoArantes #ChacinaDaLapa #DitaduraMilitar #MemóriaVerdadeEJustiça #HistóriaDoBrasil
 
 💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
 20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
 
 🔔 Inscreva-se e ative o sininho
 👉 https://www.youtube.com/@omundi?sub_confirmation=1
