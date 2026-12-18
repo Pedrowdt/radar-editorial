@@ -1,6 +1,192 @@
 # Radar Editorial
-Coleta UTC: 2026-12-17T22:05:29.429045+00:00
+Coleta UTC: 2026-12-18T05:23:37.082739+00:00
 Canais sem erro: 14/14
+
+## Harvard em 6 volumes e a sinologia que é a "sovietologia" chinesa
+João Carvalho | 2026-12-18T00:01:37+00:00
+https://www.youtube.com/watch?v=R2UQknkBbCc
+Harvard em 6 volumes e a sinologia que é a "sovietologia" chinesa
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## O partido do Renan elegeu só 1 deputado em 319 e teve 0 voto em 118 cidades #Shorts
+Filipe Boni | 2026-12-17T23:00:36+00:00
+https://www.youtube.com/watch?v=kovTLfRWOt4
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=FooXBAdodNc
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Jones Manoel É Rentista? A Conta dos R$ 120 Mil no Banco | João Carvalho
+João Carvalho | 2026-12-17T23:00:08+00:00
+https://www.youtube.com/watch?v=HitsgZPpktc
+Olá jovens!
+
+Jones Manoel declarou cerca de R$ 120 mil e virou "rentista" na internet. Peguei a calculadora e fiz a conta: quanto esse dinheiro rende por mês, na melhor das hipóteses? No caminho: comunista tem que dividir o salário com os pobres, ou isso é São Francisco de Assis? E por que ninguém pergunta do patrimônio da extrema direita?
+
+Os valores são os citados na live de 14/12/2026 e o rendimento é uma simulação com taxa hipotética.
+
+Capítulos:
+0:00 Você é rentista por ter 100 mil no banco?
+0:46 Palestra paga, patrocínio e lei de incentivo
+1:48 Filmicca: um ano de cinema por R$ 99,90
+4:37 Comunista tem que dividir o salário com os pobres?
+6:39 Jones Manoel agente dos EUA? E o arcabouço fiscal
+7:53 O Jones tem dinheiro no banco. E daí?
+8:37 A conta dos R$ 120 mil na calculadora
+10:26 E se fosse 1 milhão no banco?
+11:18 Declaração ao TSE e a fortuna da extrema direita
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## O mapa da fome no Brasil
+Soberana | 2026-12-17T22:22:31+00:00
+https://www.youtube.com/watch?v=i80YI1Y-gBU
+Dizem que o Brasil saiu do mapa da fome, mas a fome não saiu dos lares brasileiros.
+
+Enquanto isso, o arcabouço fiscal prioriza o pagamento do Bolsa Banqueiro.
+
+Continue contribuindo com a campanha do MLB através do pix natalsemfome@gmail.com
+
+## COMO SURGIU O IMPERIALISMO | Corte
+Ian Neves | 2026-12-17T22:14:09+00:00
+https://www.youtube.com/watch?v=NiKU-5US190
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Podcast completo:
+https://www.youtube.com/watch?v=uTtN_krZ7a0
+
+## O futuro do BOLSONARISMO: quem assume a liderança? | Francisco Figueiredo e Bruno Couto
+Cortes Podcast 3 Irmãos | 2026-12-17T22:00:12+00:00
+https://www.youtube.com/watch?v=NmemJ_rsZwg
+Episódio Completo:https://www.youtube.com/live/o6F-P60rA2g
+
+Eletrifica Já
+
+O futuro da mobilidade elétrica no Brasil depende de todos nós! Conheça o movimento Eletrifica Já e assine o abaixo-assinado por veículos elétricos mais acessíveis e uma mobilidade mais sustentável. #eletrificajá
+
+👉 https://eletrificaja.com/
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
 
 ## Decretou seu próprio fim
 Samuel Borelli | 2026-12-17T21:15:28+00:00
@@ -1010,7 +1196,7 @@ José Kobori | 2026-12-17T11:46:01+00:00
 https://www.youtube.com/watch?v=t0ILRomZzgQ
 🔻ÚLTIMO DIA | Black Friday A Revolução da Consciência! São 3 trilhas de aprendizado, incluindo uma opção com acesso vitalício. Acesse josekobori.com.br e garanta a sua vaga!
 
-## MIGUEL NICOLELIS | Como o ajuste fiscal afeta a ciência brasileira | 20 MINUTOS
+## MIGUEL NICOLELIS | O futuro da inteligência artificial e a batalha contra as big techs | 20 MINUTOS
 O Mundi | 2026-12-17T01:49:16+00:00
 https://www.youtube.com/watch?v=wXgNL2jWz6I
 Nesta edição ao vivo no Opera Mundi, o neurocientista Miguel Nicolelis vai analisar os efeitos do Plano Moretti-Trabuco sobre o desenvolvimento tecnológico e científico do país. Crítico do ajuste fiscal, seu balanço é que o governo Lula está marcado pelo subinvestimento no setor, minando as possibilidades de reindustrialização e crescimento econômico do Brasil.
