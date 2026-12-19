@@ -1,10 +1,23 @@
 # Radar Editorial
-Coleta UTC: 2026-12-19T05:13:11.486225+00:00
-Canais sem erro: 10/14
-Samuel Borelli: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-19T12:07:56.198908+00:00
+Canais sem erro: 14/14
+
+## Austeridade fiscal: a origem do discurso que atravessa gerações
+José Kobori | 2026-12-19T11:00:14+00:00
+https://www.youtube.com/watch?v=iy_OOT1yESM
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+https://josekobori.substack.com/
+
+Neoliberalismo e austeridade: como essa lógica ganhou força no mundo? Nesse trecho da entrevista ao canal @SindiBancáriosNH, José Kobori explica as origens históricas da austeridade fiscal, sua relação com o fascismo e como a revolução neoliberal fortaleceu o poder do capital sobre o Estado.
+
+Entrevista completa: https://www.youtube.com/watch?v=gtm-ixYMzHY
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
 
 ## ROSE MARTINS | União Europeia prepara guerra contra Rússia? | 20 MINUTOS
 O Mundi | 2026-12-19T01:42:27+00:00
