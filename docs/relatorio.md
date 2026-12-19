@@ -1,6 +1,229 @@
 # Radar Editorial
-Coleta UTC: 2026-12-18T21:59:24.685181+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-19T05:13:11.486225+00:00
+Canais sem erro: 10/14
+Samuel Borelli: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+
+## ROSE MARTINS | União Europeia prepara guerra contra Rússia? | 20 MINUTOS
+O Mundi | 2026-12-19T01:42:27+00:00
+https://www.youtube.com/watch?v=06J83tepT4k
+Nesta análise geopolítica ao vivo no Opera Mundi, Rose Martins examina a escalada armamentista, o aumento dos orçamentos militares e o endurecimento do discurso bélico de lideranças da União Europeia em relação à Rússia.
+
+O debate avalia o alinhamento do bloco europeu às estratégias da OTAN, os custos econômicos e sociais da militarização para as populações do continente e os riscos reais de ampliação do conflito na Europa.
+
+#OperaMundi #20Minutos #RoseMartins #UniãoEuropeia #Rússia #OTAN #Geopolítica #PolíticaInternacional
+
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Jiang Zemin e o maior índice de desigualdade desde a Revolução
+João Carvalho | 2026-12-19T00:00:51+00:00
+https://www.youtube.com/watch?v=qc6_wStBT8I
+Jiang Zemin e o maior índice de desigualdade desde a Revolução
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Por que padre não pode casar? A Reforma Gregoriana e a origem do celibato | João Carvalho
+João Carvalho | 2026-12-18T23:30:10+00:00
+https://www.youtube.com/watch?v=RW8RCouTR2Y
+Olá jovens! 
+
+Por que padre católico não pode casar? Não foi sempre assim: São Pedro era casado e, no século XI, ainda tinha padre de aldeia com esposa e filhos. Neste vídeo eu conto como a grande reforma da Igreja medieval (Cluny, a reforma do clero e a Reforma Gregoriana) declarou guerra à simonia, a compra de cargos, e ao nicolaísmo, o padre casado. Tem Simão Mago e Giezi com a lepra, Norberto de Xanten e a tempestade que mudou a vida dele, a Conquista Normanda e o clero inglês despreparado, e o que o Elucidarium de Honório Augustodunense, tema da minha dissertação de mestrado, ensinava ao padre: o raio de sol que não se suja no esgoto, e a luz, o sal, a brasa, a vela, o sino e a fumaça. E, no fim, a poça que separava o reformador do herege. Mini-aula animada nº 4 (as anteriores: o Diabo, o fim do mundo, o inferno e o paraíso).
+
+Capítulos:
+0:00 Introdução: padre já pôde casar?
+0:42 Simonia e nicolaísmo
+1:29 Cluny e as três ondas da reforma
+2:22 A explosão de mosteiros
+3:07 Norberto de Xanten e a tempestade
+4:16 A Conquista Normanda e o clero inglês
+5:11 O padre que comprou o cargo
+6:07 E o padre casado?
+7:00 O raio de sol no esgoto
+8:07 Luz, sal, brasa, vela, sino e fumaça
+8:59 Latrão I e II: a lei do celibato
+9:52 Uma poça entre o santo e o herege
+10:51 Conclusão
+
+Fontes:
+- CARVALHO, João Rafael Chio Serra. Dissertação de mestrado, cap. 2 "A Reforma e o Elucidarium" (com apoio no cap. 1).
+- Honório Augustodunense, Elucidarium, livros I e II (ed. Y. Lefèvre; PL 172); Offendiculum (MGH, Libelli de Lite III).
+- Anselmo de Cantuária, De presbyteris concubinariis (PL 158).
+- Vita Norberti (PL 170; Acta Sanctorum, jun. 6).
+- I Concílio de Latrão (1123), cânone 1; II Concílio de Latrão (1139).
+- CONSTABLE, Giles. The Reformation of the Twelfth Century. FLINT, Valerie. Ideas in the Medieval West.
+- Bíblia (Atos 8:18-23; 2 Reis 5:20-27; Mateus 5:13 e 8:14; Apocalipse 2:6).
+
+
+Imagens: pinturas, gravuras e manuscritos em domínio público ou CC0 via Wikimedia Commons — Jan van Eyck (Virgem com o cônego van der Paele), Liberale da Verona e Benozzo Gozzoli (Simão Mago), Augustin Hirschvogel (Giezi, National Gallery of Art), Giotto (Capela Scrovegni), Tapeçaria de Bayeux, Sacramentário de Drogo, Evangeliário de Hitda, Piranesi (Latrão), Mestre de Boucicaut, Gustave Doré, Irmãos Limbourg, Dürer, Memling, Vita Gregorii VII, Rabano Mauro, Eadmer de Cantuária e outros. Retrato de Honório Augustodunense (St. Gallen, Cod. Sang. 1075): foto de Gennadii Saus i Segura (CC BY-SA 4.0).
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## "Olavo de Carvalho acabou de fazer uma influenciadora": o início de Laura Sabino
+O Mundi | 2026-12-18T22:00:28+00:00
+https://www.youtube.com/watch?v=aNQNdyX0Kac
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Quais são os grandes problemas dos DATA CENTERS? | Francisco Figueiredo e Bruno Couto #EletrificaJá
+Cortes Podcast 3 Irmãos | 2026-12-18T22:00:04+00:00
+https://www.youtube.com/watch?v=9RV6MX2QzKY
+Episódio Completo:https://www.youtube.com/live/o6F-P60rA2g
+
+Eletrifica Já
+
+O futuro da mobilidade elétrica no Brasil depende de todos nós! Conheça o movimento Eletrifica Já e assine o abaixo-assinado por veículos elétricos mais acessíveis e uma mobilidade mais sustentável. #eletrificajá
+
+👉 https://eletrificaja.com/
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
 
 ## Você foi roubado e não ficou sabendo
 Samuel Borelli | 2026-12-18T21:44:31+00:00
@@ -6429,43 +6652,6 @@ Canal Principal: https://www.youtube.com/@Filipe_Boni
 
 #Shorts
 
-## ROSE MARTINS | União Europeia prepara guerra contra Rússia? | 20 MINUTOS
-O Mundi | 2026-12-10T21:38:05+00:00
-https://www.youtube.com/watch?v=06J83tepT4k
-Nesta análise geopolítica ao vivo no Opera Mundi, Rose Martins examina a escalada armamentista, o aumento dos orçamentos militares e o endurecimento do discurso bélico de lideranças da União Europeia em relação à Rússia.
-
-O debate avalia o alinhamento do bloco europeu às estratégias da OTAN, os custos econômicos e sociais da militarização para as populações do continente e os riscos reais de ampliação do conflito na Europa.
-
-#OperaMundi #20Minutos #RoseMartins #UniãoEuropeia #Rússia #OTAN #Geopolítica #PolíticaInternacional
-
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
 ## GALÃS FEIOS | A incrível história dos Galãs Feios | 20 MINUTOS
 O Mundi | 2026-12-10T21:29:33+00:00
 https://www.youtube.com/watch?v=z5EVDL1QjNs
@@ -7467,28 +7653,46 @@ Laura Sabino | 2026-12-09T20:57:57+00:00
 https://www.youtube.com/watch?v=lxAyZhXRWvA
 APOIA-SE  https://apoia.se/canallaurasabino
 
-Qual o modelo de industrialização brasileira que os comunistas defendem?  Será que a industrialização é suficiente para superar a pobreza, a desigualdade social e a dependência econômica? 
+É possível chegar ao socialismo pelas urnas? Em 1970, o Chile elegeu um presidente marxista disposto a colocar essa ideia à prova: Salvador Allende.
 
-Neste vídeo, vamos conhecer a crítica marxista ao desenvolvimentismo e teoria marxista da dependência.  Também vamos entender a relação entre burguesia nacional, capital estrangeiro, imperialismo, agronegócio e superexploração dos trabalhadores brasileiros.
+Em menos de três anos, o governo da Unidade Popular nacionalizou setores estratégicos da economia, avançou na reforma agrária, ampliou o acesso à moradia, à educação e à cultura e fortaleceu a participação dos trabalhadores na organização da produção.
 
-Fontes, referências bibliográficas e indicações de leitura
--MARINI, Ruy Mauro. Dialética da dependência (1973).
--MARINI, Ruy Mauro. Subdesenvolvimento e revolução (1969).
--MARINI, Ruy Mauro. A acumulação capitalista mundial e o subimperialismo (1977).
--MARINI, Ruy Mauro. Sobre a dialética da dependência (1973).
--BAMBIRRA, Vânia. O capitalismo dependente latino-americano.
--SANTOS, Theotônio dos. A teoria da dependência: balanço e perspectivas.
--MARTINS, Carlos Eduardo. Globalização, dependência e neoliberalismo na América Latina.
-OSORIO, Jaime. O Estado no centro da mundialização.
--LÊNIN, Vladimir Ilitch. O imperialismo, fase superior do capitalismo
-- Mathias Seibel Luce — Teoria marxista da dependência: problemas e categorias — uma visão histórica.
-- André Gunder Frank — Capitalismo e subdesenvolvimento na América Latina.
-- Florestan Fernandes — Capitalismo dependente e classes sociais na América Latina.
-- Caio Prado Júnior — A revolução brasileira.
-- Nelson Werneck Sodré — História da burguesia brasileira.
-- Paul Singer — A crise do milagre.
-- Leda Maria Paulani — Brasil Delivery.
-- Plínio de Arruda Sampaio Júnior — Entre a nação e a barbárie: os dilemas do capitalismo dependente.
+Mas o que acontece quando a esquerda conquista o governo sem conquistar o poder econômico?
+
+Neste vídeo, resgato a história da experiência socialista chilena, suas conquistas, suas contradições, a atuação da burguesia nacional, a interferência dos Estados Unidos e o golpe militar que instaurou a ditadura de Augusto Pinochet.
+
+Mais do que conhecer a trajetória de Salvador Allende, entender essa experiência é fundamental para discutir os limites da democracia burguesa, o papel das eleições na estratégia socialista e os desafios da esquerda até os dias de hoje.
+
+ Livros, artigos e materiais de referência:
+
+PERRY ANDERSON — A política externa norte-americana e seus teóricos. Boitempo.
+
+PETER WINN — A Revolução Chilena. Editora Unesp.
+
+INTERNATIONAL UNION OF LEFT PUBLISHERS — Allende e o Governo Popular.
+https://www.marxists.org/portugues/allende/livros/40.pdf
+
+JOANA SALÉM VASCONCELOS — Salvador Allende e o brilho da revolução chilena.
+https://thetricontinental.org/pt-pt/brasil/salvador-allende-e-o-brilho-da-revolucao-chilena/
+
+ELISA DE CAMPOS BORGES — O governo Allende no Chile: atuação dos trabalhadores e a organização de novas relações de trabalho. Revista Projeto História, 2013.
+
+RAPHAEL COELHO NETO — Resistência política, redes intelectuais e atividades editoriais no exílio durante a ditadura militar chilena. Revista Intellèctus, 2019.
+
+WILLIAM Z. FOSTER — The Historical Advance of Socialism (1848–1954). In: History of the Three Internationals.
+https://www.marxists.org/archive/foster/1955/history-3-int.pdf
+
+CARLOS GREGORIO LÓPEZ BERNAL — El Salvador: Historia Contemporánea, 1808–2010.
+
+MINORITY RIGHTS GROUP — Mapuche in Chile.
+https://minorityrights.org/communities/mapuche-2/
+
+CAMILA OLIVER — Memória: a vitória do PCB nas eleições de 1945.
+https://pcb.org.br/portal2/29261
+
+KELLY OLIVEIRA — Brasil gasta 6% do PIB em educação, mas desempenho escolar é ruim. Agência Brasil, 2018.
+
+Gostou do vídeo? Inscreva-se no canal, compartilhe e fortaleça a produção de conteúdo independente!
 
 ## Jones Manoel terá bons resultados em 2030? | Cauê Moura
 Cortes Podcast 3 Irmãos | 2026-12-09T18:00:06+00:00
