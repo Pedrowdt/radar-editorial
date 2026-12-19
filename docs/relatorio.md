@@ -1,6 +1,270 @@
 # Radar Editorial
-Coleta UTC: 2026-12-19T12:07:56.198908+00:00
+Coleta UTC: 2026-12-19T17:05:49.115961+00:00
 Canais sem erro: 14/14
+
+## O Brasil pode perder uma importante fonte de energia para os EUA
+Cortes Podcast 3 Irmãos | 2026-12-19T16:43:31+00:00
+https://www.youtube.com/watch?v=OSRRMJrY1Ig
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Criticar o AJUSTE FISCAL é um erro? | Lindbergh Farias x Celso Rocha - Debate
+Cortes Podcast 3 Irmãos | 2026-12-19T16:27:03+00:00
+https://www.youtube.com/watch?v=JxaaG7LrKIc
+Episódio Completo:https://www.youtube.com/live/F5mAcLD2M5M
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Livro para entender a Segunda Guerra Mundial: comece por Hobsbawm (A Era dos Extremos) e depois v...
+João Carvalho | 2026-12-19T15:01:19+00:00
+https://www.youtube.com/watch?v=BCZRplfRtrs
+Livro para entender a Segunda Guerra Mundial: comece por Hobsbawm (A Era dos Extremos) e depois vá aos livros do Petilo
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Fui Conferir o George Soros do Jones e o Negócio Rendeu
+Filipe Boni | 2026-12-19T15:00:33+00:00
+https://www.youtube.com/watch?v=mWmrRvlB094
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Jones Manoel recebeu dinheiro de George Soros? Foi atrás dessa história que acabei chegando a Renan Santos, ao MBL e à Atlas Network. E o negócio rendeu muito mais do que eu imaginava.
+
+Neste vídeo, investigo documentos, relatórios financeiros, programas de formação política, bolsas e conexões entre organizações que atuam em diferentes espectros ideológicos.
+
+Qual é a diferença entre financiamento direto e indireto? Como essas fundações ajudam a formar lideranças e influenciar o debate público? E será que a direita e a esquerda utilizam a mesma régua quando o assunto é financiamento internacional?
+
+Mais interessante do que descobrir quem está certo é entender o funcionamento dessa máquina.
+
+Sem teorias da conspiração, sem torcida organizada. Documentos, contexto e uma dose de malemolência.
+
+## Pós-Ironia, Dialética e Pol Pot: Teoria, Esquerda e História | João Carvalho Responde
+João Carvalho | 2026-12-19T15:00:10+00:00
+https://www.youtube.com/watch?v=QSG7CvGPKOs
+Olá jovens!
+
+Teoria, esquerda e história em perguntas de vocês: a era da pós-ironia e por que não dá mais pra saber se o print é sério, dialética em poucas palavras, recado aos camaradas de Portugal contra o avanço do fascismo, por onde entender trotskismo e stalinismo, o que um marxista faz com o Camboja de Pol Pot, e por que aprovar R$ 8 milhões em lei de incentivo não deixa ninguém rico.
+
+Livro citado: Harpal Brar, sobre trotskismo e leninismo.
+Artigo sobre o Camboja (em inglês): https://www.bannedthought.net/International/RIM/AWTW/1999-25/PolPot_eng25.htm
+
+Capítulos:
+0:00 O print do petista conservador: sério ou ironia?
+1:02 A lógica morreu: dissonância cognitiva
+1:54 A era da pós-ironia
+2:15 Curso Desconfiômetro, com Alberto
+4:29 Dialética em poucas palavras
+5:34 Portugal e o avanço do fascismo
+6:57 Trotskismo e stalinismo: por onde começar
+7:11 Marxista precisa defender o Camboja de Pol Pot?
+9:13 Aprovou R$ 8 milhões na lei de incentivo: ficou rico?
+
+► FAÇA O DESCONFIÔMETRO - Curso de João Carvalho e Alberto Dell'Isola que te ensina a pensar como um cientista - R$ 297,00 em preço de pré-venda só até 24/12 - https://horaboapodcast.com.br/desconfiometro
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## “Que se vayan todos!”: a crise que parou a Argentina há 25 anos
+O Mundi | 2026-12-19T13:01:02+00:00
+https://www.youtube.com/watch?v=dZX83_Sxpls
+Há 25 anos, a Argentina viveu uma das maiores crises econômica e política do país: o "Argentinazo". Em dezembro de 2001, o bloqueio das contas bancárias (Corralito) levou o povo às ruas ao grito de "Que se vayan todos!". O saldo? O presidente fugindo de helicóptero e outros cinco em menos de duas semanas.
+
+Você lembra dessa crise? Conta aqui nos comentários e segue a gente para mais história da América Latina! 👇
+
+#Argentinazo #Corralito #Historia #AmericaLatina #Politica  #shorts
 
 ## Austeridade fiscal: a origem do discurso que atravessa gerações
 José Kobori | 2026-12-19T11:00:14+00:00
@@ -2253,63 +2517,6 @@ O Mundi | 2026-12-16T20:11:24+00:00
 https://www.youtube.com/watch?v=890np07kD-8
 Lula sobe o tom no G20 em Miami: críticas diretas a Trump por não reconhecer a vitória eleitoral no Brasil e por acolher membros da fammília Bolsonaro nos EUA. 
 #G20 #Lula #Trump #Bolsonaro #shorts
-
-## Pós-Ironia, Dialética e Pol Pot: Teoria, Esquerda e História | João Carvalho Responde
-João Carvalho | 2026-12-16T18:21:40+00:00
-https://www.youtube.com/watch?v=QSG7CvGPKOs
-Olá jovens!
-
-Teoria, esquerda e história em perguntas de vocês: a era da pós-ironia e por que não dá mais pra saber se o print é sério, dialética em poucas palavras, recado aos camaradas de Portugal contra o avanço do fascismo, por onde entender trotskismo e stalinismo, o que um marxista faz com o Camboja de Pol Pot, e por que aprovar R$ 8 milhões em lei de incentivo não deixa ninguém rico.
-
-Livro citado: Harpal Brar, sobre trotskismo e leninismo.
-Artigo sobre o Camboja (em inglês): https://www.bannedthought.net/International/RIM/AWTW/1999-25/PolPot_eng25.htm
-
-Capítulos:
-0:00 O print do petista conservador: sério ou ironia?
-1:02 A lógica morreu: dissonância cognitiva
-1:54 A era da pós-ironia
-2:15 Curso Desconfiômetro, com Alberto
-4:29 Dialética em poucas palavras
-5:34 Portugal e o avanço do fascismo
-6:57 Trotskismo e stalinismo: por onde começar
-7:11 Marxista precisa defender o Camboja de Pol Pot?
-9:13 Aprovou R$ 8 milhões na lei de incentivo: ficou rico?
-
-► FAÇA O DESCONFIÔMETRO - Curso de João Carvalho e Alberto Dell'Isola que te ensina a pensar como um cientista - R$ 297,00 em preço de pré-venda só até 24/12 - https://horaboapodcast.com.br/desconfiometro
- 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Lula pode melhorar a vida do povo ou o MERCADO não deixa? | Pastor Henrique Vieira
 Cortes Podcast 3 Irmãos | 2026-12-16T18:00:21+00:00
