@@ -1,6 +1,273 @@
 # Radar Editorial
-Coleta UTC: 2026-12-20T12:16:57.842055+00:00
+Coleta UTC: 2026-12-20T17:24:58.805063+00:00
 Canais sem erro: 14/14
+
+## O MUNDO QUER DESTRUIR A FÉ? - Sheik Ahmad Hawas e Rabino Ventura
+Cortes Podcast 3 Irmãos | 2026-12-20T16:54:29+00:00
+https://www.youtube.com/watch?v=ViLTZUlMRM8
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Economia é política!
+José Kobori | 2026-12-20T15:26:40+00:00
+https://www.youtube.com/watch?v=4MXW9fzx_xg
+Economia é política!
+-----
+Confraria José Kobori - Participe: https://josekobori.com.br/confraria/
+
+#economia #política
+
+## 'Luto pra nós é verbo': vamos continuar criticando o governo Lula à esquerda e elogiando quando m...
+João Carvalho | 2026-12-20T15:01:17+00:00
+https://www.youtube.com/watch?v=DY0yh23IR50
+'Luto pra nós é verbo': vamos continuar criticando o governo Lula à esquerda e elogiando quando merecer
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Andei Loucão Pela Faria Lima do Banco Master e Achei Isso
+Filipe Boni | 2026-12-20T15:00:30+00:00
+https://www.youtube.com/watch?v=pwAM89boPFk
+Vote na minha empresa, a UGREEN, no top 3 do Ibest (dá pra votar todo dia):
+https://app.premioibest.com/votacao/arquitetura-decoracao/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+O Banco Master ocupava um prédio inteiro colado na Faria Lima, quase 14 mil metros quadrados, e pagava 3,9 milhões de reais de aluguel por mês. O Banco Central liquidou o banco, e em outubro a sede reabriu como espaço de eventos de luxo, pra até 1.200 convidados.
+
+Eu andei cinco quilômetros e meio de Faria Lima, da sede do Master até o Largo da Batata. Sete paradas: os três prédios do banco, a rua de um escritório que tinha contrato de 129 milhões com ele, o endereço de um ex-governador que virou consultor, o prédio do fundo que está pagando a conta e o terminal de ônibus que a avenida tirou.
+
+No caminho, a história da própria avenida: um projeto de 1967 que passou na Câmara sem ninguém votar e desapropriou imóveis pelo valor venal.
+
+## Fragmento Sobre as Máquinas: Marx Previu a Inteligência Artificial em 1858? | João Carvalho
+João Carvalho | 2026-12-20T15:00:09+00:00
+https://www.youtube.com/watch?v=HWswOZcBAXU
+Olá jovens!
+
+Se a automação poderia liberar tempo para todo mundo viver melhor, por que ela vira desemprego? Parto de uma sátira do Miguel Nicolelis sobre um futuro sem trabalho para ler o Fragmento sobre as Máquinas, o trecho dos Grundrisse em que Marx fala do general intellect: a ciência virando força produtiva direta, a crise do tempo de trabalho como medida do valor, o capital como contradição em processo e o tempo disponível como verdadeira riqueza. Marx não era Nostradamus e não falava de rede social nem de IA: ele descreveu a lógica interna de um sistema.
+
+Capítulos:
+0:00 A distopia de Nicolelis: um mundo sem trabalho
+2:11 O Fragmento sobre as Máquinas, de Marx
+3:18 A ciência como força produtiva direta
+3:50 General intellect e a inteligência artificial
+4:26 A crise do tempo de trabalho como medida do valor
+5:32 O capital como contradição em processo
+7:20 A verdadeira riqueza é o tempo disponível
+8:17 A IA liberta ou destrói profissões?
+9:15 Por que a tecnologia não liberta sozinha
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## O que precisa mudar na POLÍTICA do Brasil? | Alessandra Orofino
+Cortes Podcast 3 Irmãos | 2026-12-20T14:00:32+00:00
+https://www.youtube.com/watch?v=_la2y5GSbh0
+Episódio Completo:https://youtube.com/live/btNnrFC7JHY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
 
 ## Lula não foi ao debate da Globo: 5 contra 1 não é debate, é showzinho de horrores
 João Carvalho | 2026-12-20T00:01:53+00:00
@@ -557,7 +824,7 @@ Você lembra dessa crise? Conta aqui nos comentários e segue a gente para mais 
 
 #Argentinazo #Corralito #Historia #AmericaLatina #Politica  #shorts
 
-## Austeridade fiscal: a origem do discurso que atravessa gerações
+## O que o fascismo tem a ver com a austeridade fiscal?
 José Kobori | 2026-12-19T11:00:14+00:00
 https://www.youtube.com/watch?v=iy_OOT1yESM
 Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
@@ -2071,58 +2338,6 @@ Capítulos:
 6:16 Dr. Banker, The Third: o trocadilho de Nicolelis
 7:34 Um mundo de abstrações
 8:03 Tudo virou religião?
- 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
-## Fragmento Sobre as Máquinas: Marx Previu a Inteligência Artificial em 1858? | João Carvalho
-João Carvalho | 2026-12-17T17:40:51+00:00
-https://www.youtube.com/watch?v=HWswOZcBAXU
-Olá jovens!
-
-Se a automação poderia liberar tempo para todo mundo viver melhor, por que ela vira desemprego? Parto de uma sátira do Miguel Nicolelis sobre um futuro sem trabalho para ler o Fragmento sobre as Máquinas, o trecho dos Grundrisse em que Marx fala do general intellect: a ciência virando força produtiva direta, a crise do tempo de trabalho como medida do valor, o capital como contradição em processo e o tempo disponível como verdadeira riqueza. Marx não era Nostradamus e não falava de rede social nem de IA: ele descreveu a lógica interna de um sistema.
-
-Capítulos:
-0:00 A distopia de Nicolelis: um mundo sem trabalho
-2:11 O Fragmento sobre as Máquinas, de Marx
-3:18 A ciência como força produtiva direta
-3:50 General intellect e a inteligência artificial
-4:26 A crise do tempo de trabalho como medida do valor
-5:32 O capital como contradição em processo
-7:20 A verdadeira riqueza é o tempo disponível
-8:17 A IA liberta ou destrói profissões?
-9:15 Por que a tecnologia não liberta sozinha
  
 
 ► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
