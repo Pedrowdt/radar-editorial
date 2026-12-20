@@ -1,6 +1,18 @@
 # Radar Editorial
-Coleta UTC: 2026-12-19T21:18:56.174838+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-20T05:00:40.129207+00:00
+Canais sem erro: 2/14
+Samuel Borelli: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Lula 4 será melhor que o Lula 3? E não seria a hora de ele 'meter a carta do idoso inconsequente'...
 João Carvalho | 2026-12-19T21:01:09+00:00
