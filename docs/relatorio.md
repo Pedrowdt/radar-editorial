@@ -1,6 +1,231 @@
 # Radar Editorial
-Coleta UTC: 2026-12-21T05:41:36.177847+00:00
+Coleta UTC: 2026-12-21T15:22:03.004738+00:00
 Canais sem erro: 14/14
+
+## Mergulhar na clandestinidade? "Pra nós é ficar e lutar": a luta é obrigação, não mérito
+João Carvalho | 2026-12-21T15:02:13+00:00
+https://www.youtube.com/watch?v=H6HpUKnNWGM
+Mergulhar na clandestinidade? "Pra nós é ficar e lutar": a luta é obrigação, não mérito
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Documentário: Mark Zuckerberg, a Biografia de um M*rda
+Filipe Boni | 2026-12-21T15:00:29+00:00
+https://www.youtube.com/watch?v=aq4mfOSVWSQ
+Vote na minha empresa, a UGREEN, no top 3 do Ibest (dá pra votar todo dia):
+https://app.premioibest.com/votacao/arquitetura-decoracao/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Cortes dos vídeos para postar:
+https://t.me/grupofilipeboni
+
+Mark Zuckerberg começou criando um site para ranquear colegas de Harvard pela aparência. Pouco depois, chamou os próprios usuários do Facebook de “otários” em uma conversa privada. Duas décadas depois, Instagram, Facebook e WhatsApp fazem parte da rotina de bilhões de pessoas.
+
+Neste vídeo eu percorro a história de Zuckerberg e da Meta para tentar responder uma pergunta simples: o que realmente faz uma empresa desse tamanho mudar de comportamento?
+
+Passamos por Cambridge Analytica, a multa bilionária por privacidade, as compras do Instagram e do WhatsApp, documentos internos sobre anúncios fraudulentos, o algoritmo que premiava reações de raiva, os efeitos das redes sobre adolescentes e os conflitos recentes da Meta com a Justiça brasileira.
+
+## José Kobori: o problema do Brasil não é a dívida/PIB, é a taxa de juros!
+O Mundi | 2026-12-21T15:00:21+00:00
+https://www.youtube.com/watch?v=ksabKWn8uZI
+Neste trecho do 20 Minutos, o economista José Kobori desmistifica o alarmismo em torno da relação dívida/PIB e aponta que o verdadeiro problema das contas públicas brasileiras é a taxa de juros. Com uma comparação didática sobre financiamento imobiliário, ele mostra como alguém que ganha R$ 20 mil por mês pode financiar um imóvel de R$ 1 milhão assumindo uma dívida equivalente a 400% da sua renda anual sem que isso seja um problema caso os juros sejam baixos.   
+
+Segundo Kobori, nenhum Estado quita sua dívida pública, mas sim a rola ao longo do tempo, o que torna o patamar dos juros o fator decisivo para o equilíbrio fiscal e para a renda do país.   
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Alienação: Por Que o Capitalismo Precisa que Você Não Perceba a Realidade | React a Nicolelis
+João Carvalho | 2026-12-21T15:00:07+00:00
+https://www.youtube.com/watch?v=u4MuQGDIvpI
+Olá jovens!
+
+O problema é viver num mundo de narrativas? Para mim, a palavra é outra: alienação. Reajo a uma entrevista do neurocientista Miguel Nicolelis, que usa Lewis Mumford para falar de consciência, inconsciente e autodestruição. Passo por Jung, pelo filme Eles Vivem (They Live) e pela crítica que falta nessa história: dizer que o homem só passou a destruir o homem no século XX é esquecer o colonialismo e a escravidão. No fim, por que a ideia de que "tudo virou religião" lembra os hegelianos de esquerda.
+
+Capítulos:
+0:00 Um mundo de narrativas?
+0:29 Alienação e a reprodução do capital
+1:08 Quem foi Lewis Mumford
+2:15 Jung: quem olha para dentro desperta
+3:27 Guerras mundiais e o inconsciente coletivo
+4:14 A crítica: foi só no século XX?
+5:20 O progresso em linha reta é uma ilusão
+6:16 Dr. Banker, The Third: o trocadilho de Nicolelis
+7:34 Um mundo de abstrações
+8:03 Tudo virou religião?
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Radharani faz RELATO FORTE sobre intoxicação por metanol | Radharani Telles e Rodolpho Ramazzini
+Cortes Podcast 3 Irmãos | 2026-12-21T14:00:11+00:00
+https://www.youtube.com/watch?v=mzeO-wEx6cA
+Episódio Completo:https://www.youtube.com/live/QV0F2m1mIVg
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Brasil, China e Coreia do Sul: onde foi que erramos?
+José Kobori | 2026-12-21T12:27:32+00:00
+https://www.youtube.com/watch?v=1Dv1iv_flN0
+Brasil, China e Coreia do Sul: onde foi que erramos?
+
+Assista à entrevista completa no canal SindiBancários NH e Região no YouTube!
+
+#neoliberalismo #economia #eua #capitalismo
+
+## LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
+Gustavo Gaiofato | 2026-12-21T11:27:32+00:00
+https://www.youtube.com/watch?v=x_M_hOYcuvo
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://amzn.to/4ANf74w
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato 
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
 
 ## O BRASIL TEM ALTERNATIVA AO AJUSTE FISCAL?
 Humberto Matos | 2026-12-21T01:08:18+00:00
@@ -2554,59 +2779,6 @@ Capítulos:
 7:30 Imposto: países escandinavos, Estados Unidos e Brasil
 7:56 Imposto no consumo: quem paga é o pobre
 8:46 A dívida pública e a torneira invertida
- 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
-## Alienação: Por Que o Capitalismo Precisa que Você Não Perceba a Realidade | React a Nicolelis
-João Carvalho | 2026-12-17T17:40:57+00:00
-https://www.youtube.com/watch?v=u4MuQGDIvpI
-Olá jovens!
-
-O problema é viver num mundo de narrativas? Para mim, a palavra é outra: alienação. Reajo a uma entrevista do neurocientista Miguel Nicolelis, que usa Lewis Mumford para falar de consciência, inconsciente e autodestruição. Passo por Jung, pelo filme Eles Vivem (They Live) e pela crítica que falta nessa história: dizer que o homem só passou a destruir o homem no século XX é esquecer o colonialismo e a escravidão. No fim, por que a ideia de que "tudo virou religião" lembra os hegelianos de esquerda.
-
-Capítulos:
-0:00 Um mundo de narrativas?
-0:29 Alienação e a reprodução do capital
-1:08 Quem foi Lewis Mumford
-2:15 Jung: quem olha para dentro desperta
-3:27 Guerras mundiais e o inconsciente coletivo
-4:14 A crítica: foi só no século XX?
-5:20 O progresso em linha reta é uma ilusão
-6:16 Dr. Banker, The Third: o trocadilho de Nicolelis
-7:34 Um mundo de abstrações
-8:03 Tudo virou religião?
  
 
 ► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
