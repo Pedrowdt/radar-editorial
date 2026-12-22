@@ -1,6 +1,30 @@
 # Radar Editorial
-Coleta UTC: 2026-12-22T00:36:45.773794+00:00
+Coleta UTC: 2026-12-22T14:00:27.371452+00:00
 Canais sem erro: 14/14
+
+## SESTARO VENCE HOC NO DEBATE
+Humberto Matos | 2026-12-22T13:44:07+00:00
+https://www.youtube.com/watch?v=g_yEN1ADI9E
+Felipe Sestaro, do IronTalks, vence HOC no debate.
+
+
+
+
+Clube de Canais para IOS e outros dispositivos não compatíveis:
+
+https://www.youtube.com/channel/UC3qAUf53j_dUv09jH7jsUJw/join
+
+## 38 anos sem Chico Mendes: a história de quem lutou pela Amazônia
+O Mundi | 2026-12-22T13:01:04+00:00
+https://www.youtube.com/watch?v=HDKIsGyN2lg
+Em 22 de dezembro de 1988, Chico Mendes foi assassinado em Xapuri (AC). Seringueiro e ativista ambiental, Chico Mendes tornou-se símbolo da luta pela preservação da Amazônia e dos povos da floresta. Seu legado segue vivo. 
+
+#ChicoMendes #Amazônia #MeioAmbiente #HistóriaDoBrasil  #shorts
+
+## A porta giratória entre Banco Central e mercado financeiro.
+José Kobori | 2026-12-22T12:02:54+00:00
+https://www.youtube.com/watch?v=NTM37n79Ij4
+A porta giratória entre Banco Central e mercado financeiro.
 
 ## PAULO NOGUEIRA BATISTA JR | As ameaças que podem abalar a economia no Brasil | 20 NINUTOS
 O Mundi | 2026-12-22T00:10:49+00:00
