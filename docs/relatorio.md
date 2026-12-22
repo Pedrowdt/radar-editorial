@@ -1,6 +1,572 @@
 # Radar Editorial
-Coleta UTC: 2026-12-21T15:22:03.004738+00:00
+Coleta UTC: 2026-12-22T00:36:45.773794+00:00
 Canais sem erro: 14/14
+
+## PAULO NOGUEIRA BATISTA JR | As ameaças que podem abalar a economia no Brasil | 20 NINUTOS
+O Mundi | 2026-12-22T00:10:49+00:00
+https://www.youtube.com/watch?v=UnqkGaITcnM
+Nesta edição ao vivo do 20 Minutos, no Opera Mundi, o economista Paulo Nogueira Batista Jr. analisa os principais fatores internos e externos que podem desestabilizar a economia brasileira no próximo período.
+
+Na entrevista, entram em pauta as pressões do mercado financeiro, o peso das taxas de juros elevadas, os impasses do ajuste fiscal e os riscos vindos da conjuntura internacional, avaliando quais caminhos o país tem para proteger o crescimento e a soberania nacional diante de uma possível turbulência econômica.
+
+#OperaMundi #20Minutos #PauloNogueiraBatistaJr #Economia #TaxaDeJuros #AjusteFiscal #PolíticaBrasileira #Brasil
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Meu sobrinho trans quer fazer o vestibular: onde achar cursinho popular? O João indica o pessoal...
+João Carvalho | 2026-12-22T00:00:39+00:00
+https://www.youtube.com/watch?v=XAnVWDyMzPI
+Meu sobrinho trans quer fazer o vestibular: onde achar cursinho popular? O João indica o pessoal do CESPEN
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Na Idade Média o servo trabalhava de graça metade da semana. E você hoje? #Shorts
+Filipe Boni | 2026-12-21T23:00:17+00:00
+https://www.youtube.com/watch?v=Xwim9Xeop30
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=CKAsRpgcA-Q
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Qual foi a resposta do governo de São Paulo à crise do METANOL? Radharani Telles-Rodolpho Ramazzini
+Cortes Podcast 3 Irmãos | 2026-12-21T22:00:26+00:00
+https://www.youtube.com/watch?v=Teea6RX1xOo
+Episódio Completo:https://www.youtube.com/live/QV0F2m1mIVg
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Como o caso Watergate derrubou Nixon? - Os Altmans
+O Mundi | 2026-12-21T22:00:16+00:00
+https://www.youtube.com/watch?v=UE4YS-zwlI8
+Como Breno Altman conta a história do caso Watergate? Neste corte, ele relembra os grampos na sede do Partido Democrata, a investigação de Bob Woodward e Carl Bernstein no Washington Post, retratada em "Todos os Homens do Presidente", a teoria sobre o papel de J. Edgar Hoover e a renúncia de Richard Nixon em 1974.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## BOULOS EXPLICA MUDANÇA DE PARTIDO E OBJETIVOS POLÍTICOS
+Gustavo Gaiofato | 2026-12-21T21:54:11+00:00
+https://www.youtube.com/watch?v=8Z5VxHWONKc
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+A mudança de Guilherme Boulos do PSOL para o PT levanta questões sobre o futuro da esquerda brasileira. Analisamos os motivos.
+
+Neste vídeo, discuto a filiação de Guilherme Boulos ao PT e como essa movimentação altera o tabuleiro político nacional. Explico quais figuras políticas acompanharam esse processo e o impacto dessa transição para a estratégia partidária do campo progressista.
+
+Abordo também as contradições nos governos do PT que geram debates internos intensos. O objetivo é entender como essa reconfiguração de quadros afeta a autonomia dos movimentos sociais e o papel das lideranças diante das pressões institucionais atuais.
+
+Qual a sua análise sobre a ida de Boulos para o PT? Inscreva-se no canal para acompanhar reflexões críticas sobre a conjuntura política brasileira.
+
+## Lula é o Mandela do século XXI? Breno Altman analisa - Os Altmans
+O Mundi | 2026-12-21T21:30:20+00:00
+https://www.youtube.com/watch?v=sA1LJDcHEgQ
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## História da Coreia (parte 1): das dinastias ao imperialismo japonês | João Carvalho e Lucas Rubio
+João Carvalho | 2026-12-21T21:30:11+00:00
+https://www.youtube.com/watch?v=JrHgc0sI9nQ
+Olá jovens!
+
+Antes de falar da Coreia do Norte, é preciso saber o que havia ali antes. Nesta primeira parte da série com Lucas Rubio, conto a história da Coreia desde os três reinos: Koguryo, Silla e Koryo, a aristocracia yangban, o confucionismo, a relação tributária com a China e a diplomacia pendular de um povo cercado por potências maiores. Depois, a entrada do imperialismo na Ásia, a ocupação japonesa, a fome num país que exportava arroz e a guerrilha que nasceu na Manchúria.
+
+Uma correção minha: a expressão "Reino Eremita" é anterior ao uso russo que cito no vídeo; ela já aparecia em livros ocidentais no fim do século XIX.
+
+Trecho da live com Lucas Rubio gravada em 30/04/2020: os dados e as situações citadas são daquela data.
+
+Capítulos:
+0:00 Por que ninguém sabe nada sobre a Coreia
+3:29 Reino Eremita: um país que se fechou
+5:14 Lucas Rubio: 5 mil anos de história
+7:12 Norte e Sul: para os coreanos, é só Coreia
+8:29 Os três reinos e os mitos fundadores
+11:14 Yangban: a aristocracia rural coreana
+12:17 O confucionismo chega à Coreia
+14:05 Tributo à China não era vassalagem
+16:28 A diplomacia pendular coreana
+17:56 O século da vergonha e o imperialismo na Ásia
+19:29 Metais no norte, terra arável no sul
+22:15 O que foi o imperialismo japonês na Coreia
+24:08 Fome num país que exportava arroz
+28:11 Manchúria: onde nasceu a guerrilha
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Meu pai surtou porque critiquei o Bolsonaro: se puder, saia de casa; se não puder, se prepare (e...
+João Carvalho | 2026-12-21T21:01:21+00:00
+https://www.youtube.com/watch?v=hAkW3lHo5nk
+Meu pai surtou porque critiquei o Bolsonaro: se puder, saia de casa; se não puder, se prepare (e as casas de acolhida)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## 5 livros incríveis para presentear no Natal! 🎄📚
+O Mundi | 2026-12-21T21:01:01+00:00
+https://www.youtube.com/watch?v=Rt7rxWVNVJc
+O ano foi corrido, passou voando e o Natal já está batendo na porta! 🎄📚
+
+Para quem ainda está pensando nos presentes (ou quer dar aquela indireta 👀), separamos cinco livros que valem a indicação!
+
+Opera Munders, compartilhe com quem pode gostar dessas sugestões, ou com quem vai te presentear neste Natal! ✨
+
+#Livros #PresenteDeNatal #Bookstagram #Literatura #OperaMundi #shorts
+
+## O Banco Master pagou 543 milhões a escritórios de Temer, Lula e Bolsonaro #Shorts
+Filipe Boni | 2026-12-21T21:00:24+00:00
+https://www.youtube.com/watch?v=1XY-3Swo5mk
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=pwAM89boPFk
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Galípolo, Lula e o mercado: quem realmente decide os juros no Brasil?
+José Kobori | 2026-12-21T21:00:18+00:00
+https://www.youtube.com/watch?v=5go7Rgvn6e4
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Por que Galípolo faz o que o mercado financeiro quer? Nesse trecho da entrevista ao canal @omundi, José Kobori analisa a influência do mercado financeiro sobre o Banco Central e questiona se a pressão do mercado tem condicionado as decisões de política monetária e os rumos da economia brasileira.
+
+Entrevista completa: https://www.youtube.com/live/FHP8Hyl9TpQ
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## 1 comunista vs 4 defensores de padeiro debatem sobre LIVRE MERCADO
+Elias Jabbour | 2026-12-21T20:16:34+00:00
+https://www.youtube.com/watch?v=3r97sbkuvQY
+Um dos blocos no debate com 20 liberais no Spectrum.
+
+Vídeo completo: https://www.youtube.com/watch?v=A4swgb-TcrI&t=3907s
+
+## Três caipirinhas  Uma intoxicação que quase custou sua vida
+Cortes Podcast 3 Irmãos | 2026-12-21T19:56:02+00:00
+https://www.youtube.com/watch?v=hclPboyL6DE
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## O IMPERIALISMO BRITÂNICO FOI IMPLACÁVEL (MAS NÃO COM TODOS) | Corte
+Ian Neves | 2026-12-21T19:52:31+00:00
+https://www.youtube.com/watch?v=pDS705cYlSM
+*Apoie o canal* :
+- Seja *membro* e tenha acesso aos vídeos das lives na íntegra.
+- Apoise: https://apoia.se/historiapublica
+
+*Siga:*
+- Canal de Ensaios:  https://www.youtube.com/c/HistóriaPúblicaOficial
+- Redes Sociais: https://linktr.ee/historiapublica
+- Discord da Soberana: https://discord.gg/sd4wAHPTJe
+- Loja da Soberana: https://loja.soberana.tv/
+
+Deixe o like!
+Se inscreva!
+Ative o sino!
+
+Podcast completo:
+https://www.youtube.com/watch?v=uTtN_krZ7a0
+
+## Cuba conseguiria reagir a um ataque dos EUA? | Os Altmans
+O Mundi | 2026-12-21T19:30:04+00:00
+https://www.youtube.com/watch?v=ZlPR2-JcSRM
+Como Breno Altman avalia a capacidade de Cuba de se defender de um ataque dos Estados Unidos? Neste corte, ele compara Cuba e Irã, explica por que o poderio militar cubano é um dos segredos mais bem guardados do mundo desde a vitória na Baía dos Porcos, em 1961, e discute o custo político que um míssil sobre a Flórida teria para Trump.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Como uma BEBIDA FALSIFICADA quase tirou a vida de Radharani Telles
+Cortes Podcast 3 Irmãos | 2026-12-21T18:00:10+00:00
+https://www.youtube.com/watch?v=oUWM4PME6l8
+Episódio Completo:https://www.youtube.com/live/QV0F2m1mIVg
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Jones Manoel avalia o primeiro turno e a disputa no segundo
+O Mundi | 2026-12-21T18:00:10+00:00
+https://www.youtube.com/watch?v=pECjynB55-0
+O que mudou entre o primeiro e o segundo turno das eleições? Neste corte, Jones Manoel apresenta sua avaliação dos dois momentos da disputa e comenta o cenário eleitoral brasileiro.
+
+Confira a análise e conte nos comentários: qual foi a principal diferença entre os turnos para você?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## Mergulhar na clandestinidade? "Pra nós é ficar e lutar": a luta é obrigação, não mérito
 João Carvalho | 2026-12-21T15:02:13+00:00
@@ -1667,42 +2233,6 @@ Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os a
 A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
 
 #OperaMundi #20Minutos #MiguelLago #MinistérioDoTempoLivre #TempoLivre #Juventude #Trabalho #PolíticaBrasileira
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## PAULO NOGUEIRA BATISTA JR | As ameaças que podem abalar a economia no Brasil | 20 NINUTOS
-O Mundi | 2026-12-18T18:50:29+00:00
-https://www.youtube.com/watch?v=UnqkGaITcnM
-Nesta edição ao vivo do 20 Minutos, no Opera Mundi, o economista Paulo Nogueira Batista Jr. analisa os principais fatores internos e externos que podem desestabilizar a economia brasileira no próximo período.
-
-Na entrevista, entram em pauta as pressões do mercado financeiro, o peso das taxas de juros elevadas, os impasses do ajuste fiscal e os riscos vindos da conjuntura internacional, avaliando quais caminhos o país tem para proteger o crescimento e a soberania nacional diante de uma possível turbulência econômica.
-
-#OperaMundi #20Minutos #PauloNogueiraBatistaJr #Economia #TaxaDeJuros #AjusteFiscal #PolíticaBrasileira #Brasil
 
 💛 APOIE O JORNALISMO INDEPENDENTE
 
