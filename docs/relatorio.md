@@ -1,6 +1,672 @@
 # Radar Editorial
-Coleta UTC: 2026-12-23T13:49:43.848302+00:00
+Coleta UTC: 2026-12-23T22:56:25.083603+00:00
 Canais sem erro: 14/14
+
+## Por que a culinária brasileira muda tanto de região para região? - Thayla Godoy
+O Mundi | 2026-12-23T22:15:07+00:00
+https://www.youtube.com/watch?v=1XNIePkANII
+Por que a culinária brasileira muda tanto de região para região? Neste corte, Thayla Godoy explica as diferenças regionais da cozinha brasileira e apresenta a diversidade de sabores que faz parte da nossa cultura alimentar.
+
+Qual prato representa melhor a sua região?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 THAYLA GODOY |  Cozinha orgânica é privilégio de classe? | 20 MINUTOS https://youtube.com/live/ZiGJ_WT7-CE
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Como o bispo transforma like e compartilhar em milagre: o funil de vendas da fé #Shorts
+Filipe Boni | 2026-12-23T22:00:16+00:00
+https://www.youtube.com/watch?v=JH6TglO9t4k
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=qvMtY6qO-UY
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## CIENTISTA MOSTRA O LADO OBSCURO DA INTELIGÊNCIA ARTIFICIAL
+Gustavo Gaiofato | 2026-12-23T21:30:25+00:00
+https://www.youtube.com/watch?v=UDZvSv_NHzA
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Entenda a preocupação de Miguel Nicoleles com a crescente violência nos Estados Unidos e os riscos enfrentados por quem vive lá.
+
+Neste vídeo, discutimos o relato sobre a insegurança cotidiana vivida por brasileiros residentes no país. A análise parte do depoimento sobre o medo de circular pelas ruas, mesmo para quem possui cidadania, e como a falta de segurança pública tem impactado a rotina das famílias.
+
+Abordamos os dados sobre a violência e os casos citados de cidadãos americanos que enfrentaram riscos graves. O objetivo é refletir sobre a realidade social e as falhas do sistema que colocam a vida de muitos em perigo constante.
+
+Qual a sua opinião sobre esse cenário atual nos EUA? Inscreva-se no canal para acompanhar análises críticas sobre a conjuntura internacional.
+
+0:00 A insegurança e o medo nos Estados Unidos
+1:49 O mito do hospital inteligente
+4:06 A mediatização da inteligência artificial
+6:06 Radiologia e as falhas do deep learning
+9:45 Erros fatais em diagnósticos hospitalares
+12:34 O viés algorítmico na justiça
+29:35 O declínio cognitivo na era da tela
+
+## Guerra da Coreia (parte 3): quem começou e como o Norte se reconstruiu | Lucas Rubio
+João Carvalho | 2026-12-23T21:30:10+00:00
+https://www.youtube.com/watch?v=OoNcPCMSMWo
+Olá jovens!
+
+A Guerra da Coreia começou mesmo em 25 de junho de 1950? Lucas Rubio mostra o que veio antes: dois Estados fundados em 1948, as violações do paralelo 38 e os planos dos Estados Unidos para a região. Depois, os voluntários chineses, os túneis, o armistício de 1953, a Lei de Igualdade entre homens e mulheres, o movimento Chollima e o apoio coreano a Angola, Moçambique e Cuba. No fim, as ditaduras da Coreia do Sul e a origem japonesa de conglomerados como Samsung e Hyundai.
+
+Trecho da live com Lucas Rubio gravada em 30/04/2020: os dados e as situações citadas são daquela data.
+
+Capítulos:
+0:00 1945 e 1948: nascem dois Estados
+1:59 As violações do paralelo 38 antes da guerra
+3:17 MacArthur e os planos dos Estados Unidos
+4:19 Publi: Insider
+7:23 25 de junho de 1950: quem começou?
+9:16 Os voluntários chineses e o filho de Mao
+11:01 Túneis e fábricas dentro da montanha
+11:46 A Lei de Igualdade entre homens e mulheres
+13:20 Reconstruir um país do zero
+14:32 Nem União Soviética nem China
+15:28 O movimento Chollima e os planos quinquenais
+18:25 O apoio a Angola, Moçambique e Cuba
+19:49 Che Guevara na Coreia do Norte
+21:27 As ditaduras da Coreia do Sul
+23:50 Samsung, Hyundai e os monopólios
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## O UNICO DEBATE QUE ELE FUGIU
+Cortes Podcast 3 Irmãos | 2026-12-23T21:25:04+00:00
+https://www.youtube.com/watch?v=gpJlyB7ZK4U
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Qual é o papel do Direito na crise da democracia? #shorts
+João Carvalho | 2026-12-23T21:02:47+00:00
+https://www.youtube.com/watch?v=ehBIRHB55Xw
+A democracia está em disputa. E qual é o papel do Direito nisso tudo?
+
+É esse o debate da nova pós internacional em Direito e Democracia, do ICL com a Unitelma Sapienza, de Roma. 🌎
+
+📚 10 módulos online: crise das democracias, geopolítica, trabalho, clima, IA e o poder das big techs
+👥 32 professores e convidados do Brasil, da Itália e de outros países
+🎤 Aulas magnas com Flávio Dino, Marina Silva e Daniel Ziblatt, coautor de "Como as Democracias Morrem"
+🎓 Certificação internacional emitida pela universidade italiana
+
+Pode fazer quem tem graduação concluída em qualquer área.
+
+Vem conhecer a pós. Matrículas abertas:
+👉 https://iclpos.com.br/v-joaocarvalho
+
+#publi #ICL #Direito #Democracia #PósGraduação
+
+## Não odeiem o povo: odeie a pobreza, não o pobre
+João Carvalho | 2026-12-23T21:01:33+00:00
+https://www.youtube.com/watch?v=PNxpJi6Eqt4
+Não odeiem o povo: odeie a pobreza, não o pobre
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Qual é a verdadeira força militar de Cuba?
+O Mundi | 2026-12-23T21:01:14+00:00
+https://www.youtube.com/watch?v=UG_cDU2onrU
+Ninguém sabe exatamente qual é a capacidade defensiva de Cuba — e isso não é por acaso.
+
+O jornalista Breno Altman, e fundador de Opera Mundi, analisa que, diferente de outros países que divulgam sobre seu arsenal militar, Cuba mantém uma discrição estratégica herdada desde a época de Fidel Castro. Até hoje, nem mesmo documentos da inteligência norte-americana conseguem precisar o real poderio das Forças Armadas Revolucionárias cubanas.   
+
+E você, já tinha parado para pensar sobre essa estratégia de defesa? Deixe a sua opinião nos comentários! 👇
+
+#Cuba #Geopolitica #Historia #FidelCastro #Militar #BrenoAltman #shorts
+
+## O que a NUMEROLOGIA do judaísmo revela? | Sheik Ahmad Hawas e Rabino Ventura
+Cortes Podcast 3 Irmãos | 2026-12-23T21:00:06+00:00
+https://www.youtube.com/watch?v=PxBDuBX7d0Q
+Episódio Completo:https://www.youtube.com/live/ldRNlyQj3j8
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Como a omissão do Estado pode favorecer o crime organizado? | Radharani Telles e Rodolpho Ramazzini
+Cortes Podcast 3 Irmãos | 2026-12-23T19:00:36+00:00
+https://www.youtube.com/watch?v=03Hv6jVjkiw
+Episódio Completo:https://www.youtube.com/live/QV0F2m1mIVg
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Desconfiômetro: aprenda a não cair em mentira bem contada (R$ 297 até 31/12)
+João Carvalho | 2026-12-23T18:30:48+00:00
+https://www.youtube.com/watch?v=FLvdohERWCA
+Desconfiômetro, meu curso com o Alberto Dell'Isola: pensar como cientista e não cair em mentira bem contada. R$ 297 só até 31/12. https://horaboapodcast.com.br/desconfiometro
+
+#desconfiometro #pensamentocritico #shorts
+
+## O que Laura Sabino pensa de Lula e do PT?
+O Mundi | 2026-12-23T18:00:08+00:00
+https://www.youtube.com/watch?v=Z8bTckddFnM
+O que Laura Sabino pensa de Lula e do PT? Neste corte, ela apresenta sua opinião sobre o presidente e o Partido dos Trabalhadores e comenta sua visão da esquerda brasileira.
+
+Confira a conversa e deixe sua opinião nos comentários.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 LAURA SABINO | Marxismo voltou a ser uma narrativa de sucesso? | 20 MINUTOS https://youtube.com/live/c8mgr6kJnMk
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Como começou a TRETA entre Gustavo Machado e Thiago Braga?
+Cortes Podcast 3 Irmãos | 2026-12-23T17:22:41+00:00
+https://www.youtube.com/watch?v=35WfdgKSwqE
+Episódio Completo:https://www.youtube.com/live/CZkxbXtHgas
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Israel é um regime de apartheid! Breno Altman analisa - Os Altmans
+O Mundi | 2026-12-23T16:00:03+00:00
+https://www.youtube.com/watch?v=dmhm7ozP_S8
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## SEM FILTRO: Elias Jabbour fala sobre os liberais com quem já debateu
+Elias Jabbour | 2026-12-23T15:53:51+00:00
+https://www.youtube.com/watch?v=HthtLL14Z9o
+Vídeo completo em https://www.youtube.com/watch?v=UmkW4GtkWG4&list=WL&index=5
+
+## Não existe escola de quadro: a liderança se constrói na luta (e qualquer um de vocês pode ser a p...
+João Carvalho | 2026-12-23T15:01:34+00:00
+https://www.youtube.com/watch?v=tlHJgbBCYPQ
+Não existe escola de quadro: a liderança se constrói na luta (e qualquer um de vocês pode ser a próxima)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Por Que Recuso Podcasts Grandes: Lucro Milionário e Trabalho Precarizado | João Carvalho
+João Carvalho | 2026-12-23T15:00:10+00:00
+https://www.youtube.com/watch?v=MQlhITJKrKw
+Por que João Carvalho recusa convites de podcasts grandes: combinados furados, capas e descrições problemáticas, a economia por trás dos cortes e a realidade de quem faz podcast com pouco.
+
+Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
+
+Capítulos:
+0:00 Por que recuso convites
+1:30 Combinado furado
+3:06 Capa e descrição que sexualizam
+4:38 Não piso mais lá
+5:08 Publi: Desconfiômetro
+8:24 Quem ganha dinheiro com podcast
+9:59 Chat e audiência em debate
+11:31 O primeiro microfone bom
+13:05 Quem foi chamado e não veio
+
+Olá jovens! 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Clint Eastwood Era de Direita, Mas Filmava Pela Esquerda
+Filipe Boni | 2026-12-23T15:00:08+00:00
+https://www.youtube.com/watch?v=HiGWUHFBY9c
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Clint Eastwood era de direita, mas fez alguns dos melhores filmes para entender a luta de classes, a desigualdade social e as contradições da sociedade americana. Como explicar isso?
+
+Neste vídeo, revisito mais de 60 anos da carreira de Clint Eastwood, dos faroestes de Sergio Leone ao seu último filme, Jurado Número 2. Passo por Dirty Harry, Os Imperdoáveis, Menina de Ouro, Gran Torino, Cartas de Iwo Jima e Sniper Americano.
+
+Uma homenagem a Clint Eastwood e uma reflexão sobre cinema, marxismo, realismo, ideologia e a capacidade da arte de enxergar aquilo que nem o próprio artista consegue explicar.
+
+## Aborto no debate político: o que mudou depois de Dilma? - Angela Boldrini
+O Mundi | 2026-12-23T14:00:09+00:00
+https://www.youtube.com/watch?v=vDWLGDO-yT4
+Por que a pauta do aborto perdeu força após o governo Dilma? Neste corte, a conversa aborda essa avaliação e discute o espaço do aborto no debate político brasileiro desde a gestão de Dilma Rousseff.
+
+Confira o debate e comente: como você percebe a presença desse tema na política?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 ANGELA BOLDRINI | Está na hora de falar da legalização do aborto? | 20 MINUTOS https://youtube.com/live/O7jvhcYGMpc
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## PENÚLTIMA LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
 Gustavo Gaiofato | 2026-12-23T12:21:29+00:00
@@ -1129,59 +1795,6 @@ ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre
 
 #JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
-## Por Que Recuso Podcasts Grandes: Lucro Milionário e Trabalho Precarizado | João Carvalho
-João Carvalho | 2026-12-22T21:05:13+00:00
-https://www.youtube.com/watch?v=MQlhITJKrKw
-Por que João Carvalho recusa convites de podcasts grandes: combinados furados, capas e descrições problemáticas, a economia por trás dos cortes e a realidade de quem faz podcast com pouco.
-
-Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
-
-Capítulos:
-0:00 Por que recuso convites
-1:30 Combinado furado
-3:06 Capa e descrição que sexualizam
-4:38 Não piso mais lá
-5:08 Publi: Desconfiômetro
-8:24 Quem ganha dinheiro com podcast
-9:59 Chat e audiência em debate
-11:31 O primeiro microfone bom
-13:05 Quem foi chamado e não veio
-
-Olá jovens! 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
 ## Morreu Patrick Stewart: 'vida longa e próspera' ao capitão Picard, o professor Xavier
 João Carvalho | 2026-12-22T21:02:09+00:00
 https://www.youtube.com/watch?v=1wKNdXPzgpY
@@ -1271,66 +1884,6 @@ Capítulos:
 6:44 Bolhas, blogs de humor e Meteoro
 8:14 Canais de curiosidade e conteúdo requentado
 9:44 Telecurso e conteúdo para crianças
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
-## Guerra da Coreia (parte 3): quem começou e como o Norte se reconstruiu | Lucas Rubio
-João Carvalho | 2026-12-22T20:29:16+00:00
-https://www.youtube.com/watch?v=OoNcPCMSMWo
-Olá jovens!
-
-A Guerra da Coreia começou mesmo em 25 de junho de 1950? Lucas Rubio mostra o que veio antes: dois Estados fundados em 1948, as violações do paralelo 38 e os planos dos Estados Unidos para a região. Depois, os voluntários chineses, os túneis, o armistício de 1953, a Lei de Igualdade entre homens e mulheres, o movimento Chollima e o apoio coreano a Angola, Moçambique e Cuba. No fim, as ditaduras da Coreia do Sul e a origem japonesa de conglomerados como Samsung e Hyundai.
-
-Trecho da live com Lucas Rubio gravada em 30/04/2020: os dados e as situações citadas são daquela data.
-
-Capítulos:
-0:00 1945 e 1948: nascem dois Estados
-1:59 As violações do paralelo 38 antes da guerra
-3:17 MacArthur e os planos dos Estados Unidos
-4:19 Publi: Insider
-7:23 25 de junho de 1950: quem começou?
-9:16 Os voluntários chineses e o filho de Mao
-11:01 Túneis e fábricas dentro da montanha
-11:46 A Lei de Igualdade entre homens e mulheres
-13:20 Reconstruir um país do zero
-14:32 Nem União Soviética nem China
-15:28 O movimento Chollima e os planos quinquenais
-18:25 O apoio a Angola, Moçambique e Cuba
-19:49 Che Guevara na Coreia do Norte
-21:27 As ditaduras da Coreia do Sul
-23:50 Samsung, Hyundai e os monopólios
- 
 
 ► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
 
@@ -11604,32 +12157,6 @@ https://www.youtube.com/watch?v=A0HufH7aenk
 Como Laura Sabino viveu o primeiro e o segundo turno das eleições? Neste corte, ela relembra a disputa eleitoral e apresenta sua visão sobre os dois momentos da campanha.
 
 Confira o relato e comente: o que mais marcou essas eleições para você?
-
-😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
-👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
-
-🔴 ASSISTA TAMBÉM 👉 LAURA SABINO | Marxismo voltou a ser uma narrativa de sucesso? | 20 MINUTOS https://youtube.com/live/c8mgr6kJnMk
-
-🔴 SEJA MEMBRO DO CANAL 🔴 
-https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
-
-Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
-
-Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
-
-👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
-
-🤔 AFINAL, O QUE É A OPERA MUNDI?
-Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
-
-## O que Laura Sabino pensa de Lula e do PT?
-O Mundi | 2026-12-08T19:18:34+00:00
-https://www.youtube.com/watch?v=Z8bTckddFnM
-O que Laura Sabino pensa de Lula e do PT? Neste corte, ela apresenta sua opinião sobre o presidente e o Partido dos Trabalhadores e comenta sua visão da esquerda brasileira.
-
-Confira a conversa e deixe sua opinião nos comentários.
 
 😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
 👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
