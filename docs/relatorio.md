@@ -1,20 +1,202 @@
 # Radar Editorial
-Coleta UTC: 2026-12-23T06:00:42.581740+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-23T13:49:43.848302+00:00
+Canais sem erro: 14/14
+
+## PENÚLTIMA LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
+Gustavo Gaiofato | 2026-12-23T12:21:29+00:00
+https://www.youtube.com/watch?v=Anb2-MiM_6k
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://amzn.to/4ANf74w
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato 
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+## Por que os EUA ameaçam atacar Cuba agora? O plano é de 1960.
+José Kobori | 2026-12-23T11:00:05+00:00
+https://www.youtube.com/watch?v=bAVZmD8nsws
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+https://josekobori.substack.com/
+
+Por que os EUA ameaçam atacar Cuba agora? No vídeo de hoje, José Kobori analisa a história do embargo americano, o documento de 1960 que revelou a estratégia de provocar fome e desespero na ilha e os interesses geopolíticos por trás da pressão sobre o país.
+
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## Por Que a Extrema Direita Sempre Volta Quando a Esquerda Governa? | João Carvalho
+João Carvalho | 2026-12-23T02:59:56+00:00
+https://www.youtube.com/watch?v=o6r-Tq5f1No
+Olá jovens!
+
+Por que a extrema direita perde a eleição e volta ao poder pouco depois? Porque, quando a esquerda governa fazendo cosplay de direita, ela perde a própria base e abre a porta de novo. Neste vídeo, explico esse ciclo na América Latina, o que mudou em 2026 no bolsonarismo e no Congresso, a austeridade como transferência de renda para os mais ricos, os ideólogos da nova direita (Curtis Yarvin, Peter Thiel, J.D. Vance), a janela de Overton e o que ainda pode romper esse ciclo: mobilização popular e trabalho de base.
+
+Correções e avisos: eu falo em Departamento de Estado, mas quem passou a usar o nome Departamento de Guerra foi o Departamento de Defesa dos Estados Unidos. Os números que cito de cabeça (dívida interna, cargos em governos) são aproximados.
+
+Trechos da minha participação no programa Faixa Livre, em dezembro de 2026, só com as minhas falas. Conversa completa: https://youtu.be/oHN0x3bjnlU
+
+Capítulos:
+0:00 A esquerda que faz cosplay de direita
+1:35 Vitórias e derrotas da extrema direita em 2026
+2:49 A disputa entre o PL e o clã Bolsonaro
+3:56 A eleição mais conservadora do Brasil, até hoje
+5:20 A briga interna da extrema direita
+6:21 Lula no G20: altivo lá fora, e aqui dentro?
+7:51 Presidencialismo ou parlamentarismo disfarçado?
+9:48 A Revolução Cubana e a burrice do inimigo
+11:03 Milei é o passado ou o futuro do Brasil?
+11:38 O canto de cisne do lulismo
+13:15 Só a rua arranca avanços
+14:59 Austeridade: dos mais pobres para os mais ricos
+16:17 Social-democracia e fascismo: o texto de 1924
+17:05 A extrema direita chega como antissistema
+18:31 Curtis Yarvin, Peter Thiel e J.D. Vance
+20:47 Alt-right, Monark e a janela de Overton
+22:57 Corolário Trump e a Doutrina Monroe
+23:52 A fórmula para um impeachment
+25:01 O capital na periferia
+25:42 A saída: consciência e trabalho de base
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Por Que Tanta Gente Revoltada Vai Para a Extrema Direita? | João Carvalho
+João Carvalho | 2026-12-23T02:53:31+00:00
+https://www.youtube.com/watch?v=CkB30Rs3vNs
+Olá jovens!
+
+Por que tanta gente com uma revolta justa acaba na extrema direita? A maior parte dessas pessoas não começa fascista: ela entra por uma sociabilidade parecida com a de um culto, com linguagem própria e teorias da conspiração, e por uma frustração real de quem pôde consumir e depois perdeu esse lugar. Falo de como a extrema direita engole o resto da direita, das respostas fáceis para problemas complexos, de quem financia esse projeto, do rótulo "petralha" e do papel da grande mídia.
+
+Correção: eu digo que o PSD foi o partido que mais elegeu vereadores em 2024. Foi o que mais elegeu prefeitos; em vereadores, o primeiro foi o MDB.
+
+Trechos da minha participação no programa Faixa Livre, em dezembro de 2026, só com as minhas falas. Conversa completa: https://youtu.be/oHN0x3bjnlU
+
+Capítulos:
+0:00 A revolta é justa
+0:16 Redes sociais e a mentalidade de culto
+1:18 Como a extrema direita canibaliza a direita
+1:43 PSD, Kassab e a vitória do PL
+2:33 Mobilizar o ódio sem explicar de onde ele vem
+2:59 Cidadão só como consumidor
+3:38 Resposta fácil para problema complexo
+4:32 O fascismo chega ao poder bancado pelo capital
+5:29 Hipervigilância digital e big techs
+6:19 Quem contrata a banda escolhe a música
+6:42 A invenção do petralha
+7:24 Globo News, jornalismo e publipost
+8:36 Por que ficou fácil fazer política vazia
+9:05 O grande acordo nacional
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Mortes e agressões nas ruas: ande junto, proteja-se (e o que fazer quando a família quase toda é...
+João Carvalho | 2026-12-23T00:01:31+00:00
+https://www.youtube.com/watch?v=jkmbXYZoAkQ
+Mortes e agressões nas ruas: ande junto, proteja-se (e o que fazer quando a família quase toda é bolsonarista)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## MIGUEL LAGO | Por que tempo livre é a grande luta da juventude? | 20 MINUTOS
+O Mundi | 2026-12-22T23:58:55+00:00
+https://www.youtube.com/watch?v=TMkuvNxqeBE
+Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os argumentos do livro que está lançando, Ministério do Tempo Livre: um manifesto, e debate por que a reivindicação pelo tempo livre e pelo direito à preguiça se tornou uma das principais bandeiras políticas da juventude contemporânea.
+
+A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
+
+#OperaMundi #20Minutos #MiguelLago #MinistérioDoTempoLivre #TempoLivre #Juventude #Trabalho #PolíticaBrasileira
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## O estudo que o Monark usou pra provar o governo mundial não prova nada disso #Shorts
 Filipe Boni | 2026-12-22T23:00:18+00:00
@@ -24,6 +206,211 @@ Assista o Vídeo Original Em: https://www.youtube.com/watch?v=6w_Tlcer7AI
 Canal Principal: https://www.youtube.com/@Filipe_Boni
 
 #Shorts
+
+## O Algoritmo Premia a Treta: Como Memes Ajudam a Construir Escolas Reais | João Carvalho
+João Carvalho | 2026-12-22T22:38:16+00:00
+https://www.youtube.com/watch?v=rFzpdBBFwfU
+Treta dá audiência? João Carvalho fala sobre algoritmo, clickbait, mensagem x mensageiro e como a audiência do canal ajuda a construir bibliotecas populares e apoiar comunidades.
+
+Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
+
+Capítulos:
+0:00 Treta dá audiência
+1:32 Descobrir o formato que funciona
+3:02 O jovem frustrado com a rede social
+3:41 Publi: Filmicca
+7:24 Clickbait
+8:57 Audiência pública e povos originários
+10:31 Bibliotecas populares e material escolar
+12:02 Mensageiro ou mensagem?
+13:32 Conteúdo mais básico e introdutório
+15:03 Fazer o trabalho apesar do algoritmo
+
+Olá jovens! 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Nietzsche, Tragédia Grega e Filosofia Trágica na Política: Debate com Quadrinhos na Sarjeta
+João Carvalho | 2026-12-22T22:38:06+00:00
+https://www.youtube.com/watch?v=i0hmSdYWBB0
+Olá jovens!
+
+Nietzsche, a tragédia grega e a filosofia trágica na política: educação estética, a briga entre Platão e a tragédia, o classicismo alemão, o espírito da época da treta, o pensamento trágico e a ideia de que o diálogo pode ser arrogante (O Óleo de Lorenzo). Debate com Quadrinhos na Sarjeta.
+
+Capítulos:
+0:00 Nietzsche e o classicismo alemão
+1:30 A briga antiga entre filosofia e poesia
+3:00 Educação estética e carnaval
+4:13 Publi: Desconfiômetro
+6:44 Redes sociais, ethos e arquitetura da atenção
+8:14 Pensamento trágico
+9:44 Arrogante e atrevida: O Óleo de Lorenzo
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Foucault, Deleuze e Mbembe: Crítica Marxista ao Pós-Colonial e ao Decolonial | João Carvalho
+João Carvalho | 2026-12-22T22:37:50+00:00
+https://www.youtube.com/watch?v=ywO4HG8fm1E
+Olá jovens!
+
+Crítica marxista a Foucault, Deleuze, Mbembe e ao pensamento pós-colonial e decolonial: o que Foucault faz a partir de Nietzsche, o lugar de Deleuze no século XX, o desligamento entre filósofos e militância, Hall e Mbembe, o decolonial como "revolução júnior" e a origem marxista-maóista de vários autores franceses.
+
+Capítulos:
+0:00 Foucault: arqueologia e política
+1:30 Foucault, Bourdieu e Deleuze
+2:23 Publi: Insider
+6:00 Nietzsche no século XIX, Deleuze no XX
+7:30 Mbembe e a influência de Fanon
+9:00 Autores pós-coloniais e o marxismo
+10:30 Stuart Hall, Mbembe e o decolonial
+12:00 Pensamento anti-eurocêntrico e Deleuze
+13:30 Fanon e Merleau-Ponty
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Manhua, Mangá e Quadrinhos Chineses: Pirataria, Mercado Mundial e o Domínio Japonês | João Carvalho
+João Carvalho | 2026-12-22T22:37:39+00:00
+https://www.youtube.com/watch?v=i4zSL1Unp-A
+Olá jovens!
+
+Manhua, mangá e quadrinhos chineses: pirataria, mercado mundial e o domínio japonês. A história dos quadrinhos na China, o mangá nos EUA e na França, o "mel" do mangá que lambuzou o mundo, e uma conversa sobre pichação, gangues e movimentos em Belo Horizonte e Florianópolis.
+
+Capítulos:
+0:00 Teste de maoísmo: você já leu manhua?
+1:30 Os manhuajia e os quadrinhos independentes na China
+3:00 Mangá na França e nos EUA: dois terços das livrarias
+4:01 Publi: Desconfiômetro
+6:44 Quadrinhos, violência e entretenimento
+7:14 Pichação e gangues em BH
+8:14 O documentário sobre pichação em São Paulo
+9:44 Cena local e Santa Catarina
+11:14 Belo Horizonte, passe livre e catracaço
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Brasileiro Vira Baterista de Banda Punk na China: Como Começou | React com Guhan
 João Carvalho | 2026-12-22T22:37:22+00:00
@@ -1700,7 +2087,7 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 
-## O IMPERIALISMO BRITÂNICO FOI IMPLACÁVEL (MAS NÃO COM TODOS) | Corte
+## O IMPÉRIO BRITÂNICO E A LÓGICA RACIAL DA COLONIZAÇÃO | Corte
 Ian Neves | 2026-12-21T19:52:31+00:00
 https://www.youtube.com/watch?v=pDS705cYlSM
 *Apoie o canal* :
@@ -3484,42 +3871,6 @@ Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, c
 ## THIAGO BRAGA |  O debate de rumos no Partido Comunista da China | 20 MINUTOS
 O Mundi | 2026-12-18T18:54:22+00:00
 https://www.youtube.com/watch?v=tn8qsKIB7EI
-Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os argumentos do livro que está lançando, Ministério do Tempo Livre: um manifesto, e debate por que a reivindicação pelo tempo livre e pelo direito à preguiça se tornou uma das principais bandeiras políticas da juventude contemporânea.
-
-A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
-
-#OperaMundi #20Minutos #MiguelLago #MinistérioDoTempoLivre #TempoLivre #Juventude #Trabalho #PolíticaBrasileira
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## MIGUEL LAGO | Por que tempo livre é a grande luta da juventude? | 20 MINUTOS
-O Mundi | 2026-12-18T18:52:14+00:00
-https://www.youtube.com/watch?v=TMkuvNxqeBE
 Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os argumentos do livro que está lançando, Ministério do Tempo Livre: um manifesto, e debate por que a reivindicação pelo tempo livre e pelo direito à preguiça se tornou uma das principais bandeiras políticas da juventude contemporânea.
 
 A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
