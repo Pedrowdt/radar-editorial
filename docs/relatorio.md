@@ -1,18 +1,170 @@
 # Radar Editorial
-Coleta UTC: 2026-12-24T06:05:18.666175+00:00
-Canais sem erro: 2/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-24T13:53:22.017755+00:00
+Canais sem erro: 14/14
+
+## Gasto público faz o Brasil crescer? Samuel Pessôa analisa
+O Mundi | 2026-12-24T13:00:21+00:00
+https://www.youtube.com/watch?v=kRzZliXEq0c
+O que fez o Brasil crescer nos governos Lula: o gasto público ou as reformas? Neste corte da entrevista a Breno Altman, gravada em setembro de 2026, Samuel Pessôa, anunciado em dezembro como novo secretário de Política Econômica da Fazenda, atribui o crescimento às reformas feitas nas gestões de Pedro Malan e Antônio Palocci. Ele também explica por que considera insustentável a política econômica de 2006 a 2014, enquanto Breno questiona se não é o crescimento que permite o ajuste das contas.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+SAMUEL PESSÔA | Conheça as ideias do novo secretário de Política Econômica de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nOryA588TmM
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Quem o mercado quer sacrificar para cortar gastos?
+José Kobori | 2026-12-24T11:00:20+00:00
+https://www.youtube.com/watch?v=uWyjo8Uhg_8
+Quem o mercado quer sacrificar para cortar gastos?
+
+## THIAGO BRAGA |  O debate de rumos no Partido Comunista da China | 20 MINUTOS
+O Mundi | 2026-12-24T00:37:37+00:00
+https://www.youtube.com/watch?v=tn8qsKIB7EI
+Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os argumentos do livro que está lançando, Ministério do Tempo Livre: um manifesto, e debate por que a reivindicação pelo tempo livre e pelo direito à preguiça se tornou uma das principais bandeiras políticas da juventude contemporânea.
+
+A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
+
+#OperaMundi #20Minutos #MiguelLago #MinistérioDoTempoLivre #TempoLivre #Juventude #Trabalho #PolíticaBrasileira
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Noite de dança, espetinho e famílias na praça: a vida real em Baicheng
+João Carvalho | 2026-12-24T00:01:04+00:00
+https://www.youtube.com/watch?v=vXwf6B0OlFY
+Noite de dança, espetinho e famílias na praça: a vida real em Baicheng
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Clint foi expulso da esquerda e da direita, e Engels explica por quê #Shorts
+Filipe Boni | 2026-12-24T00:00:32+00:00
+https://www.youtube.com/watch?v=mZDSR0ZUbUw
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=HiGWUHFBY9c
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
+
+## Lula tributou pouco os ricos? Samuel Pessôa analisa
+O Mundi | 2026-12-24T00:00:11+00:00
+https://www.youtube.com/watch?v=i5Bv2QbYJSA
+O governo Lula fez pouco esforço para tributar os ricos? É o que afirma o economista liberal Samuel Pessôa, anunciado em dezembro como novo secretário de Política Econômica da Fazenda, neste corte da entrevista a Breno Altman, gravada em setembro de 2026. Ele explica como uma arrecadação maior sobre o topo poderia elevar a poupança pública e derrubar os juros, mas se diz menos otimista que Breno sobre quanto é possível arrecadar. Nas perguntas do público, Pessôa também fala de crédito subsidiado, reforma do imposto de renda e da ação de Israel na Cisjordânia e em Gaza.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+SAMUEL PESSÔA | Conheça as ideias do novo secretário de Política Econômica de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nOryA588TmM
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Netanyahu pode derrubar o novo governo de Israel? - Os Altmans
+O Mundi | 2026-12-23T23:00:19+00:00
+https://www.youtube.com/watch?v=yuyqN0MkUYk
+Netanyahu tem força para derrubar o governo de Gadi Eisenkot? Neste corte, Breno Altman explica os dois caminhos para a queda de um governo em Israel, a moção de desconfiança e a não aprovação do orçamento, e por que a nova coalizão pode durar poucos meses. Ele também analisa a disputa pelo voto árabe, o papel dos colonos na Cisjordânia e os processos de corrupção contra Netanyahu.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+Fim da era Netanyahu: o que muda em Israel | OS ALTMANS https://youtube.com/live/1ftahc1JBiI
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## Por que a culinária brasileira muda tanto de região para região? - Thayla Godoy
 O Mundi | 2026-12-23T22:15:07+00:00
@@ -4410,42 +4562,6 @@ https://www.youtube.com/watch?v=FvuAOp4y_ck
 Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
 20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
 Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
-## THIAGO BRAGA |  O debate de rumos no Partido Comunista da China | 20 MINUTOS
-O Mundi | 2026-12-18T18:54:22+00:00
-https://www.youtube.com/watch?v=tn8qsKIB7EI
-Nesta edição ao vivo do 20 Minutos, no Opera Mundi, Miguel Lago apresenta os argumentos do livro que está lançando, Ministério do Tempo Livre: um manifesto, e debate por que a reivindicação pelo tempo livre e pelo direito à preguiça se tornou uma das principais bandeiras políticas da juventude contemporânea.
-
-A conversa discute a precarização e a sobrecarga do trabalho, a captura da vida cotidiana pela lógica produtivista e os caminhos para transformar a redução da jornada e a reconquista do descanso, do lazer e da convivência em pauta central da esquerda.
-
-#OperaMundi #20Minutos #MiguelLago #MinistérioDoTempoLivre #TempoLivre #Juventude #Trabalho #PolíticaBrasileira
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-
 
 🔔 Inscreva-se e ative o sininho
 👉 https://www.youtube.com/@omundi?sub_confirmation=1
