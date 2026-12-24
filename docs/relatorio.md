@@ -1,6 +1,18 @@
 # Radar Editorial
-Coleta UTC: 2026-12-23T22:56:25.083603+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-24T06:05:18.666175+00:00
+Canais sem erro: 2/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Por que a culinária brasileira muda tanto de região para região? - Thayla Godoy
 O Mundi | 2026-12-23T22:15:07+00:00
