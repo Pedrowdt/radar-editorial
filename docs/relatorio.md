@@ -1,6 +1,20 @@
 # Radar Editorial
-Coleta UTC: 2026-12-24T22:55:09.222953+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-25T06:00:11.270118+00:00
+Canais sem erro: 0/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+Samuel Borelli: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Gustavo Gaiofato: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## O que a SIMPLICIDADE de Jesus nos ensina? | Padre Fábio Marinho
 Cortes Podcast 3 Irmãos | 2026-12-24T22:00:39+00:00
