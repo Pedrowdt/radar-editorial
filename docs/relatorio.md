@@ -1,6 +1,493 @@
 # Radar Editorial
-Coleta UTC: 2026-12-25T13:46:58.230863+00:00
+Coleta UTC: 2026-12-25T22:55:39.403255+00:00
 Canais sem erro: 14/14
+
+## Quem realmente matou JESUS CRISTO?  | Sheik Ahmad Hawas e Rabino Ventura
+Cortes Podcast 3 Irmãos | 2026-12-25T22:00:26+00:00
+https://www.youtube.com/watch?v=u5m5Pi96UMA
+Episódio Completo:https://www.youtube.com/live/ldRNlyQj3j8
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## APRESENTADOR QUESTIONA PROFESSOR HOC SOBRE EUA SER A TERRA DA LIBERDADE
+Gustavo Gaiofato | 2026-12-25T21:30:25+00:00
+https://www.youtube.com/watch?v=w433c6fUwkg
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+## O PL ganhou dinheiro no Polymarket e fez crime eleitoral? 'Você sabe como funciona a democracia b...
+João Carvalho | 2026-12-25T21:01:59+00:00
+https://www.youtube.com/watch?v=3i60yZEg-_A
+O PL ganhou dinheiro no Polymarket e fez crime eleitoral? 'Você sabe como funciona a democracia burguesa'
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Plano Trabuco: o mercado quer tirar o poder do governo?
+José Kobori | 2026-12-25T21:00:07+00:00
+https://www.youtube.com/watch?v=eMpc6uK-fLE
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Plano Trabuco: o mercado quer tirar o poder do governo? Nesse trecho da entrevista ao canal @omundi, José Kobori analisa como a proposta de limitar constitucionalmente os gastos públicos pode restringir a autonomia do Executivo e comprometer a capacidade do Estado de promover o desenvolvimento econômico.
+
+Entrevista completa: https://www.youtube.com/live/FHP8Hyl9TpQ
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O que Jones Manoel mudaria no orçamento público?
+O Mundi | 2026-12-25T19:30:09+00:00
+https://www.youtube.com/watch?v=jwCOX2mibYg
+O que Jones Manoel faria diferente no orçamento público? Neste corte, ele explica suas críticas ao planejamento dos recursos públicos e apresenta as mudanças que defende para a política orçamentária.
+
+Confira os argumentos e comente: quais deveriam ser as prioridades do orçamento
+
+JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Como o calendário passou de 10 para 12 meses? | Padre Fábio Marinho
+Cortes Podcast 3 Irmãos | 2026-12-25T18:00:22+00:00
+https://www.youtube.com/watch?v=CcDTH7ny3FU
+Episódio Completo:https://www.youtube.com/live/yu3fuzwNy6c
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## A Selic poderia estar em 10%? Felipe Salto analisa
+O Mundi | 2026-12-25T17:00:01+00:00
+https://www.youtube.com/watch?v=EBKpunBfWZ8
+A taxa de juros poderia estar bem mais baixa? Neste corte da entrevista a Breno Altman, gravada em outubro de 2026, Felipe Salto, anunciado em dezembro como novo secretário do Tesouro Nacional, diz que houve erro de política monetária e que a Selic poderia estar ao redor de 10%. Ele defende que o Banco Central tenha também uma meta explícita de atividade econômica e propõe um ajuste fiscal gradual, em quatro anos, para abrir espaço à queda dos juros. Breno questiona: cortar gastos com a economia desacelerando não é um tiro no pé?
+
+Confira a análise e deixe sua opinião nos comentários.
+
+FELIPE SALTO | Conheça as ideias do novo secretário do Tesouro de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nPQESC3Vz1I
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Padre responde à acusação de HIPOCRISIA dentro da Igreja! | Padre Fábio Marinho
+Cortes Podcast 3 Irmãos | 2026-12-25T16:49:44+00:00
+https://www.youtube.com/watch?v=YO4tRh4OgBY
+Episódio Completo:https://www.youtube.com/live/yu3fuzwNy6c
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Como o feminismo negro ampliou o debate sobre o aborto? - Angela Boldrini
+O Mundi | 2026-12-25T16:00:07+00:00
+https://www.youtube.com/watch?v=hXMfdpwsWgI
+Como as feministas negras enxergavam a luta pelo direito ao aborto? Neste corte, a conversa explora essa perspectiva e debate por que essa pauta ia além dos direitos reprodutivos.
+
+Confira o debate e comente: o que essa visão acrescenta à discussão sobre os direitos das mulheres?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 ANGELA BOLDRINI | Está na hora de falar da legalização do aborto? | 20 MINUTOS https://youtube.com/live/O7jvhcYGMpc
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## O Lula vai para o enfrentamento ou conciliação 4.0? O Congresso da extrema direita e o Centrão qu...
+João Carvalho | 2026-12-25T15:00:54+00:00
+https://www.youtube.com/watch?v=hYl6woxn-Yo
+O Lula vai para o enfrentamento ou conciliação 4.0? O Congresso da extrema direita e o Centrão que virou 'Centrinho'
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Antropofagia, Japão e Brasil: Bataille no Mangá, Laclau e Apropriação Cultural | João Carvalho
+João Carvalho | 2026-12-25T15:00:08+00:00
+https://www.youtube.com/watch?v=1rj0tcUyprI
+Olá jovens!
+
+Antropofagia, Japão e Brasil: Bataille e Sade no mangá, o Manifesto Antropofágico de Oswald de Andrade, Japão antropofágico, Laclau e Mouffe, apropriação cultural e a cultura dos imigrantes no Sul. Debate com Quadrinhos na Sarjeta.
+
+Capítulos:
+0:00 Bataille e Sade no mangá
+1:30 Manifesto Antropofágico de Oswald de Andrade
+3:01 Publi: Desconfiômetro
+5:16 Perguntas do chat: Japão, imigração e cultura
+6:44 Cultura de imigrantes em Santa Catarina
+8:14 Laclau
+9:44 Laclau, Mouffe e apropriação cultural
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Li 200 Anos de Leis da Maconha e Achei Marmotagem
+Filipe Boni | 2026-12-25T15:00:00+00:00
+https://www.youtube.com/watch?v=PoPj4qyhYac
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Por que a maconha foi proibida no Brasil? A partir de um vídeo do Richard Rasmussen sobre cannabis medicinal, fui investigar quase 200 anos de legislação brasileira e encontrei uma contradição que atravessa o Império, a República, a ditadura e os dias atuais.
+
+Neste vídeo, analiso as leis da maconha desde 1830, quando a Câmara Municipal do Rio de Janeiro punia seu consumo com prisão, enquanto décadas depois médicos receitavam cigarros de cannabis para tratar asma.
+
+Investigo como a escravidão, o racismo, a desigualdade social e os interesses econômicos influenciaram a história da proibição da maconha no Brasil. Também explico como a legislação de Getúlio Vargas estabeleceu a farmácia como caminho legal de acesso à cannabis.
+
+## O que explica a derrota do PT? Jones Manoel avalia as eleições
+O Mundi | 2026-12-25T14:00:10+00:00
+https://www.youtube.com/watch?v=_3eG6Omdxd8
+O que explica a vitória da extrema direita e a derrota do PT nas eleições? Neste corte, Jones Manoel apresenta sua análise dos resultados e discute os desafios da esquerda brasileira diante desse cenário.
+
+Confira a avaliação e comente: o que mais pesou nesse resultado?
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## A ÚLTIMA LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
 Gustavo Gaiofato | 2026-12-25T12:07:15+00:00
@@ -2492,55 +2979,6 @@ Qual a sua análise sobre o estado atual da capital? Inscreva-se no canal para a
 6:25 A qualidade da água na torneira
 8:46 Aumento de tarifa e subsídios
 17:20 A hostilidade da metrópole
-
-## Antropofagia, Japão e Brasil: Bataille no Mangá, Laclau e Apropriação Cultural | João Carvalho
-João Carvalho | 2026-12-22T21:28:01+00:00
-https://www.youtube.com/watch?v=1rj0tcUyprI
-Olá jovens!
-
-Antropofagia, Japão e Brasil: Bataille e Sade no mangá, o Manifesto Antropofágico de Oswald de Andrade, Japão antropofágico, Laclau e Mouffe, apropriação cultural e a cultura dos imigrantes no Sul. Debate com Quadrinhos na Sarjeta.
-
-Capítulos:
-0:00 Bataille e Sade no mangá
-1:30 Manifesto Antropofágico de Oswald de Andrade
-3:01 Publi: Desconfiômetro
-5:16 Perguntas do chat: Japão, imigração e cultura
-6:44 Cultura de imigrantes em Santa Catarina
-8:14 Laclau
-9:44 Laclau, Mouffe e apropriação cultural
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Morreu Patrick Stewart: 'vida longa e próspera' ao capitão Picard, o professor Xavier
 João Carvalho | 2026-12-22T21:02:09+00:00
@@ -11225,42 +11663,6 @@ Deezer - https://3irmaos.in/deezer
 ______________________________________
 Convidado
 
-## O que Jones Manoel mudaria no orçamento público?
-O Mundi | 2026-12-10T19:09:27+00:00
-https://www.youtube.com/watch?v=jwCOX2mibYg
-O que Jones Manoel faria diferente no orçamento público? Neste corte, ele explica suas críticas ao planejamento dos recursos públicos e apresenta as mudanças que defende para a política orçamentária.
-
-Confira os argumentos e comente: quais deveriam ser as prioridades do orçamento
-
-JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
-
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
-
 ## Bolha da inteligência artificial: o alerta de José Kobori
 O Mundi | 2026-12-10T18:30:08+00:00
 https://www.youtube.com/watch?v=u1Vui8va4-g
@@ -13143,32 +13545,6 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 Convidado
-
-## O que explica a derrota do PT? Jones Manoel avalia as eleições
-O Mundi | 2026-12-08T13:23:49+00:00
-https://www.youtube.com/watch?v=_3eG6Omdxd8
-O que explica a vitória da extrema direita e a derrota do PT nas eleições? Neste corte, Jones Manoel apresenta sua análise dos resultados e discute os desafios da esquerda brasileira diante desse cenário.
-
-Confira a avaliação e comente: o que mais pesou nesse resultado?
-
-😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
-👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
-
-🔴 ASSISTA TAMBÉM 👉 JONES MANOEL | Chegou a hora e a vez da esquerda radical? | 20 MINUTOS https://youtube.com/live/D1E_0IahSOA
-
-🔴 SEJA MEMBRO DO CANAL 🔴 
-https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
-
-Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
-
-Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
-
-👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
-
-🤔 AFINAL, O QUE É A OPERA MUNDI?
-Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
 
 ## Jones Manoel ironiza tentativa de vender Trabuco como "banqueiro do bem"
 O Mundi | 2026-12-08T13:00:24+00:00
