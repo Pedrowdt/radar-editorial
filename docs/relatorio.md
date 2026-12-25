@@ -1,20 +1,136 @@
 # Radar Editorial
-Coleta UTC: 2026-12-25T06:00:11.270118+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-25T13:46:58.230863+00:00
+Canais sem erro: 14/14
+
+## A ÚLTIMA LIVE DA MANHÃZINHA - CONVERSA, REACT E MAIS
+Gustavo Gaiofato | 2026-12-25T12:07:15+00:00
+https://www.youtube.com/watch?v=DkYOWJTDmDA
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://amzn.to/4ANf74w
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato 
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+## “Falta coragem e falta condições políticas”: o Brasil refém do mercado?
+José Kobori | 2026-12-25T12:00:23+00:00
+https://www.youtube.com/watch?v=h6XoZQahRpU
+“Falta coragem e falta condições políticas”: o Brasil refém do mercado?
+
+## O João quer um deck de Commander dos Borgs de Star Trek: 'a resistência é fútil'
+João Carvalho | 2026-12-25T00:01:25+00:00
+https://www.youtube.com/watch?v=eX-K1Sgdgkk
+O João quer um deck de Commander dos Borgs de Star Trek: 'a resistência é fútil'
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Por que o Brasil investe tão pouco? Felipe Salto analisa
+O Mundi | 2026-12-25T00:00:04+00:00
+https://www.youtube.com/watch?v=jERf0Kdkisc
+O ajuste fiscal vai pesar sempre sobre os mais pobres? Neste corte da entrevista a Breno Altman, gravada em outubro de 2026, Felipe Salto, anunciado em dezembro como novo secretário do Tesouro Nacional, defende começar "pelo andar de cima", com corte de benefícios tributários e mais imposto sobre os ricos, mas sustenta que o gasto público também precisa crescer menos. Breno pergunta por que não apostar no investimento público e no crescimento para reduzir o peso da dívida. Os dois também debatem o modelo da China, as emendas parlamentares, o Fundeb e a proposta de elevar a meta de inflação de 3% para 4%.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+FELIPE SALTO | Conheça as ideias do novo secretário do Tesouro de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nPQESC3Vz1I
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Os pisos da saúde e da educação devem mudar? Samuel Pessôa analisa
+O Mundi | 2026-12-24T23:00:31+00:00
+https://www.youtube.com/watch?v=GrHkKmGtAJw
+Os pisos constitucionais de saúde e educação devem crescer mais devagar? Neste corte da entrevista a Breno Altman, gravada em setembro de 2026, Samuel Pessôa, anunciado em dezembro como novo secretário de Política Econômica da Fazenda, defende trocar o indexador dos pisos pelo do arcabouço fiscal e diz que o problema da educação é de gestão. Breno contesta: como melhorar o ensino com menos recursos? Os dois também debatem política industrial, os casos de Embraer, Embrapa e Petrobras, a desindustrialização do Brasil e o modelo de crescimento da China.
+
+Confira a análise e deixe sua opinião nos comentários.
+
+SAMUEL PESSÔA | Conheça as ideias do novo secretário de Política Econômica de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nOryA588TmM
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## O Brasil está quebrado? Felipe Salto analisa
+O Mundi | 2026-12-24T23:00:28+00:00
+https://www.youtube.com/watch?v=HVAgmoGrgNk
+O Brasil está quebrado? Neste corte da entrevista a Breno Altman, gravada em outubro de 2026, Felipe Salto, anunciado em dezembro como novo secretário do Tesouro Nacional, afirma que o país não vive uma crise de solvência, mas defende que o gasto público cresça menos que o PIB. Ele também critica o "terrorismo" em torno da meta de inflação e propõe rever os benefícios tributários e limitar o crescimento dos pisos de saúde e educação. Breno questiona: como melhorar os serviços públicos e a infraestrutura com menos recursos?
+
+Confira a análise e deixe sua opinião nos comentários.
+
+FELIPE SALTO | Conheça as ideias do novo secretário do Tesouro de Lula | 20 MINUTOS https://www.youtube.com/watch?v=nPQESC3Vz1I
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## O que a SIMPLICIDADE de Jesus nos ensina? | Padre Fábio Marinho
 Cortes Podcast 3 Irmãos | 2026-12-24T22:00:39+00:00
