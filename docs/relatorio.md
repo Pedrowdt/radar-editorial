@@ -1,20 +1,305 @@
 # Radar Editorial
-Coleta UTC: 2026-12-26T05:53:37.373025+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-26T13:03:26.178497+00:00
+Canais sem erro: 14/14
+
+## O povo queria manter a URSS, mas ela acabou!
+O Mundi | 2026-12-26T13:01:10+00:00
+https://www.youtube.com/watch?v=r5yP4f8tEXM
+O povo votou para ficar, mas os líderes decidiram acabar. 
+
+Em março de 1991, a maioria dos votantes das 9 repúblicas participantes disse SIM à preservação da União Soviética. Mesmo assim, em 26 de dezembro do mesmo ano, a bandeira soviética já não tremulava mais no Kremlin.
+
+Entenda como a crise econômica, a Perestroika e a Glasnost aceleraram o fim da URSS!
+
+#URSS #UniaoSovietica #Gorbachev #Perestroika #Glasnost #FatosHistoricos #Shorts #shorts
+
+## Qual é a diferença entre CURSO e MENTORIA? | Jonas Kaz
+Cortes Podcast 3 Irmãos | 2026-12-26T11:49:04+00:00
+https://www.youtube.com/watch?v=D40egXIpzEE
+Episódio Completo:https://youtube.com/live/UVHihOC7aqY
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+INSIDER 
+
+https://creators.insiderstore.com.br/3IRMAOS
+Use o cupom 3IRMAOS e garanta condições especiais e os melhores preços na Insider! #insiderstore 
+Instagram: @insiderstore 
+
+A INSIDER apoia o diálogo democrático e acredita na liberdade de expressão. Nossa participação tem caráter exclusivamente comercial e não representa apoio a candidatos, partidos ou posicionamentos políticos.
+____________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+Convidado
+
+## Fuga de capitais: o Brasil precisa mesmo ter medo do mercado?
+José Kobori | 2026-12-26T11:00:36+00:00
+https://www.youtube.com/watch?v=cllr3GVdGEg
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+https://josekobori.substack.com/
+
+O mercado sempre pede mais: até quando o Brasil vai ceder? Nesse trecho da entrevista ao canal @SindiBancáriosNH, José Kobori analisa a chantagem do mercado financeiro, a ameaça de fuga de capitais e a capacidade do Estado brasileiro de enfrentar essas pressões.
+
+Entrevista completa: https://www.youtube.com/watch?v=gtm-ixYMzHY
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O Trump é 'Israel primeiro', mas antes de tudo é Trump: um egotístico que não gosta de perdedores...
+João Carvalho | 2026-12-26T00:01:08+00:00
+https://www.youtube.com/watch?v=55jogvpy8N4
+O Trump é 'Israel primeiro', mas antes de tudo é Trump: um egotístico que não gosta de perdedores (e os Bolsonaro são perdedores)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## SAMUEL SADAMM | Por que a esquerda perde espaço nas periferias? | 20 MINUTOS
+O Mundi | 2026-12-25T23:52:10+00:00
+https://www.youtube.com/watch?v=FvuAOp4y_ck
+💛 APOIE O JORNALISMO INDEPENDENTE
+Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA OS CORTES
+Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
+20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## VOCÊ SE DIZ CRISTÃO, MAS TEM ÓDIO DO PRÓXIMO
+Cortes Podcast 3 Irmãos | 2026-12-25T23:31:45+00:00
+https://www.youtube.com/watch?v=cxjOkHcj1t0
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Honório Augustodunense: o autor sem nome do best-seller da Idade Média (Elucidarium) | João Carvalho
+João Carvalho | 2026-12-25T23:30:09+00:00
+https://www.youtube.com/watch?v=Ih3_u0AxKhY
+Olá jovens!
+
+Quem escreveu o Elucidarium, o manual de perguntas e respostas que formou padres na Europa por uns 400 anos e foi traduzido do nórdico antigo ao dialeto de Milão? O autor escondeu o próprio nome, provavelmente com medo de ser acusado de heresia, e séculos depois o inquisidor Nicolau Eymerich de fato atacou o livro. Neste vídeo eu conto a investigação sobre Honório Augustodunense, tema da minha dissertação de mestrado: as teses sobre o nome (Autun, Cantuária, a colina de Carlos Magno e a "igreja da altura imperial" de Regensburgo), os manuscritos que o chamam de Henrique, a hipótese de que fosse parente de Santo Anselmo, a viagem na comitiva da princesa Matilde, as 22 obras (da Imago Mundi à Clavis Physicae que chegou a Hildegarda de Bingen) e por que o livro mais simples venceu os grandes teólogos. Mini-aula animada nº 5, que fecha a série do Elucidarium (as anteriores: o Diabo, o fim do mundo, o inferno e o paraíso, e o celibato).
+
+Capítulos:
+0:00 Introdução: o guia da série
+0:37 Um livro que atravessou a Europa
+1:39 Por que esconder o nome?
+2:36 Um nome que ninguém entende
+3:52 A igreja da altura do palácio
+4:48 Henrique ou Honório?
+5:53 Um parente de Santo Anselmo?
+7:01 Na comitiva de uma noiva
+7:57 Vinte e duas obras
+9:10 Abel e Caim: o papa e o imperador
+9:56 Por que o mais simples venceu
+10:43 Conclusão
+
+Fontes:
+- CARVALHO, João Rafael Chio Serra. Dissertação de mestrado, cap. 1 "Carreira e Obra".
+- Honório Augustodunense, Elucidarium; De Luminaribus Ecclesiae; Imago Mundi; Summa Gloria (PL 172; MGH, Libelli de Lite III).
+- FLINT, Valerie I. J. Ideas in the Medieval West; Honorius Augustodunensis (Authors of the Middle Ages).
+- LEFÈVRE, Yves. L'Elucidarium et les Lucidaires (1954), com o Elucidarius Elucidarii de Nicolau Eymerich.
+- ENDRES, J. A. Honorius Augustodunensis (1906); SANFORD, Eva M. "Honorius, Presbyter and Scholasticus" (Speculum, 1948).
+- FIRCHOW, Evelyn S. The Old Norse Elucidarius (1992); INNOCENTI, M. Degli. L'Elucidario in antico milanese (1984).
+
+
+Imagens: pinturas, gravuras e manuscritos em domínio público ou CC0 via Wikimedia Commons — Crônica de Nuremberg (Ratisbona), Albrecht Dürer (Carlos Magno), Gustave Doré (Caim e Abel), mapa T-O de Günther Zainer, Bayerische Staatsbibliothek (Clm 536), Directorium Inquisitorum (BEIC), Crônica de Saint-Denis, Lucidarius sueco e outros. Fotos com licença livre: Alte Kapelle (Klaus Bärwinkel, CC BY-SA 4.0), Abadia de Lambach (Carsten Steger, CC BY-SA 4.0), Blaubeuren (Andreas Praefcke, CC BY 3.0), Henrique V (CC BY-SA 4.0), Hildegarda, Liber divinorum operum (Wellcome Collection, CC BY 4.0). Retrato de Honório Augustodunense (St. Gallen, Cod. Sang. 1075): foto de Gennadii Saus i Segura (CC BY-SA 4.0). 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Quem realmente matou JESUS CRISTO?  | Sheik Ahmad Hawas e Rabino Ventura
 Cortes Podcast 3 Irmãos | 2026-12-25T22:00:26+00:00
@@ -5540,36 +5825,6 @@ https://www.youtube.com/watch?v=iz12I7n_wyQ
 Somos capazes de se unir e de entender as contradições de classe, mesmo que sejam em pautas limitadas. A luta é de todos e deve ser construída.
 
 Continue contribuindo com a campanha de arrecadação do MLB através do pix natalsemfome@gmail.com
-
-## SAMUEL SADAMM | Por que a esquerda perde espaço nas periferias? | 20 MINUTOS
-O Mundi | 2026-12-18T18:55:42+00:00
-https://www.youtube.com/watch?v=FvuAOp4y_ck
-💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
-20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
-
-🔔 Inscreva-se e ative o sininho
-👉 https://www.youtube.com/@omundi?sub_confirmation=1
-
-VEJA OS CORTES
-Os Altmans 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLi5x_E2CbbRZHjop1TwmhKF
-20 Minutos 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
-
-⭐ SEJA MEMBRO DO CANAL
-👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
-
-💸 APOIE VIA PIX
-Chave: apoie@operamundi.com.br
-Última Instância Editorial Ltda.
-
-📲 SIGA OPERA MUNDI
-WhatsApp 👉 https://omundi.news/whatsapp
-BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
-Site 👉 https://operamundi.uol.com.br
-
-🌎 O QUE É OPERA MUNDI
-Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## Qual é a cidade mais CATÓLICA do Brasil? | Francisco Figueiredo e Bruno Couto
 Cortes Podcast 3 Irmãos | 2026-12-18T18:00:32+00:00
