@@ -1,6 +1,453 @@
 # Radar Editorial
-Coleta UTC: 2026-12-27T13:17:21.268717+00:00
+Coleta UTC: 2026-12-27T22:16:47.237056+00:00
 Canais sem erro: 14/14
+
+## Vice-prefeito de SP revela os bastidores da administração municipal | Coronel Mello Araujo
+Cortes Podcast 3 Irmãos | 2026-12-27T22:00:03+00:00
+https://www.youtube.com/watch?v=v5Cw1iL_eV4
+Episódio Completo:https://www.youtube.com/live/q3OqJgbYM5M
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Brasileiro Preso na China: Punk, Censura e Trabalho Alienado | React com Guhan
+João Carvalho | 2026-12-27T21:30:09+00:00
+https://www.youtube.com/watch?v=B5yQYpRGrsg
+Olá jovens!
+
+Alê é baterista do Dirty Fingers, banda punk de Xangai, e é o brasileiro preso na China depois que a banda cresceu. Com o Guhan, reajo à entrevista em que o próprio Alê conta o caso: o aviso do adido cultural ("se forem presos, não liguem pra nós"), o direito de avisar o consulado, por que não ligar evitou a deportação e como a censura testa toda banda de contracultura que faz sucesso. No meio do caminho, o que uma banda contra a produtividade tem a ver com trabalho alienado em Marx.
+
+Capítulos:
+0:00 Quem é o Alê, o brasileiro da banda punk chinesa
+0:26 O aviso do adido cultural: vocês serão presos
+2:20 Quando o governo chinês começa a prestar atenção
+3:18 Uma semana preso na China
+4:17 Como brasileiros são presos nos Estados Unidos
+4:32 Publi: Filmicca
+8:48 Não ligar para o consulado evitou a deportação
+9:52 E gringo preso no Brasil?
+10:37 Filmicca: um ano de cinema por R$ 99
+13:26 Dirty Fingers: uma banda contra a produtividade
+14:16 Trabalho alienado e não alienado em Marx
+17:23 Como a censura testa as bandas na China
+19:33 Banda de contracultura grande acaba presa
+20:04 Marcelo D2, Planet Hemp e o Brasil
+ 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Existiria BILIONÁRIO sem o ESTADO? Tive que AJUDAR O LIBERAL a debater
+Elias Jabbour | 2026-12-27T21:06:32+00:00
+https://www.youtube.com/watch?v=s1EQaH_T6Fk
+Um dos blocos no debate com 20 liberais no Spectrum.
+
+Vídeo completo: https://www.youtube.com/watch?v=A4swgb-TcrI&t=3907s
+
+## O factoide das embaixadas: "sempre fomos colônia, é só mais uma intervenção"
+João Carvalho | 2026-12-27T21:01:10+00:00
+https://www.youtube.com/watch?v=csqqXnOMivc
+O factoide das embaixadas: "sempre fomos colônia, é só mais uma intervenção"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Joice Hasselmann deve desculpas a Dilma? Veja o que ela diz
+O Mundi | 2026-12-27T20:00:08+00:00
+https://www.youtube.com/watch?v=g7lV6Y3wdNQ
+Joice Hasselmann deve desculpas a Dilma Rousseff? Neste corte, ela responde à pergunta e comenta suas posições do passado, em uma conversa sobre críticas e possíveis injustiças contra Dilma.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JOICE HASSELMANN | O bolsonarismo visto de dentro | 20 MINUTOS https://youtube.com/live/fKCnWL_CiR8
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Joice Hasselmann conta como o antipetismo impulsionou Bolsonaro
+O Mundi | 2026-12-27T18:00:09+00:00
+https://www.youtube.com/watch?v=aapvYj8xVlI
+Joice Hasselmann deve desculpas a Dilma Rousseff? Neste corte, ela responde à pergunta e comenta suas posições do passado, em uma conversa sobre críticas e possíveis injustiças contra Dilma.
+
+Confira a resposta e conte nos comentários o que você acha.
+
+😎 Inscreva-se para receber tudo sobre os nossos conteúdos!
+👉 (https://www.youtube.com/@omundi?sub_confirmation=1)
+
+🔴 ASSISTA TAMBÉM 👉 JOICE HASSELMANN | O bolsonarismo visto de dentro | 20 MINUTOS https://youtube.com/live/fKCnWL_CiR8
+
+🔴 SEJA MEMBRO DO CANAL 🔴 
+https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+Receba as notícias e análises de Opera Mundi no seu WhatsApp! Siga nosso canal https://omundi.news/whatsapp
+
+Siga Opera Mundi no 🦋BlueSky: https://bsky.app/profile/operamundi.bsky.social
+
+Quer contribuir com Opera Mundi via PIX? Nossa chave é apoie@operamundi.com.br (Razão Social: Última Instância Editorial Ltda.). Desde já agradecemos!  
+
+👉 Assine Opera Mundi: http://www.operamundi.com.br/apoio 
+
+🤔 AFINAL, O QUE É A OPERA MUNDI?
+Opera Mundi é um canal de notícias, reportagens especiais e análises críticas sobre os principais acontecimentos do mundo. Fundado em 2008, Opera Mundi informa sobre o mundo a partir de uma perspectiva brasileira e sul-americana. É o canal dos programas de entrevistas "20 Minutos" e o programa de debate "Rodamundo". Também traz entrevistas e reportagens especiais realizadas pela equipe do site www.operamundi.com.br
+
+## Ricardo Nunes está apoiando seu vice no combate à CORRUPÇÃO? | Coronel Mello Araujo
+Cortes Podcast 3 Irmãos | 2026-12-27T18:00:01+00:00
+https://www.youtube.com/watch?v=M_Rc6DLpTuU
+Episódio Completo:https://www.youtube.com/live/q3OqJgbYM5M
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## O erro político de dialogar com o MBL: a votação do Renan e o PCdoB do Elias
+João Carvalho | 2026-12-27T15:00:51+00:00
+https://www.youtube.com/watch?v=6IcSiaaZsSI
+O erro político de dialogar com o MBL: a votação do Renan e o PCdoB do Elias
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Fui Ver Quem Ganha Se o Trump Atacar Cuba e Achei Uma Papelaria
+Filipe Boni | 2026-12-27T15:00:39+00:00
+https://www.youtube.com/watch?v=2pNTwmBuRfc
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Todo mundo está discutindo se Donald Trump vai atacar Cuba. Eu fui investigar quem tem dinheiro a receber da ilha caso o governo cubano caia. E acabei encontrando uma papelaria americana.
+
+Neste vídeo, analiso uma lista oficial de 109 páginas do Departamento de Justiça dos Estados Unidos, que reúne milhares de reivindicações financeiras relacionadas às propriedades nacionalizadas após a Revolução Cubana. Entre os nomes estão Coca-Cola, ExxonMobil, Texaco, Colgate e Warner Bros.
+
+## É Possível Ser Antissistema Dentro da Rede? Foucault, Panóptico e a Visão de Perto x de Longe
+João Carvalho | 2026-12-27T15:00:08+00:00
+https://www.youtube.com/watch?v=Pu7Z-0Nvgrk
+Olá jovens!
+
+É possível ser antissistema dentro da rede? Panóptico, forma partido, postura trágica x derrotismo ("botar a mão na merda"), visão de perto x de longe (Hegel), crítica e autocrítica, transversalidade e "luta de classes vira jardinagem". Debate com Quadrinhos na Sarjeta.
+
+Capítulos:
+0:00 Estar no centro da atenção e a antropofagia
+1:30 Forma partido e construção coletiva
+3:00 O herói trágico: fracassar sem desistir
+3:25 Publi: Desconfiômetro
+6:44 Materialidade, Heidegger e o que não podemos deixar de tentar
+8:14 Derrotismo x postura trágica
+9:44 Aliança tática, trágica ou estratégica
+11:14 Perto x longe: ver o desenho e o pigmento
+12:44 Transversalidade e luta de classes
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Os casos de CORRUPÇÃO nas secretarias de São Paulo | Coronel Mello Araujo
+Cortes Podcast 3 Irmãos | 2026-12-27T14:00:25+00:00
+https://www.youtube.com/watch?v=oZ2B9PxjqXI
+Episódio Completo:https://www.youtube.com/live/q3OqJgbYM5M
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
 
 ## Até onde vão os cortes no BPC?
 José Kobori | 2026-12-27T12:00:06+00:00
@@ -740,10 +1187,13 @@ O Trump é 'Israel primeiro', mas antes de tudo é Trump: um egotístico que nã
 ## SAMUEL SADAMM | Por que a esquerda perde espaço nas periferias? | 20 MINUTOS
 O Mundi | 2026-12-25T23:52:10+00:00
 https://www.youtube.com/watch?v=FvuAOp4y_ck
+Nesta edição do programa 20 Minutos, no Opera Mundi, o jornalista Breno Altman entrevista Samuel Sadamm, "um antropólogo da quebrada", para debater por que a esquerda vem perdendo espaço nas periferias brasileiras.   A conversa analisa as mudanças sociais, culturais e econômicas que transformaram o cotidiano nas quebradas nos últimos anos e examina os limites da linguagem, da atuação territorial e das práticas tradicionais do campo progressista. Em pauta, o avanço do conservadorismo nesses espaços, as novas dinâmicas de sociabilidade popular e os caminhos para reconstruir vínculos concretos, escuta e organização política junto à população periférica.#OperaMundi #20Minutos #BrenoAltman #SamuelSadamm #Periferias #Esquerda #Antropologia #PolíticaBrasileira
+
+
 💛 APOIE O JORNALISMO INDEPENDENTE
-Os Altmans 👉 https://operamundi.uol.com.br/apoio?utm_campaign=OsAltmans&utm_medium=social&utm_source=youtube
+
 20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
-Rodamundo 👉 https://operamundi.uol.com.br/apoio?utm_campaign=Rodamundo&utm_medium=social&utm_source=youtube
+
 
 🔔 Inscreva-se e ative o sininho
 👉 https://www.youtube.com/@omundi?sub_confirmation=1
@@ -3496,63 +3946,6 @@ ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre
 
 #JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
-## Brasileiro Preso na China: Punk, Censura e Trabalho Alienado | React com Guhan
-João Carvalho | 2026-12-22T22:36:30+00:00
-https://www.youtube.com/watch?v=B5yQYpRGrsg
-Olá jovens!
-
-Alê é baterista do Dirty Fingers, banda punk de Xangai, e é o brasileiro preso na China depois que a banda cresceu. Com o Guhan, reajo à entrevista em que o próprio Alê conta o caso: o aviso do adido cultural ("se forem presos, não liguem pra nós"), o direito de avisar o consulado, por que não ligar evitou a deportação e como a censura testa toda banda de contracultura que faz sucesso. No meio do caminho, o que uma banda contra a produtividade tem a ver com trabalho alienado em Marx.
-
-Capítulos:
-0:00 Quem é o Alê, o brasileiro da banda punk chinesa
-0:26 O aviso do adido cultural: vocês serão presos
-2:20 Quando o governo chinês começa a prestar atenção
-3:18 Uma semana preso na China
-4:17 Como brasileiros são presos nos Estados Unidos
-4:32 Publi: Filmicca
-8:48 Não ligar para o consulado evitou a deportação
-9:52 E gringo preso no Brasil?
-10:37 Filmicca: um ano de cinema por R$ 99
-13:26 Dirty Fingers: uma banda contra a produtividade
-14:16 Trabalho alienado e não alienado em Marx
-17:23 Como a censura testa as bandas na China
-19:33 Banda de contracultura grande acaba presa
-20:04 Marcelo D2, Planet Hemp e o Brasil
- 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
 ## O que outros COMUNISTAS pensam sobre o livro de Thiago Braga? | Gustavo Machado
 Cortes Podcast 3 Irmãos | 2026-12-22T22:00:29+00:00
 https://www.youtube.com/watch?v=yU4fWiUB9YI
@@ -3633,57 +4026,6 @@ Deezer - https://3irmaos.in/deezer
  
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
-
-## É Possível Ser Antissistema Dentro da Rede? Foucault, Panóptico e a Visão de Perto x de Longe
-João Carvalho | 2026-12-22T21:53:12+00:00
-https://www.youtube.com/watch?v=Pu7Z-0Nvgrk
-Olá jovens!
-
-É possível ser antissistema dentro da rede? Panóptico, forma partido, postura trágica x derrotismo ("botar a mão na merda"), visão de perto x de longe (Hegel), crítica e autocrítica, transversalidade e "luta de classes vira jardinagem". Debate com Quadrinhos na Sarjeta.
-
-Capítulos:
-0:00 Estar no centro da atenção e a antropofagia
-1:30 Forma partido e construção coletiva
-3:00 O herói trágico: fracassar sem desistir
-3:25 Publi: Desconfiômetro
-6:44 Materialidade, Heidegger e o que não podemos deixar de tentar
-8:14 Derrotismo x postura trágica
-9:44 Aliança tática, trágica ou estratégica
-11:14 Perto x longe: ver o desenho e o pigmento
-12:44 Transversalidade e luta de classes
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## Por que a Coreia foi dividida? (parte 2): ocupação japonesa, paralelo 38 e guerra | Lucas Rubio
 João Carvalho | 2026-12-22T21:30:10+00:00
