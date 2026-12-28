@@ -1,6 +1,20 @@
 # Radar Editorial
-Coleta UTC: 2026-12-27T22:16:47.237056+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-28T06:33:47.498797+00:00
+Canais sem erro: 0/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+Samuel Borelli: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Gustavo Gaiofato: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Vice-prefeito de SP revela os bastidores da administração municipal | Coronel Mello Araujo
 Cortes Podcast 3 Irmãos | 2026-12-27T22:00:03+00:00
