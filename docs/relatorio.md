@@ -1,6 +1,19 @@
 # Radar Editorial
-Coleta UTC: 2026-12-28T22:28:20.330535+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-29T07:07:43.335130+00:00
+Canais sem erro: 1/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Gustavo Gaiofato: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Como é a VIDA SOCIAL de Michelle? | Michelle Brea Soares
 Cortes Podcast 3 Irmãos | 2026-12-28T22:00:26+00:00
