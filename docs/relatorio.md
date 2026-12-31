@@ -1,6 +1,20 @@
 # Radar Editorial
-Coleta UTC: 2026-12-30T23:46:14.265188+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2026-12-31T06:22:23.117807+00:00
+Canais sem erro: 0/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+Samuel Borelli: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Gustavo Gaiofato: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Foucault, Deleuze e Mbembe: Crítica Marxista ao Pós-Colonial e ao Decolonial | João Carvalho
 João Carvalho | 2026-12-30T21:30:09+00:00
