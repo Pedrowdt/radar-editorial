@@ -1,20 +1,469 @@
 # Radar Editorial
-Coleta UTC: 2026-12-31T06:22:23.117807+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2026-12-31T19:51:00.748193+00:00
+Canais sem erro: 14/14
+
+## Quem realmente MANDA na Rússia? |  Levy Bombarda
+Cortes Podcast 3 Irmãos | 2026-12-31T18:00:33+00:00
+https://www.youtube.com/watch?v=jaP4wI6veJ0
+Episódio Completo:https://www.youtube.com/live/hGq468rxYJo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Cuba está se dolarizando? Frei Betto analisa
+O Mundi | 2026-12-31T18:00:30+00:00
+https://www.youtube.com/watch?v=OSO1Qo509_0
+Cuba está se dolarizando? Neste corte da entrevista a Breno Altman, exibida em 13 de julho de 2026, Frei Betto, escritor e teólogo, responde: "Sem dúvida nenhuma". Ele conta como a conta do restaurante já vem em pesos, dólar e euro, e por que um dólar vale 24 pesos no hotel e 550 na rua. Betto também explica como o bloqueio dos Estados Unidos afasta os bancos da ilha, fala do êxodo de jovens cubanos, inclusive para o Brasil, e do risco de as reformas aumentarem a desigualdade. Sobre a alimentação, resume: "O cubano não tem fome, mas tem muito apetite".
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 REFORMA ECONÔMICA EM CUBA ABRE PORTAS AO LIVRE MERCADO | FREI BETTO | PROGRAMA 20 MINUTOS https://www.youtube.com/watch?v=hGtBRjXdu5E
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Trump pode atacar Cuba? Robinson Farinazzo analisa
+O Mundi | 2026-12-31T16:00:37+00:00
+https://www.youtube.com/watch?v=O1mt16QAckY
+Trump pode atacar Cuba? Neste corte da entrevista a Breno Altman, exibida em 23 de novembro de 2026, Robinson Farinazzo, comandante da reserva da Marinha e analista militar, vê risco de uma operação dos Estados Unidos contra a ilha até janeiro, antes da posse dos democratas. Mas ele alerta: "Cuba não é Venezuela". Farinazzo explica por que uma ação ali seria mais complicada, avalia o que Trump aprendeu com a derrota no Irã e comenta a relação com o Brasil depois da reeleição de Lula: para ele, Trump "vai ter que engolir".
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 ROBINSON FARINAZZO | As Forças Armadas e a indústria de defesa no governo Lula | 20 MINUTOS https://www.youtube.com/watch?v=JlTQiPlG67I
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## FÃ DO MISES QUIS ME ENSINAR ECONOMIA: ele refutou Marx???
+Elias Jabbour | 2026-12-31T15:30:50+00:00
+https://www.youtube.com/watch?v=593ysLviSnQ
+Um dos blocos no debate com 20 liberais no Spectrum.
+
+Vídeo completo: https://www.youtube.com/watch?v=A4swgb-TcrI&t=3907s
+
+## Organização se diz de esquerda mas é transfóbica? "Vai ter cobrança"
+João Carvalho | 2026-12-31T15:00:41+00:00
+https://www.youtube.com/watch?v=c23DQ7rlzdo
+Organização se diz de esquerda mas é transfóbica? "Vai ter cobrança"
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Curso de Traição | Aula Aberta: A Arquitetura da Traição
+Filipe Boni | 2026-12-31T15:00:11+00:00
+https://www.youtube.com/watch?v=-u7ogcE-E0s
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Fui convidado pela coordenação do prestigiado Curso de Traição do Samuel Sadamm para ministrar uma aula aberta do módulo de Arquitetura. A coordenação, inclusive, ainda não foi informada da minha contratação.
+
+Nesta aula, investigo a arquitetura dos motéis brasileiros, a história de sua expansão durante a ditadura militar e a maneira como nossas casas foram projetadas para oferecer (ou negar) privacidade.
+
+## Nietzsche, Tragédia Grega e Filosofia Trágica na Política: Debate com Quadrinhos na Sarjeta
+João Carvalho | 2026-12-31T15:00:08+00:00
+https://www.youtube.com/watch?v=i0hmSdYWBB0
+Olá jovens!
+
+Nietzsche, a tragédia grega e a filosofia trágica na política: educação estética, a briga entre Platão e a tragédia, o classicismo alemão, o espírito da época da treta, o pensamento trágico e a ideia de que o diálogo pode ser arrogante (O Óleo de Lorenzo). Debate com Quadrinhos na Sarjeta.
+
+Capítulos:
+0:00 Nietzsche e o classicismo alemão
+1:30 A briga antiga entre filosofia e poesia
+3:00 Educação estética e carnaval
+4:13 Publi: Desconfiômetro
+6:44 Redes sociais, ethos e arquitetura da atenção
+8:14 Pensamento trágico
+9:44 Arrogante e atrevida: O Óleo de Lorenzo
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Rússia x Ucrânia: os perigos da bebida no front |  Levy Bombarda
+Cortes Podcast 3 Irmãos | 2026-12-31T14:00:35+00:00
+https://www.youtube.com/watch?v=pziQqn_ym20
+Episódio Completo:https://www.youtube.com/live/hGq468rxYJo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Os EUA vão atacar Cuba? Miguel Díaz-Canel analisa
+O Mundi | 2026-12-31T13:00:00+00:00
+https://www.youtube.com/watch?v=os5EntRhRb8
+Os Estados Unidos vão atacar Cuba? Neste corte da entrevista a Breno Altman, gravada em Havana e exibida em 21 de abril de 2026, Miguel Díaz-Canel, presidente de Cuba, avalia o risco de uma intervenção militar na ilha. Ele cita a agressão à Venezuela, a guerra com o Irã e a retórica de que "Cuba é a próxima" e diz que, nas condições atuais, "é possível que tentem agredir Cuba". Díaz-Canel explica a concepção defensiva da "guerra de todo o povo" e afirma que o país não promove a guerra, mas não a teme se tiver que defender a revolução. Ainda assim, propõe diálogo e cooperação com Washington em temas como narcotráfico, migração e meio ambiente.
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 MIGUEL DÍAZ-CANEL: PRESIDENTE DE CUBA RESPONDE À AMEAÇA DE TRUMP | PROGRAMA 20 MINUTOS https://www.youtube.com/watch?v=ac0HEHNbUlE
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## RETROSPECTIVA OPERA MUNDI 2026: Os acontecimentos que marcaram o Brasil e o mundo!
+O Mundi | 2026-12-31T12:05:07+00:00
+https://www.youtube.com/watch?v=A7fTL52eDP4
+O ano de 2026 foi repleto de grandes acontecimentos no Brasil e no mundo. Fatos que entraram para a história!
+
+Opera Mundi publicou diariamente as notícias que despertaram debates, geraram repercussão e marcaram diferentes momentos deste ano. 
+
+Qual notícia destacaria neste 2026?
+
+Compartilhe este vídeo e marque alguém que acompanhou tudo de Opera Mundi com você!
+
+Agradecemos o apoio ao nosso jornalismo. Em 2027 seguimos juntos, Opera Munders!
+
+#Opera Mundi #Retrospectiva2026 #Notícias2026 #Jornalismo #Brasil #Mundo #Política #Atualidades #Notícias #AnoDe2026
+
+## Por que os grandes investidores precisam de mercados como o Brasil?
+José Kobori | 2026-12-31T11:00:22+00:00
+https://www.youtube.com/watch?v=ePSEnGYNhTQ
+Por que os grandes investidores precisam de mercados como o Brasil?
+
+#mercadofinanceiro #capitalestrangeiro #fugadecapitais
+
+## ROBINSON FARINAZZO “OS ESTADOS UNIDOS SÃO UM BATEDOR DE CARTEIRA”
+Cortes Podcast 3 Irmãos | 2026-12-31T10:00:28+00:00
+https://www.youtube.com/watch?v=cs52YwLk0eA
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Onde me organizar? A primeira coisa a organizar é cada um de vocês: Nova Democracia, UP, MTST, MLB
+João Carvalho | 2026-12-31T00:01:03+00:00
+https://www.youtube.com/watch?v=NKEpaZ3w8j8
+Onde me organizar? A primeira coisa a organizar é cada um de vocês: Nova Democracia, UP, MTST, MLB
+
+#joaocarvalho #assimdisseojoao #politica #shorts
 
 ## Foucault, Deleuze e Mbembe: Crítica Marxista ao Pós-Colonial e ao Decolonial | João Carvalho
 João Carvalho | 2026-12-30T21:30:09+00:00
@@ -5934,55 +6383,6 @@ Capítulos:
 15:03 Fazer o trabalho apesar do algoritmo
 
 Olá jovens! 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
-
-## Nietzsche, Tragédia Grega e Filosofia Trágica na Política: Debate com Quadrinhos na Sarjeta
-João Carvalho | 2026-12-22T22:38:06+00:00
-https://www.youtube.com/watch?v=i0hmSdYWBB0
-Olá jovens!
-
-Nietzsche, a tragédia grega e a filosofia trágica na política: educação estética, a briga entre Platão e a tragédia, o classicismo alemão, o espírito da época da treta, o pensamento trágico e a ideia de que o diálogo pode ser arrogante (O Óleo de Lorenzo). Debate com Quadrinhos na Sarjeta.
-
-Capítulos:
-0:00 Nietzsche e o classicismo alemão
-1:30 A briga antiga entre filosofia e poesia
-3:00 Educação estética e carnaval
-4:13 Publi: Desconfiômetro
-6:44 Redes sociais, ethos e arquitetura da atenção
-8:14 Pensamento trágico
-9:44 Arrogante e atrevida: O Óleo de Lorenzo
 
 ► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
 
