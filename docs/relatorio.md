@@ -1,20 +1,395 @@
 # Radar Editorial
-Coleta UTC: 2027-01-01T06:55:42.763465+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2027-01-01T19:52:22.333984+00:00
+Canais sem erro: 14/14
+
+## Os mistérios do espaço que pouca gente conhece | Michelle Brea Soares
+Cortes Podcast 3 Irmãos | 2027-01-01T18:30:30+00:00
+https://www.youtube.com/watch?v=WssRyq2edcU
+Episódio Completo:https://www.youtube.com/live/1XlPS5hbgTo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Por que a tatuagem oriental? As três carpas que representam as pessoas que mudaram minha vida (e...
+João Carvalho | 2027-01-01T15:01:30+00:00
+https://www.youtube.com/watch?v=Sbo_uuhV-Hw
+Por que a tatuagem oriental? As três carpas que representam as pessoas que mudaram minha vida (e o menino Renê que dorme em formol)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Fui Jogar GTA 3 e Achei um Donald Lucrando com Guerra
+Filipe Boni | 2027-01-01T15:00:38+00:00
+https://www.youtube.com/watch?v=XsFFn2fEXB0
+Vote UGREEN no Prêmio Ibest:
+https://premioibest.vote/232456207
+
+Curso de roteiro “Quer Que Eu Desenhe?”:
+https://filipeboni.com
+
+Referências bibliográficas do vídeo:
+https://filipeboni.com/boniverso
+
+Me siga lá no Instagram:
+https://instagram.com/filipeboni
+
+Chave Pix para contribuições:
+filipeboni@gmail.com
+
+Torne-se membro para ter acesso a vídeos exclusivos, conteúdos antecipados, referências bibliográficas dos vídeos e minicursos com a base do canal:
+https://www.youtube.com/channel/UCw8gC06oOjUtA553wNXO5jw/join
+
+Voltei a jogar GTA III depois de 25 anos e encontrei um bilionário chamado Donald, magnata do mercado imobiliário, dono de um império de comunicação e interessado em provocar uma guerra pra comprar terrenos mais baratos.
+
+Isso em 2001.
+
+Na minha memória, Grand Theft Auto III era aquele jogo de roubar carros, fugir da polícia e fazer uma quantidade industrial de merda. Mas, rejogando agora, comecei a prestar atenção em quem trabalha, quem manda e quem fica com o dinheiro em Liberty City.
+
+E descobri que a Rockstar cortou justamente o único personagem que queria derrubar a economia da cidade. A bomba dele, curiosamente, ficou no jogo.
+
+Neste vídeo, fui atrás das missões de Claude, dos comerciais das rádios, do misterioso desaparecimento de Donald Love, do personagem eliminado Darkel e das mudanças que o GTA III sofreu depois dos atentados de 11 de setembro.
+
+## 1804: O nascimento da 1ª República Negra do mundo
+O Mundi | 2027-01-01T13:01:10+00:00
+https://www.youtube.com/watch?v=4fdDQrrMEyM
+Em 1º de janeiro de 1804, o Haiti fez história ao se tornar a primeira nação independente da América Latina e Caribe, o primeiro país a abolir a escravidão nas Américas e a primeira república negra do mundo.  
+
+Liderados por nomes como Toussaint Louverture e Jean-Jacques Dessalines, a população escravizada de Saint-Domingue enfrentou e derrotou uma das maiores potências coloniais da época: a França.
+
+Você já conhecia essa história? Deixe nos comentários! 👇
+
+#Historia #Haiti #IndependenciaDoHaiti #AmericaLatina #shorts
+
+## O povo só é interessante na hora da eleição?
+José Kobori | 2027-01-01T12:00:08+00:00
+https://www.youtube.com/watch?v=ZBTwJgfPnxo
+O povo só é interessante na hora da eleição?
+
+## Por que a China sobreviveu e a União Soviética não: Khrushchev e Gorbachev
+João Carvalho | 2027-01-01T00:00:57+00:00
+https://www.youtube.com/watch?v=2IyE6FcNXYQ
+Por que a China sobreviveu e a União Soviética não: Khrushchev e Gorbachev
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Cuba está voltando ao capitalismo? Frei Betto analisa
+O Mundi | 2026-12-31T23:00:29+00:00
+https://www.youtube.com/watch?v=4GfQ44YzXQw
+Cuba está voltando ao capitalismo? Neste corte da entrevista a Breno Altman, exibida em 13 de julho de 2026, Frei Betto, escritor e teólogo, afirma que não há esse propósito no governo cubano, que busca "medidas de sobrevivência" diante da crise, mas reconhece: "O risco existe". Ele compara o momento a uma "perestroika cubana", avalia se o modelo do Vietnã é viável sob o bloqueio dos Estados Unidos e fala da proteção social na ilha. Betto também defende o pluripartidarismo em Cuba, com uma condição, e diz não conhecer nenhum quadro do Partido Comunista que defenda a restauração capitalista.
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 REFORMA ECONÔMICA EM CUBA ABRE PORTAS AO LIVRE MERCADO | FREI BETTO | PROGRAMA 20 MINUTOS https://www.youtube.com/watch?v=hGtBRjXdu5E
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## Qual é a diferença entre soldados e mercenários na guerra? |  Levy Bombarda
+Cortes Podcast 3 Irmãos | 2026-12-31T22:00:05+00:00
+https://www.youtube.com/watch?v=Ni9csKsK5s8
+Episódio Completo:https://www.youtube.com/live/hGq468rxYJo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## A crise em Cuba é culpa do bloqueio ou do governo? Miguel Díaz-Canel analisa
+O Mundi | 2026-12-31T22:00:00+00:00
+https://www.youtube.com/watch?v=AKD4m12Xh00
+A crise em Cuba é culpa do bloqueio ou do governo? Neste corte da entrevista a Breno Altman, gravada em Havana e exibida em 21 de abril de 2026, Miguel Díaz-Canel, presidente de Cuba, admite erros na gestão econômica, mas afirma que eles "não são a causa fundamental dos problemas do país" e responsabiliza o bloqueio dos Estados Unidos. Ele comenta a relação com Lula e a ajuda do Brasil, rebate a tese de que Cuba é um Estado falido e apresenta as reformas em curso: redução do aparato estatal, mais autonomia para empresas e municípios, parcerias entre os setores estatal e privado e investimento de cubanos no exterior. E garante: "Essas medidas não significam restauração capitalista".
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 MIGUEL DÍAZ-CANEL: PRESIDENTE DE CUBA RESPONDE À AMEAÇA DE TRUMP | PROGRAMA 20 MINUTOS https://www.youtube.com/watch?v=ac0HEHNbUlE
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
+
+## O Algoritmo Premia a Treta: Como Memes Ajudam a Construir Escolas Reais | João Carvalho
+João Carvalho | 2026-12-31T21:30:11+00:00
+https://www.youtube.com/watch?v=rFzpdBBFwfU
+Treta dá audiência? João Carvalho fala sobre algoritmo, clickbait, mensagem x mensageiro e como a audiência do canal ajuda a construir bibliotecas populares e apoiar comunidades.
+
+Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
+
+Capítulos:
+0:00 Treta dá audiência
+1:32 Descobrir o formato que funciona
+3:02 O jovem frustrado com a rede social
+3:41 Publi: Filmicca
+7:24 Clickbait
+8:57 Audiência pública e povos originários
+10:31 Bibliotecas populares e material escolar
+12:02 Mensageiro ou mensagem?
+13:32 Conteúdo mais básico e introdutório
+15:03 Fazer o trabalho apesar do algoritmo
+
+Olá jovens! 
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Os 3 requisitos de um debate honesto na internet: lógica, honestidade intelectual e menos clubismo
+João Carvalho | 2026-12-31T21:00:46+00:00
+https://www.youtube.com/watch?v=CQSCiS3ATi0
+Os 3 requisitos de um debate honesto na internet: lógica, honestidade intelectual e menos clubismo
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## As reformas vão criar uma burguesia em Cuba? Frei Betto analisa
+O Mundi | 2026-12-31T21:00:11+00:00
+https://www.youtube.com/watch?v=X-khjUMKkRU
+As reformas vão criar uma burguesia em Cuba? Neste corte da entrevista a Breno Altman, exibida em 13 de julho de 2026, Frei Betto, escritor e teólogo, diz que isso pode acontecer, como na China, no Vietnã e na Coreia do Norte, e alerta: "O vírus do capitalismo é de fácil contaminação". Ele comenta a municipalização da economia, a venda de participação em empresas estatais, a abertura no campo e a falta de uma reforma tributária no pacote. Betto explica ainda como a gasolina importada dos Estados Unidos por pequenas empresas acaba no mercado negro.
+
+🔴 ASSISTA À ENTREVISTA COMPLETA 👉 REFORMA ECONÔMICA EM CUBA ABRE PORTAS AO LIVRE MERCADO | FREI BETTO | PROGRAMA 20 MINUTOS https://www.youtube.com/watch?v=hGtBRjXdu5E
+
+Confira a análise e deixe sua opinião nos comentários.
+
+💛 APOIE O JORNALISMO INDEPENDENTE
+20 Minutos 👉 https://operamundi.uol.com.br/apoio?utm_campaign=20minutos&utm_medium=social&utm_source=youtube
+
+🔔 Inscreva-se e ative o sininho
+👉 https://www.youtube.com/@omundi?sub_confirmation=1
+
+VEJA TAMBÉM
+Entrevistas do 20 Minutos 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLgAh3NPYfxrV--NR1-BfuS5
+Cortes Opera Mundi 👉 https://www.youtube.com/playlist?list=PL_Q9S5SSNNLhW5Ki5tHtXBgSCBGC79gMi
+Cortes Os Altmans 👉 https://www.youtube.com/playlist?list=PLXET7e-FagF4
+
+⭐ SEJA MEMBRO DO CANAL
+👉 https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A/join
+
+💸 APOIE VIA PIX
+Chave: apoie@operamundi.com.br
+Última Instância Editorial Ltda.
+
+📲 SIGA OPERA MUNDI
+WhatsApp 👉 https://omundi.news/whatsapp
+BlueSky 👉 https://bsky.app/profile/operamundi.bsky.social
+Site 👉 https://operamundi.uol.com.br
+
+🌎 O QUE É OPERA MUNDI
+Desde 2008, Opera Mundi cobre o mundo a partir do Brasil e da América do Sul, com notícias, reportagens especiais e análise crítica. Aqui no canal você encontra os programas "Os Altmans", "20 Minutos" e "Rodamundo", além de entrevistas e reportagens da nossa equipe.
 
 ## Quem realmente MANDA na Rússia? |  Levy Bombarda
 Cortes Podcast 3 Irmãos | 2026-12-31T18:00:33+00:00
@@ -6376,60 +6751,6 @@ Assista o Vídeo Original Em: https://www.youtube.com/watch?v=6w_Tlcer7AI
 Canal Principal: https://www.youtube.com/@Filipe_Boni
 
 #Shorts
-
-## O Algoritmo Premia a Treta: Como Memes Ajudam a Construir Escolas Reais | João Carvalho
-João Carvalho | 2026-12-22T22:38:16+00:00
-https://www.youtube.com/watch?v=rFzpdBBFwfU
-Treta dá audiência? João Carvalho fala sobre algoritmo, clickbait, mensagem x mensageiro e como a audiência do canal ajuda a construir bibliotecas populares e apoiar comunidades.
-
-Trecho da entrevista de João Carvalho ao Podcast 3 Irmãos (#813), gravada em 2025.
-
-Capítulos:
-0:00 Treta dá audiência
-1:32 Descobrir o formato que funciona
-3:02 O jovem frustrado com a rede social
-3:41 Publi: Filmicca
-7:24 Clickbait
-8:57 Audiência pública e povos originários
-10:31 Bibliotecas populares e material escolar
-12:02 Mensageiro ou mensagem?
-13:32 Conteúdo mais básico e introdutório
-15:03 Fazer o trabalho apesar do algoritmo
-
-Olá jovens! 
-
-► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
-
-► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
-
-► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
-
-
-► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
-
-------------------------------------------------------------------
-► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
-https://apoia.se/assimdisseojoao
-
-► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
-
-► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
-Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
-
-► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
-
-------------------------------------------------------------------
-ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
-► https://papolegal.app/assimdisseojoao
-► https://instagram.com/assimdisseojoao
-► https://tiktok.com/@assimdisseojoao
-► https://curte.me/j/bsky
-► https://twitch.tv/assimdisseojoao
-► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
-------------------------------------------------------------------
-# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
-
-#JoãoCarvalho #AssimdisseoJoão #Historiador #História
 
 ## O que outros COMUNISTAS pensam sobre o livro de Thiago Braga? | Gustavo Machado
 Cortes Podcast 3 Irmãos | 2026-12-22T22:00:29+00:00
