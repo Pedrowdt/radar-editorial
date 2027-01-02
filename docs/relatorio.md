@@ -1,20 +1,330 @@
 # Radar Editorial
-Coleta UTC: 2027-01-02T06:15:50.554912+00:00
-Canais sem erro: 0/14
-Filipe Boni: HTTP Error 503: Service Unavailable
-Samuel Borelli: HTTP Error 503: Service Unavailable
-João Carvalho: HTTP Error 503: Service Unavailable
-Ian Neves: HTTP Error 503: Service Unavailable
-Soberana: HTTP Error 503: Service Unavailable
-Audioteca Crítica: HTTP Error 503: Service Unavailable
-Tese Onze: HTTP Error 503: Service Unavailable
-Humberto Matos: HTTP Error 503: Service Unavailable
-Gustavo Gaiofato: HTTP Error 503: Service Unavailable
-Laura Sabino: HTTP Error 503: Service Unavailable
-José Kobori: HTTP Error 503: Service Unavailable
-Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
-Elias Jabbour: HTTP Error 503: Service Unavailable
-O Mundi: HTTP Error 503: Service Unavailable
+Coleta UTC: 2027-01-02T13:51:36.668497+00:00
+Canais sem erro: 14/14
+
+## O governo está sacrificando sua própria base política?
+José Kobori | 2027-01-02T11:00:11+00:00
+https://www.youtube.com/watch?v=3d8TrW8zwdw
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+https://josekobori.substack.com/
+
+O governo Lula está desperdiçando a força das ruas? Nesse trecho da entrevista ao canal @SindiBancáriosNH, José Kobori analisa a desmobilização popular, as disputas dentro da esquerda e os impactos do ajuste fiscal sobre a classe trabalhadora. Ele também discute como a mobilização social pode fazer frente à pressão do mercado financeiro. 
+
+Entrevista completa: https://www.youtube.com/watch?v=gtm-ixYMzHY
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O COMEÇO DO FIM DOS IMPÉRIOS É QUANDO ELES TENTAM SE SALVAR
+Cortes Podcast 3 Irmãos | 2027-01-02T09:12:43+00:00
+https://www.youtube.com/watch?v=_9O1iBDiGks
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Por que decidi sair do Itamaraty pra viver da internet
+João Carvalho | 2027-01-02T00:01:30+00:00
+https://www.youtube.com/watch?v=NCykimsSkzU
+Por que decidi sair do Itamaraty pra viver da internet
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## Robertinho x Michelle: o que está errado na POLÍTICA brasileira? | Michelle Brea Soares
+Cortes Podcast 3 Irmãos | 2027-01-01T22:00:23+00:00
+https://www.youtube.com/watch?v=jBnuI2094YM
+Episódio Completo:https://www.youtube.com/live/1XlPS5hbgTo
+
+✅ Envie sua mensagem no smart 
+https://smartcast.gg/tresirmaos 
+
+🌏 Viagem China com os 3 Irmãos — imersão real na cultura .
+👉 Garanta sua vaga: https://3irmaos.in/viagemchina
+
+VOTE NOS 3 IRMÃOS NO PRÊMIO IBEST 
+https://premioibest.vote/741530975
+____________________________________________________
+ 
+NERES
+A maquininha que não belisca o saco 😅 
+Mais conforto, praticidade e segurança na hora de aparar.
+
+👉 https://3irmaos.in/Neres
+
+CUPOM 3IRMÃOS
+______________________________________________________
+
+URBANO WIPES 🧻🔥
+Lenços umedecidos masculinos para uma limpeza de verdade, com mais conforto, praticidade e higiene no dia a dia.
+https://3irmaos.in/urbanowipescupom
+
+CUPOM: 3IRMAOS
+____________________________________________________
+ INSTITUTO OLIVER
+
+✴️ INSTITUTO OLIVER - Escola Preparatória para Carreiras Policiais
+📖 Curso SUPERIOR RECONHECIDO PELO MEC, à distância (EAD) e em apenas 3 meses! https://3irmaos.in/oliversequenead
+🎓 Conquiste seu DIPLOMA do ENSINO FUNDAMENTAL ou MÉDIO em 6 meses e à distância (EAD) https://3irmaos.in/oliversupleead
+________________________________________________________
+SOLDIERS
+
+A Soldiers Nutrition entrega qualidade, performance e o melhor custo-benefício em suplementos
+🔥 Mais força. Mais energia. Mais resultado.
+Garanta agora 👉 https://3irmaos.in/soldiers
+________________________________________________________ 
+ 
+✴️ WN Telecom - Internet Ultra Fibra Ótica (FTTH) e muito mais!
+Conheça em https://3irmaos.in/wntelecom e acompanhe as novidades no https://3irmaos.in/insta-wntelecom
+__________________
+
+✴️ Participe da BATALHA DE CORTES do Podcast 3 Irmãos!
+https://3irmaos.in/batalha
+__________________________________
+
+
+❤️ SEJA MEMBRO do canal e COLABORE para que possamos fazer programas CADA VEZ MELHORES https://3irmaos.in/membro
+ 
+✅ INSCREVA-SE em nossos OUTROS CANAIS no YouTube:
+Canal de Cortes Oficial - https://www.youtube.com/@cortespodcast3irmaosoficial
+Canal Lixeira - https://www.youtube.com/@podcast3irmaoslixeira
+Vale a Pena Ver de Novo - https://www.youtube.com/@3Irm%C3%A3ospdc 
+ 
+‼️ Faça parte do DISCORD do 3 Irmãos - https://3irmaos.in/discord
+ 
+➡️ SIGA o Podcast 3 Irmãos nas Redes Sociais:
+Instagram - https://www.instagram.com/podcast3irmaos/
+Tiktok - https://www.tiktok.com/@podcast3irmaos
+Twitter (X) - https://twitter.com/podcast3irmaos
+Twitch - https://3irmaos.in/twitch
+Insta de Cortes - https://www.instagram.com/3irmaoscortes/
+Threads - https://3irmaos.in/threads
+Facebook - https://www.facebook.com/Podcast3irmaos/
+Canais WhatsApp - https://3irmaos.in/zap | https://3irmaos.in/zap2
+Novidades e posts EXCLUSIVOS no canal "Família 3 Irmãos" do Insta - https://3irmaos.in/instacanal
+ 
+🎧 OUÇA o Podcast 3 Irmãos no seu agregador de podcasts favorito!
+Spotify - https://3irmaos.in/spotify
+Apple Podcasts - https://3irmaos.in/apple
+Amazon Music - https://3irmaos.in/amazonmusic
+Deezer - https://3irmaos.in/deezer
+ 
+➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
+______________________________________
+
+## Quem contou o dilúvio antes de Noé? O mito mesopotâmico de Atrahasis | João Carvalho
+João Carvalho | 2027-01-01T21:30:07+00:00
+https://www.youtube.com/watch?v=G9t4pck4JF0
+Episódio 1 da série Mitos da Mesopotâmia.
+
+Olá jovens!
+
+Atrahasis é o Noé da Babilônia: um homem avisado por um deus, um barco, animais e sete dias de tempestade, numa história escrita em barro mais de mil anos antes do Gênesis. Neste vídeo eu conto o poema inteiro: a greve dos deuses que cavavam o Tigre e o Eufrates, a criação do ser humano com barro e sangue para trabalhar no lugar deles, o barulho que tirou o sono de Enlil, a peste, a seca e a fome, o deus Enki avisando pela parede de junco, o dilúvio e por que, no fim, inventaram a morte.
+
+Este é o episódio 1 da série sobre os mitos da Mesopotâmia. Na sequência, a Epopeia de Gilgamesh em três partes.
+
+Capítulos:
+0:00 A greve dos deuses e o dilúvio antes de Noé
+1:03 George Smith e o poema que sumiu por dois mil anos
+2:58 Ipiq-Aya, o escriba que assinou
+4:14 Anu, Enlil e Enki dividem o universo
+5:26 A greve dos Igigi contra Enlil
+7:21 A criação do ser humano com barro e sangue
+9:37 O barulho da humanidade
+10:43 Quem foi Atrahasis e a peste
+11:56 Seca, fome e guardas no universo
+13:48 Enlil decide mandar o dilúvio
+14:36 A parede de junco e a arca redonda
+16:22 O banquete e a tempestade
+17:48 Os deuses com fome
+18:53 O sacrifício e o colar de moscas
+20:05 Por que os deuses criaram a morte
+21:26 De Atrahasis a Noé: Gilgamesh e o Gênesis
+22:58 Conclusão: quem precisava de quem
+
+Fontes:
+- DALLEY, Stephanie. Myths from Mesopotamia (Oxford World's Classics).
+- LAMBERT, W. G.; MILLARD, A. R. Atra-hasis: the Babylonian Story of the Flood (1969).
+- FINKEL, Irving. The Ark Before Noah (2014).
+
+Imagens: domínio público e CC0 via Wikimedia Commons; desenhos e mapa do livro de Stephanie Dalley. Licença livre: David Stanley, Mary Harrsch (CC BY 2.0); Hardnfast, Mbzt (CC BY 3.0); Christiaan Briggs, Darafsh, PHGCOM, Rama (CC BY-SA 3.0); Ahmed Abdul Amiralem, FDRMRZUSA, Gts-tg, Juan Carlos Fonseca Mata, Noémi Alzayadi, Onceinawhile, Osama Shukir M. Amin, SpeakingArch, Zunkir (CC BY-SA 4.0).
+
+► Assine o plano anual da Filmicca  por apenas 99 reais  - https://assista.filmicca.com.br
+
+► DONA INSIDER ESTÁ SEMPRE AQUI!!!!!  DESCONTO NO CARRINHO USANDO O CUPOM JOAOCARVALHO - https://creators.insiderstore.com.br/JOAOCARVALHO
+
+► CONHEÇA os CURSOS do ICL em https://icl.com.br/joaocarvalho, cada compra no link do tio gera uma comissão pras bibliotecas populares e manutenção do canal
+
+
+► O Tio e a BOITEMPO fecharam uma parceria para celebrar os 30 ANOS DA EDITORA - Use o cupom JOAO20 e ganhe 20% de desconto em TODOS OS LIVROS DA BOITEMPO E DA BOITATA - https://www.boitempoeditorial.com.br/
+
+------------------------------------------------------------------
+► ASSINE O NOSSO APOIA-SE E FORTALEÇA O CANAL
+https://apoia.se/assimdisseojoao
+
+► SEJA MEMBRO DO NOSSO CANALZINHO AQUI NO YOUTUBE! https://www.youtube.com/assimdisseojoao/join
+
+► NUNCA MAIS perca um AVISO DE LIVE do tio, nem as ESTREIAS, CORTES, SORTEIOS e outros conteúdos! Entre no canal no seu app de mensagens favorito e ative as notificações!
+Telegram ► https://curte.me/joao/telegram | WhatsApp ► https://curte.me/joao/zap
+
+► PRECISA DE AJUDA? Busque apoio com o SAMECA! https://curte.me/sameca
+
+------------------------------------------------------------------
+ACOMPANHE O TIO JOÃO CARVALHO NAS REDES SOCIAIS! Historiador, professor, mestre, doutorando, escritor, revisor, tradutor de línguas muito vivas e outras bem menos, podcaster, humorista acidental e o que mais vier ele tanka!
+► https://papolegal.app/assimdisseojoao
+► https://instagram.com/assimdisseojoao
+► https://tiktok.com/@assimdisseojoao
+► https://curte.me/j/bsky
+► https://twitch.tv/assimdisseojoao
+► CONHEÇA O PROJETO DO TIO COM O ALBERTO DELL'ISOLA DE DIVULGAÇÃO CIENTÍFCA - https://www.youtube.com/ ⁨@HoraBoaPodcast⁩  
+------------------------------------------------------------------
+# Nosso MUITÍSSIMO OBRIGADO a TODOS, TODAS e TODES MEMBROS e APOIADORES DO CANAL, que tornam a CONTINUIDADE do nosso trabalho POSSÍVEL! VALEU demais, DEMAIS!
+
+#JoãoCarvalho #AssimdisseoJoão #Historiador #História
+
+## Por que continuar honesto num país de falcatruas? (e quando é hora de trocar de amigo)
+João Carvalho | 2027-01-01T21:01:09+00:00
+https://www.youtube.com/watch?v=DG0XQSzDvGM
+Por que continuar honesto num país de falcatruas? (e quando é hora de trocar de amigo)
+
+#joaocarvalho #assimdisseojoao #politica #shorts
+
+## MITOS E VERDADES SOBRE A CRISE NA EDUCAÇÃO
+Gustavo Gaiofato | 2027-01-01T21:00:16+00:00
+https://www.youtube.com/watch?v=L3DbMyLg3pc
+Acesse meu site e confira todos os cursos, artigos e materiais extras -  https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?
+ref_=wl_share 
+
+Automatize sua casa com a NEOAvant, parceira do canal - 
+
+https://neoavant.com.br/gustavogaiofato 
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW 
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+O Brasil gasta muito ou pouco em educação? Analisamos os dados de investimento e a real eficiência do ensino no país.
+
+Neste vídeo, discuto o debate sobre os recursos destinados ao setor educacional brasileiro. Partimos de questionamentos sobre o custo por aluno e a relação desse investimento com o PIB para entender por que o sistema é frequentemente visto como ineficiente. A análise confronta dados conflitantes para oferecer uma visão clara sobre o atual investimento em educação no Brasil.
+
+Exploramos como a percepção de gasto elevado contrasta com os resultados práticos observados na qualidade do ensino. Discutimos a gestão orçamentária e os desafios estruturais que impedem um melhor aproveitamento das verbas públicas, buscando compreender o impacto real dessa política educacional no desenvolvimento nacional.
+
+Acesse meu site e confira todos os cursos, artigos e materiais extras - https://www.gustavogaiofato.com.br/
+
+Lista de livros do Clube de Leitura 2027 - https://www.amazon.com.br/hz/wishlist/ls/1REI1NUK9WBPB?ref_=wl_share
+
+Automatize sua casa com a NEOAvant, parceira do canal - https://neoavant.com.br/gustavogaiofato
+
+Envie sua sugestão de react: https://discord.gg/xh5GqzdkW
+
+Desconto na Editora Boitempo - cupom GAIOFATO 20
+
+Qual é a sua opinião sobre a eficiência do gasto público no ensino brasileiro? Deixe seu comentário e inscreva-se para acompanhar novas análises sobre o cenário brasileiro.
+
+0:00 O mito do gasto excessivo em educação
+1:42 A precarização do novo ensino médio
+4:08 O colapso da rede estadual paulista
+8:51 O sucesso dos Institutos Federais
+12:06 Onde está o dinheiro da educação?
+
+## O que impede o Brasil de baixar a taxa de juros?
+José Kobori | 2027-01-01T21:00:06+00:00
+https://www.youtube.com/watch?v=jshExtbEkBk
+Participe da Confraria José Kobori: https://josekobori.com.br/confraria-youtube
+
+Existe alternativa ao atual modelo de ajuste fiscal? Nesse trecho da entrevista ao canal @omundi, José Kobori analisa os limites do arcabouço fiscal e questiona os impactos da austeridade sobre os investimentos públicos, o crescimento econômico e o desenvolvimento do Brasil.
+
+Entrevista completa: https://www.youtube.com/live/FHP8Hyl9TpQ
+------------------------------------------------------------------------------------------------------
+Envie sua pergunta em áudio ou texto para o JKCast: https://wa.me/5511955500005
+
+------------------------------------------------------------------------------------------------------
+Livro "Análise Fundamentalista": https://amzn.to/3Pa9uWt
+Livro "A Fábula do Estado da Ilha": https://amzn.to/3JUk2Zm
+
+## O que a creche pública faz com 9 horas invisíveis da mulher brasileira #Shorts
+Filipe Boni | 2027-01-01T21:00:05+00:00
+https://www.youtube.com/watch?v=L4Tj9tZAT9Y
+Assista o Vídeo Original Em: https://www.youtube.com/watch?v=uHYo0NffAFw
+
+Canal Principal: https://www.youtube.com/@Filipe_Boni
+
+#Shorts
 
 ## Os mistérios do espaço que pouca gente conhece | Michelle Brea Soares
 Cortes Podcast 3 Irmãos | 2027-01-01T18:30:30+00:00
@@ -274,7 +584,7 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 
-## A crise em Cuba é culpa do bloqueio ou do governo? Miguel Díaz-Canel analisa
+## Cuba vai virar capitalista? Miguel Díaz-Canel analisa
 O Mundi | 2026-12-31T22:00:00+00:00
 https://www.youtube.com/watch?v=AKD4m12Xh00
 A crise em Cuba é culpa do bloqueio ou do governo? Neste corte da entrevista a Breno Altman, gravada em Havana e exibida em 21 de abril de 2026, Miguel Díaz-Canel, presidente de Cuba, admite erros na gestão econômica, mas afirma que eles "não são a causa fundamental dos problemas do país" e responsabiliza o bloqueio dos Estados Unidos. Ele comenta a relação com Lula e a ajuda do Brasil, rebate a tese de que Cuba é um Estado falido e apresenta as reformas em curso: redução do aparato estatal, mais autonomia para empresas e municípios, parcerias entre os setores estatal e privado e investimento de cubanos no exterior. E garante: "Essas medidas não significam restauração capitalista".
@@ -725,7 +1035,7 @@ Deezer - https://3irmaos.in/deezer
 ➡️ Demais LINKS e CONTATO COMERCIAL em https://3irmaos.in/links
 ______________________________________
 
-## Os EUA vão atacar Cuba? Miguel Díaz-Canel analisa
+## Cuba está pronta para uma guerra contra os EUA? Miguel Díaz-Canel analisa
 O Mundi | 2026-12-31T13:00:00+00:00
 https://www.youtube.com/watch?v=os5EntRhRb8
 Os Estados Unidos vão atacar Cuba? Neste corte da entrevista a Breno Altman, gravada em Havana e exibida em 21 de abril de 2026, Miguel Díaz-Canel, presidente de Cuba, avalia o risco de uma intervenção militar na ilha. Ele cita a agressão à Venezuela, a guerra com o Irã e a retórica de que "Cuba é a próxima" e diz que, nas condições atuais, "é possível que tentem agredir Cuba". Díaz-Canel explica a concepção defensiva da "guerra de todo o povo" e afirma que o país não promove a guerra, mas não a teme se tiver que defender a revolução. Ainda assim, propõe diálogo e cooperação com Washington em temas como narcotráfico, migração e meio ambiente.
