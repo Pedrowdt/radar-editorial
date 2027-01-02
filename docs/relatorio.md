@@ -1,6 +1,20 @@
 # Radar Editorial
-Coleta UTC: 2027-01-01T19:52:22.333984+00:00
-Canais sem erro: 14/14
+Coleta UTC: 2027-01-02T06:15:50.554912+00:00
+Canais sem erro: 0/14
+Filipe Boni: HTTP Error 503: Service Unavailable
+Samuel Borelli: HTTP Error 503: Service Unavailable
+João Carvalho: HTTP Error 503: Service Unavailable
+Ian Neves: HTTP Error 503: Service Unavailable
+Soberana: HTTP Error 503: Service Unavailable
+Audioteca Crítica: HTTP Error 503: Service Unavailable
+Tese Onze: HTTP Error 503: Service Unavailable
+Humberto Matos: HTTP Error 503: Service Unavailable
+Gustavo Gaiofato: HTTP Error 503: Service Unavailable
+Laura Sabino: HTTP Error 503: Service Unavailable
+José Kobori: HTTP Error 503: Service Unavailable
+Cortes Podcast 3 Irmãos: HTTP Error 503: Service Unavailable
+Elias Jabbour: HTTP Error 503: Service Unavailable
+O Mundi: HTTP Error 503: Service Unavailable
 
 ## Os mistérios do espaço que pouca gente conhece | Michelle Brea Soares
 Cortes Podcast 3 Irmãos | 2027-01-01T18:30:30+00:00
